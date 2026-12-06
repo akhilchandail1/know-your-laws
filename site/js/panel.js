@@ -43,5 +43,5 @@ export function statePanel(stats, slug, mode, ranks, year, select) {
     topicList?.length ? h('section', { class: 'pblock' }, h('h3', {}, `${mode.icon} ${mode.label} laws here`), h('ul', { class: 'mini' }, topicList.map((l) => h('li', {}, link(l, clean(l.t)), l.y ? h('small', {}, ` ${l.y}`) : null)))) : null,
     pop.length ? h('section', { class: 'pblock' }, h('h3', {}, '⭐ Popular acts here'), popUl, btn, h('p', { class: 'src' }, 'Picked by keywords in Act titles. Each opens the official text on India Code.')) : null,
     h('div', { class: 'actions' }, h('a', { class: 'btn', href: `#/state/${slug}` }, `See all ${fmt(s.count)} laws →`), h('a', { class: 'btn ghost', href: '#/help' }, 'Everyday situations')),
-    slug === 'central' ? null : centralBlock(stats));
+    centralBlock(stats));
 }

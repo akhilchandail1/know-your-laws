@@ -141,4 +141,28 @@ The header language switcher uses Google's website translator, loaded only after
 - **Problem finder** (`site/js/finder.js`): type a problem in plain words and get the closest everyday situations. It is transparent keyword matching with a synonym table, not AI.
 - **Share buttons** on situations, articles, cases and state pages (native share sheet on phones, WhatsApp and copy-link elsewhere).
 - **Offline use**: a small service worker (`site/sw.js`) and a web manifest make the site installable; pages already visited work without a connection.
-- **Content scripts**: `npm run build:content` validates situations, cases and summaries and fails on an unknown Act, article or case; `npm run build:stats` rebuilds the map lenses; `node scripts/build-cases-official.mjs` pins each case to its official Supreme Court record and checks the judgment PDF link.
+- **Content scripts**: `npm run build:content` validates situations, cases and summaries and fails on an unknown Act, article or case; `npm run build:stats` rebuilds the map lenses; `npm run check` runs the offline CI checks; `node scripts/build-cases-official.mjs` pins each case to its official Supreme Court record and checks the judgment PDF link.
+
+## Data quality notes
+- **Years**: an Act's year is read from its title. The parser ignores "as amended in…" tails and "No. N of YYYY" references, converts Fasli years, reads J&K's "(1954 A.D.)" Gregorian year, and repairs OCR noise ("I989", "201 7", "2OO5"). Titles that carry no year at all are listed in `data/content/year-overrides.json` when a person has checked the Act; otherwise the India Code listing date stands in.
+- **`data/processed/laws-issues.json`** records every Act whose year needed judgement, each with a severity: `error` = no usable year (the build fails and CI fails until it is fixed); `approx` = no year in the title, so the listing date is used, the Act is flagged `ya` and kept out of "oldest/newest" facts; `note` = the title year is trusted and the listing date is simply earlier (usually the parent Act's date). Today there are 0 errors; the `approx` entries are unavoidable without reading each Act, so they stay visibly approximate rather than being guessed.
+- **Popular Acts per state** are chosen by keyword, then corrected by hand in `data/content/popular-overrides.json` (each entry must match exactly one law; `null` removes a bad pick).
+- **Constitution**: 506 articles parsed from the official PDF, including 124C and 330A; Article 238 (repealed) is added as a placeholder.
+
+## Share cards
+`npm run build:cards` renders a 1200x630 card per situation, landmark case, summarised article and state/UT into `site/share/img/`, plus a small page per card (`site/share/<type>/<id>/`) with Open Graph tags that redirects into the app. The share buttons use those pages so WhatsApp, Telegram and X show the card as the link preview.
+
+The cards (about 19 MB) are **not committed**: `site/share/` is git-ignored and only the generator is in the repo. The deploy workflow builds them fresh on every deploy, so you only need to run the command locally to preview them (it needs `npx playwright install chromium` once).
+
+## Map explorer
+The home page colours the 36 states and UTs by a "lens" (number of laws, laws per million people, newest laws, or laws about a topic such as land, women & children or work). Colour is the only encoding: there are no icons or badges on the map. Hover, tap or focus a state for its value, and select it for a panel with its leaders, popular Acts and facts. The time-machine lens animates law counts by year.
+
+## Mobile and accessibility
+- Responsive down to small phones: the header navigation scrolls sideways instead of wrapping, panels stack under the map, tap targets are at least 44 px, and form fields are 16 px so iOS does not zoom on focus.
+- Keyboard: skip link, every state on the map is a focusable button with a spoken value, and route changes move focus to the new page heading.
+- Text colours meet WCAG AA contrast; `prefers-reduced-motion` and forced-colours modes are respected.
+
+## Continuous integration and deploy
+- `.github/workflows/ci.yml` runs on every push and pull request: it rebuilds the derived data from the committed sources and fails if `site/data` or `data/content` would change (so generated files are never stale), then runs `npm run check` (JSON validity, unique law ids, plausible years, **no unresolved year errors**, module imports and service-worker files exist, page landmarks present).
+- `.github/workflows/deploy.yml` runs on `main`: checks, builds the share cards, stamps the service worker, and publishes `site/` to the `gh-pages` branch as a single orphan commit, so card images never accumulate in git history.
+- **Offline cache version**: `site/sw.js` carries the placeholder cache name `kyl-dev`; `scripts/stamp-sw.mjs` replaces it with a hash of the site's files at deploy time. Any change to the site therefore gives returning visitors a new cache and removes the old one.

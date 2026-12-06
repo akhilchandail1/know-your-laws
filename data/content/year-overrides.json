@@ -1,0 +1,32 @@
+{
+  "_comment": "Hand-reviewed enactment years for titles that carry no year. Keys are case-insensitive regexes matched against the raw India Code title; only add entries you have checked against the Act itself.",
+  "byTitle": {
+    "^the code of criminal procedure act$": 1973,
+    "^drugs and cosmetics act|^the drugs and cosmetics act and rules$": 1940,
+    "^juvenile justice \\(child care and protection\\)$": 2015,
+    "^prohibition of child marriage act$": 2006,
+    "^protection of women from domestic violence$": 2005,
+    "^domestic voilence act$": 2005,
+    "^sexual harassment (of women )?at workplace( act)?$": 2013,
+    "^protection of children from sexual offences$": 2012,
+    "^the right to information$": 2005,
+    "^the national food security act$": 2013,
+    "^consumer protection act$": 1986,
+    "^the essential commodities act$": 1955,
+    "^indecent representation of women \\(prohibition\\)$": 1986,
+    "^dowry prohibition, act$": 1961,
+    "^the indian christian marriage act$": 1872,
+    "^the poisons act$": 1919,
+    "^the factories act\\(central act\\)$": 1948,
+    "^the maternity benefit act \\(central act\\)$": 1961,
+    "^the motors transport workers act \\(central act\\)$": 1961,
+    "^the trade unions act \\(central act\\)$": 1926,
+    "^the payment of wages act \\(central act\\)$": 1936,
+    "^the industrial employment standing orders act \\(central act\\)$": 1946,
+    "^the beedi and cigar workers \\(conditions of employment\\) act \\(central act\\)$": 1966,
+    "^the unorganised workers social security act$": 2008,
+    "^the inter-state migrant workmen \\(regulation of employment$": 1979,
+    "^bihar contingency fund \\(hindi\\)$": 1972,
+    "^bihar contingency fund act$": 1972
+  }
+}

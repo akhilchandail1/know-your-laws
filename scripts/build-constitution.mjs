@@ -20,7 +20,8 @@ for (let p = 1; p <= doc.numPages; p++) {
     lines.push(its.map((i) => i.str).join(' ').replace(/\s+/g, ' ').trim());
   });
 }
-let text = lines.join('\n').replace(/\[\s*Repealed\.?\s*\]/gi, 'Repealed.').replace(/[\[\]]/g, '');
+let text = lines.filter((l) => !/^\d{1,3}$/.test(l)).join('\n')   // drop bare page-number lines
+  .replace(/\[\s*Repealed\.?\s*\]/gi, 'Repealed.').replace(/[\[\]]/g, '');
 writeFileSync('data/raw/official/constitution-en-clean.txt', text);
 
 // body starts at first "PART I" heading after the contents (second occurrence of the Union heading)
@@ -28,7 +29,7 @@ const bodyStart = text.indexOf('THE UNION AND ITS TERRITORY', text.indexOf('THE 
 const afterStart = text.slice(bodyStart);
 const schedIdx = afterStart.search(/\n\s*FIRST SCHEDULE\b/);
 const body = schedIdx > 0 ? afterStart.slice(0, schedIdx) : afterStart;
-const re = /(?:^|\n)[\s*]*(\d{1,3}(?:\s?-?\s?[A-Z]){0,3})\s*\.\s+([A-Z][^—⎯]{2,260}?)\s*\.?\s*[—⎯]/g;
+const re = /(?:^|\n)[\s*]*(\d{1,3}(?:\s?-?\s?[A-Z]){0,3})\s*\.\s+([A-Z][^—⎯–]{2,260}?)(?:\s*\.\s*[—⎯–\-]+|\s*[—⎯–]+)/g;   // heading ends with '.' + a dash (em, en, double en, or hyphen) or a bare dash
 const heads = [];
 let m, last = 0;
 const num = (s) => parseInt(s, 10);
@@ -48,6 +49,11 @@ const articles = heads.map((h, i) => {
   t = t.replace(/\n+/g, ' ').replace(/\s+/g, ' ').trim();
   return { article: h.label, title: h.title, part: pi >= 0 ? PARTS[pi][0] : null, partName: pi >= 0 ? PARTS[pi][1] : null, text: t };
 });
+// Article 238 (Part VII) was repealed by the Constitution (Seventh Amendment) Act, 1956; its body line is footnote-sized in the official PDF, so add the placeholder.
+if (!articles.some((a) => a.article === '238')) {
+  const at = articles.findIndex((a) => a.article === '239');
+  if (at > 0) articles.splice(at, 0, { article: '238', title: 'Omitted', part: 'VII', partName: 'The States in Part B of the First Schedule (repealed)', text: 'Repealed.' });
+}
 writeFileSync('data/processed/constitution.json', JSON.stringify({ source: 'Legislative Department, Ministry of Law and Justice, Govt. of India', url: 'https://www.legislative.gov.in/static/uploads/2025/07/c9fe9c9b6840524844316f74bb1c556c.pdf', asOn: '2026-05-01', articles }, null, 1));
 console.log(`lines=${lines.length} articles=${articles.length} parts=${PARTS.length}`);
 for (const a of articles.filter((x) => ['21', '21A', '45', '81', '31'].includes(x.article))) console.log(a.article, '|', a.title, '|', a.part, '|', a.text.slice(0, 160));

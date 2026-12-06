@@ -4,3 +4,6 @@ node_modules/
 .claude-flow/
 # Raw downloads are reproducible with the scripts in scripts/ (see README)
 data/raw/
+
+# Share cards are generated (npm run build:cards) in CI at deploy time; only the generator is committed
+site/share/

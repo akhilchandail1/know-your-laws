@@ -18,7 +18,6 @@ export async function renderHome(root) {
   const stage = h('div', { class: 'mapbox' });
   const s = svg('svg', { viewBox: map.viewBox.join(' '), class: 'map', role: 'group', 'aria-label': 'Map of India. Select a state or union territory.' });
   const paths = {};
-  const marks = svg('g', { class: 'marks', 'pointer-events': 'none' });
   for (const st of map.states) {
     const p = svg('path', { d: st.d, class: 'st', tabindex: 0, role: 'button' });
     p.addEventListener('click', () => select(st.slug));
@@ -33,10 +32,10 @@ export async function renderHome(root) {
     p.addEventListener('blur', () => { tip.hidden = true; });
     paths[st.slug] = p; s.append(p);
   }
-  s.append(marks); stage.append(s, tip);
+  stage.append(s, tip);
 
   // ---- controls ----
-  const panel = h('aside', { class: 'panel', 'aria-live': 'polite' });
+  const panel = h('aside', { class: 'panel', 'aria-live': 'polite', 'aria-label': 'State details' });
   const title = h('h2', {}), desc = h('p', { class: 'lede small' });
   const legend = h('div', { class: 'legend' });
   const yearLabel = h('output', { class: 'yearnow' });
@@ -56,7 +55,7 @@ export async function renderHome(root) {
     history.replaceState(null, '', `#/${p.size ? `?${p}` : ''}`);
   }
   function paint() {
-    const ranks = ranking(stats, mode, year), top = new Map(ranks.slice(0, 6).map((r, i) => [r.slug, i]));
+    const ranks = ranking(stats, mode, year);
     for (const st of map.states) {
       const v = valueOf(stats, mode, st.slug, year), t = tOf(mode, v);
       const p = paths[st.slug];
@@ -65,19 +64,10 @@ export async function renderHome(root) {
       p.setAttribute('aria-label', `${stats.states[st.slug].name}: ${v == null ? 'no data' : mode.fmt(v)}`);
       p.setAttribute('aria-pressed', st.slug === sel ? 'true' : 'false');
     }
-    if (sel && paths[sel]) s.insertBefore(paths[sel], marks);
-    marks.replaceChildren();
-    if (!mode.time) for (const st of map.states) {
-      if (!top.has(st.slug)) continue;
-      const i = top.get(st.slug), size = 300 - i * 22;
-      const g = svg('g', { class: 'mk', style: `animation-delay:${i * 60}ms` });
-      const e = svg('text', { x: st.cx, y: st.cy, 'font-size': size, 'text-anchor': 'middle', 'dominant-baseline': 'central' }); e.textContent = mode.icon; g.append(e);
-      if (i === 0) { const c = svg('text', { x: st.cx + size * 0.45, y: st.cy - size * 0.55, 'font-size': size * 0.6, 'text-anchor': 'middle' }); c.textContent = '👑'; g.append(c); }
-      marks.append(g);
-    }
+    if (sel && paths[sel]) s.append(paths[sel]);   // draw the selected state last so its outline sits on top
     title.textContent = `${mode.icon} ${mode.label}`; desc.textContent = mode.desc;
     const hi = mode.scale === 'recent' ? Y1 : fmt(Math.round(mode.max * 10) / 10), lo = mode.scale === 'recent' ? 1950 : 0;
-    legend.replaceChildren(h('span', {}, lo), h('i', { style: `background:linear-gradient(90deg,${ramp(mode.hue, 0)},${ramp(mode.hue, 0.5)},${ramp(mode.hue, 1)})` }), h('span', {}, hi), mode.time ? null : h('span', { class: 'ct' }, '👑 = leader'));
+    legend.replaceChildren(h('span', {}, lo), h('i', { style: `background:linear-gradient(90deg,${ramp(mode.hue, 0)},${ramp(mode.hue, 0.5)},${ramp(mode.hue, 1)})` }), h('span', {}, hi));
     Object.entries(lensBtns).forEach(([id, b]) => b.setAttribute('aria-pressed', String(id === mode.id)));
     timebar.hidden = !mode.time;
     if (mode.time) { const tot = Object.entries(stats.states).filter(([k]) => k !== 'central').reduce((a, [k]) => a + valueOf(stats, mode, k, year), 0); yearLabel.textContent = `${year} · ${fmt(tot)} laws so far`; slider.value = year; }

@@ -1,3845 +1,2826 @@
 [
  {
   "j": "andaman-nicobar",
-  "id": "ceb9ace9-6763-4649-88e9-cbe7218b9ead",
-  "title": "The Prevention of Illicit Traffic Narcotic Drugs and Psychotropic Substances Act, 1988",
-  "date": "12-07-2024",
-  "why": "year-mismatch"
+  "id": "8d2c9990-f4b3-4190-bfd9-4fa09c9103ee",
+  "title": "Article 240 of constitution",
+  "date": "26-01-1950",
+  "why": "year-from-listing-date",
+  "sev": "approx"
  },
  {
   "j": "andaman-nicobar",
-  "id": "d3d0b0c4-54e9-4582-85d0-c5498b9939b4",
-  "title": "The Motor Vehicle Act, 1939",
-  "date": "09-12-1994",
-  "why": "year-mismatch"
+  "id": "2e59df9f-e2a4-4151-82e4-2c08bd9b86ba",
+  "title": "The Constitution of India",
+  "date": "26-11-1949",
+  "why": "year-from-listing-date",
+  "sev": "approx"
  },
  {
   "j": "andaman-nicobar",
-  "id": "e5d6e1f7-6f58-492e-81f9-5b8b193fa5d6",
-  "title": "Indian Port Act, 1908",
-  "date": "01-04-1989",
-  "why": "year-mismatch"
- },
- {
-  "j": "andhra-pradesh",
-  "id": "f522d9e3-56c7-4f70-b2d8-5c1f31f14a05",
-  "title": "The Andhra Pradesh Members of Police Force (Regulation of Transfers) Act, 1985.",
-  "date": "08-04-1988",
-  "why": "year-mismatch"
- },
- {
-  "j": "andhra-pradesh",
-  "id": "dcfc10fe-fee5-4aca-9532-50a3f2bf835f",
-  "title": "THE ANDHRA PRADESH CO-OPERATIVE SPINNING MILLS (REGULATION) ACT, 1983",
-  "date": "24-09-1985",
-  "why": "year-mismatch"
- },
- {
-  "j": "andhra-pradesh",
-  "id": "379aeac8-7682-4800-bd33-8ec9d84a2dee",
-  "title": "The Andhra Pradesh (Prevention of Speculation in Immovable Property) Act, 1954.",
-  "date": "06-08-0027",
-  "why": "bad-date"
+  "id": "f40a005b-a97e-46fc-869c-4342433e6de9",
+  "title": "The Constitution of India",
+  "date": "26-11-1949",
+  "why": "year-from-listing-date",
+  "sev": "approx"
  },
  {
   "j": "arunachal-pradesh",
-  "id": "036d8dce-43c1-4bad-8901-d03eb4196f2d",
-  "title": "The Factories (Arunachal Pradesh Amendment) Act, 2020",
-  "date": "16-01-2024",
-  "why": "year-mismatch"
+  "id": "74698a2f-31de-4986-9061-bad245d61e21",
+  "title": "THE ARUNACHAL PRADESH STATE ROAD (REGULATION AND DEVELOPMENT)",
+  "date": "01-05-2018",
+  "why": "year-from-listing-date",
+  "sev": "approx"
  },
  {
   "j": "arunachal-pradesh",
   "id": "06148853-5ce0-4336-bfeb-dd5a7c9463ea",
   "title": "The Arunachal Pradesh ( Re-Organisation of Districts) (Amendment) Act, 2022",
   "date": "22-09-2017",
-  "why": "year-mismatch"
+  "why": "listing-date-before-enactment",
+  "sev": "note"
  },
  {
   "j": "arunachal-pradesh",
-  "id": "f47ddbfb-d146-48c0-819d-96b11ab1e08e",
-  "title": "THE GLOBAL UNIVERSITY ARUNACHAL PRADESH ACT, 2015",
-  "date": "18-09-2017",
-  "why": "year-mismatch"
- },
- {
-  "j": "arunachal-pradesh",
-  "id": "ef506c40-9e7c-42cd-b9b3-5486a99ed34a",
-  "title": "THE ARUNACHAL PRADESH HERITAGE ACT, 2015",
-  "date": "15-07-2017",
-  "why": "year-mismatch"
- },
- {
-  "j": "arunachal-pradesh",
-  "id": "3b8b1cd1-e64b-4fd3-8003-ca23d9ad741a",
-  "title": "THE ARUNACHAL PRADESH WATER SUPPLY ACT, 2015",
-  "date": "26-04-2017",
-  "why": "year-mismatch"
- },
- {
-  "j": "arunachal-pradesh",
-  "id": "a53911b2-b0f6-4641-8a85-652b5d55bbda",
-  "title": "THE ARUNACHAL PRADESH LOKAYUKTA ACT, 2014 (Act no. 7 of 2014) as amended in 2019",
-  "date": "16-05-2014",
-  "why": "year-mismatch"
- },
- {
-  "j": "arunachal-pradesh",
-  "id": "75528dd0-1060-40f6-b829-d9279bf17df2",
-  "title": "ASSAM FOREST REGULATION 1891 (7 of 1891)",
-  "date": "28-02-2008",
-  "why": "year-mismatch"
- },
- {
-  "j": "arunachal-pradesh",
-  "id": "3683b492-73f6-420b-b89c-5fa34ef161df",
-  "title": "THE ARUNACHAL PRADESH PANCHAYAT RAJ ACT, 1997",
-  "date": "13-03-2001",
-  "why": "year-mismatch"
+  "id": "8a399673-4e50-4376-9162-e359b77a3493",
+  "title": "THE ARUNACHAL PRADESH RIGHT TO PUBLIC SERVICES ACT",
+  "date": "28-04-2016",
+  "why": "year-from-listing-date",
+  "sev": "approx"
  },
  {
   "j": "arunachal-pradesh",
   "id": "7267865a-1518-4557-a037-3e00ddfc482a",
   "title": "THE ARUNACHAL PRADESH HOMOEOPATHIC COUNCIL ACT, 1998",
   "date": "10-11-1992",
-  "why": "year-mismatch"
+  "why": "listing-date-before-enactment",
+  "sev": "note"
  },
  {
   "j": "arunachal-pradesh",
-  "id": "a66c1b22-74b0-4c89-a794-e93a5ae70ea6",
-  "title": "THE ARUNACHAL PRADESH ANCIENT MONUMENTS, ARCHAEOLOGICAL SITES AND REMAINS PRESERVATION ACT. 1987",
-  "date": "25-05-1990",
-  "why": "year-mismatch"
- },
- {
-  "j": "assam",
-  "id": "1818adfa-dd72-4631-99d1-3cdea0a4e421",
-  "title": "The Assam Shops and Establishment Act, 2022",
-  "date": "21-03-2025",
-  "why": "year-mismatch"
- },
- {
-  "j": "assam",
-  "id": "459e26a4-927e-4f7d-bb66-dedf051c0c16",
-  "title": "The Assam Agricultural Produce and Livestock Marketing (Promotion and Facilitation) Act, 2020",
-  "date": "14-07-2022",
-  "why": "year-mismatch"
- },
- {
-  "j": "assam",
-  "id": "1a1cce56-8b03-431a-8842-01a6371b2147",
-  "title": "The Assam Witch Hunting (Prohibition, Prevention and Protection) Act, 2015",
-  "date": "30-06-2018",
-  "why": "year-mismatch"
- },
- {
-  "j": "assam",
-  "id": "8d97cc9e-c3e4-4dfe-93a5-2d1754dab5a0",
-  "title": "THE ASSAM WITCH HUNTING (PROHIBITION, PREVENTION AND PROTECTION) ACT, 2015 (SINGLE DOCUMENT)",
-  "date": "13-06-2018",
-  "why": "year-mismatch"
- },
- {
-  "j": "assam",
-  "id": "2df3778b-944f-466d-b385-0f8f5d874b79",
-  "title": "The Assam Ground Water Control and Regulation Act, 2012",
-  "date": "02-11-2017",
-  "why": "year-mismatch"
- },
- {
-  "j": "assam",
-  "id": "e85bfdcf-231a-4556-937e-af1b1387fd13",
-  "title": "The Assam College Employees (Provincialisation) (Amendment) Act, 2012",
-  "date": "02-11-2017",
-  "why": "year-mismatch"
- },
- {
-  "j": "assam",
-  "id": "bfd6da42-c2d2-4660-94f6-f09ccf2ae9de",
-  "title": "The Assam Gratuity (Amendment) Act, 2015",
-  "date": "31-07-2017",
-  "why": "year-mismatch"
- },
- {
-  "j": "assam",
-  "id": "12e234b4-1f85-4799-9619-b69d443ff146",
-  "title": "The Assam Kaziranga University Act, 2012 ( Single Document )",
-  "date": "02-10-2016",
-  "why": "year-mismatch"
- },
- {
-  "j": "assam",
-  "id": "481c0a8e-3bac-4242-95a2-550785288607",
-  "title": "THE ASSAM MEDICARE SERVICE PERSONS AND MEDICARE SERVICE INSTITUTIONS (PREVENTION OF VIOLENCE AND DAMAGE TO PROPERTY) ACT, 2011.",
-  "date": "04-02-2013",
-  "why": "year-mismatch"
- },
- {
-  "j": "assam",
-  "id": "6dcc80c8-0dad-4572-9960-b732bb85cc9f",
-  "title": "THE ASSAM MEDICARE SERVICE PERSONS AND MEDICARE SERViCE INSTITUTIONS (PREVENTION OF VIOLENCE AND DAMAGE TO PROPERTY) ACT, 2011",
-  "date": "04-02-2013",
-  "why": "year-mismatch"
- },
- {
-  "j": "assam",
-  "id": "3c9fdd2e-7599-4507-ba11-e7318fa72726",
-  "title": "The Assam State Vigilance Commission Act, 2010",
-  "date": "07-01-2013",
-  "why": "year-mismatch"
- },
- {
-  "j": "assam",
-  "id": "398f2318-938a-4171-934a-cce8eaf9777b",
-  "title": "The Assam Co-operative Societies Act, 2007",
-  "date": "04-02-2012",
-  "why": "year-mismatch"
- },
- {
-  "j": "assam",
-  "id": "0794dc21-47aa-4357-a958-9cfe62950bbf",
-  "title": "The Assam Preventive Detention (Amendment) Act, 2009",
-  "date": "29-12-2011",
-  "why": "year-mismatch"
- },
- {
-  "j": "assam",
-  "id": "4d4429fc-07ae-4525-83cf-ccaf9f91a98d",
-  "title": "The Assam Industrial Establishments (Conferment of Permanent Status to Workmen) Act, 1985",
-  "date": "22-04-1994",
-  "why": "year-mismatch"
- },
- {
-  "j": "assam",
-  "id": "67cf96e4-c8db-49bd-bd53-f77543e58e08",
-  "title": "THE ASSAM INDUSTRIES ESTABLISHMENTS (CONFERMENT OF PERMANENT STATUS TO WORKMEN) ACT, 1985",
-  "date": "22-04-1994",
-  "why": "year-mismatch"
- },
- {
-  "j": "assam",
-  "id": "f514f521-a35e-48dc-b31b-e76d3ada3065",
-  "title": "The Assam Amusements and Betting Tax (Amendment) Act, 1946",
-  "date": "24-11-1993",
-  "why": "year-mismatch"
- },
- {
-  "j": "assam",
-  "id": "0793bc73-d1f9-482d-8059-be4ca35a0a16",
-  "title": "The Assam Lokayukta and Upa-Lokayuktas (Amendment) Act, 1987",
-  "date": "07-11-1992",
-  "why": "year-mismatch"
- },
- {
-  "j": "assam",
-  "id": "4f82dc1f-38f1-436b-a5b0-62d12c378807",
-  "title": "The Assam Fixation of Ceiling on Land Holdings (Amendment) Act, 1986",
-  "date": "25-09-1991",
-  "why": "year-mismatch"
- },
- {
-  "j": "assam",
-  "id": "81a0d0c0-f1d4-47fd-a2d8-1fa792bdde36",
-  "title": "THE ASSAM SERICULTURE (SILK-WORM SEED, COCOON AND SILK YARN CONTROL) ACT, 1987",
-  "date": "25-08-1990",
-  "why": "year-mismatch"
- },
- {
-  "j": "assam",
-  "id": "9d559d58-00b5-4563-b77b-f713d5f941c9",
-  "title": "THE ASSAM SERICULTURE (SILK-WORM SEED, COCOON AND SILK YARN CONTROL) ACT, 1987 (SINGLE DOCUMENT)",
-  "date": "23-08-1990",
-  "why": "year-mismatch"
- },
- {
-  "j": "assam",
-  "id": "4d028db0-25ee-4965-bb0a-19da1e13bbe5",
-  "title": "THE ASSAM PHYSICALLY HANDICAPPED EERSONS (EMPLOYMENT IN FAC'I'ORIEs) ACT, 1986",
-  "date": "07-02-1990",
-  "why": "year-mismatch"
- },
- {
-  "j": "assam",
-  "id": "56272879-ad50-4653-a285-f0c0a6095795",
-  "title": "THE ASSAM PHYSICALLY HANDICAPPED PERSONS (EMPLOYMENT IN FACTORIEs) ACT, 1986",
-  "date": "07-02-1990",
-  "why": "year-mismatch"
- },
- {
-  "j": "assam",
-  "id": "2fedd076-d3d2-42cd-b10c-72389e6d4f46",
-  "title": "The Guwahati Metropolitan Development Authority Act, 1985",
-  "date": "14-11-1987",
-  "why": "year-mismatch"
- },
- {
-  "j": "assam",
-  "id": "e7a06186-12a1-470a-be06-f6d0e4b90417",
-  "title": "THE ASSAM URBAN WATER SUPPLY AND SEWERAGE BOARD ACT. 1985",
-  "date": "09-01-1987",
-  "why": "year-mismatch"
+  "id": "a5e67949-1a28-48fb-831d-de452208173c",
+  "title": "THE ARUNACHAL PRADESH COOPERATIVE SOCIETIES ACT",
+  "date": "30-06-1979",
+  "why": "year-from-listing-date",
+  "sev": "approx"
  },
  {
   "j": "assam",
   "id": "332f9bc7-3600-45f4-b4a5-8dd744cad215",
   "title": "The Assam Tribal Development Authority Act, 2005",
   "date": "10-10-1983",
-  "why": "year-mismatch"
+  "why": "listing-date-before-enactment",
+  "sev": "note"
  },
  {
   "j": "assam",
-  "id": "eedd61a1-274e-4000-9f24-bcce7eac4fd7",
-  "title": "THE TRANSFER OF PROPER TY (ASSAM AMENDMENT) ACT, 1970.",
-  "date": "27-11-1981",
-  "why": "year-mismatch"
- },
- {
-  "j": "assam",
-  "id": "babd213e-0b16-4dfc-8129-173f7e4434e5",
-  "title": "The Assam Agricultural Income Tax (Amendment) Act, 1973",
-  "date": "25-11-1979",
-  "why": "year-mismatch"
- },
- {
-  "j": "assam",
-  "id": "d828de52-d92c-4a8f-95e6-c22cc0b38da0",
-  "title": "The Assam Public Premises (Eviction of Unauthorised Occupants) Act, 1971",
-  "date": "27-10-1976",
-  "why": "year-mismatch"
- },
- {
-  "j": "assam",
-  "id": "9c6f8398-5869-4f81-a65b-5bc50275d94d",
-  "title": "The Assam Public Premises (Eviction of Unauthorised Occupants)Act, 1971 (Single Document)",
-  "date": "23-10-1976",
-  "why": "year-mismatch"
- },
- {
-  "j": "assam",
-  "id": "d9c112c5-3599-4069-b775-07ea8fd3e157",
-  "title": "The Transfer of Property (Assam Amendment) Act, 1970",
-  "date": "15-07-1976",
-  "why": "year-mismatch"
- },
- {
-  "j": "assam",
-  "id": "0a8c84cc-eb8e-466b-b96a-fe0df0edfefd",
-  "title": "The Assam Shops and Establishments Act, 1971",
-  "date": "04-09-1974",
-  "why": "year-mismatch"
- },
- {
-  "j": "assam",
-  "id": "325b3945-47eb-43cb-9ac9-1000432d5cb2",
-  "title": "The Assam Agricultural Produce Market Act, 1972",
-  "date": "03-09-1974",
-  "why": "year-mismatch"
- },
- {
-  "j": "assam",
-  "id": "83bd9617-a6ae-4b05-9092-9cb528f72829",
-  "title": "The Assam State Housing Board Act, 1972",
-  "date": "20-02-1974",
-  "why": "year-mismatch"
- },
- {
-  "j": "assam",
-  "id": "c03706cd-59d8-4893-8960-6cff0c076490",
-  "title": "The Gauhati Municipal Corporation Act, 1969",
-  "date": "08-01-1973",
-  "why": "year-mismatch"
- },
- {
-  "j": "assam",
-  "id": "bcf6855b-caeb-44cb-a38d-9f9e319b6eed",
-  "title": "The Assam Shramik Bahini (Amendment) Act, 1970",
-  "date": "03-01-1972",
-  "why": "year-mismatch"
- },
- {
-  "j": "assam",
-  "id": "8b580deb-e3d2-4703-a2a2-5be601de14da",
-  "title": "The Dibrugarh University (Amendment) Act, 1967",
-  "date": "25-03-1971",
-  "why": "year-mismatch"
- },
- {
-  "j": "assam",
-  "id": "b6888201-3fbd-459f-85ef-73c60f25b21f",
-  "title": "The Assam Slum Areas (Improvement and Clearance) Act, 1959",
-  "date": "05-05-1961",
-  "why": "year-mismatch"
- },
- {
-  "j": "assam",
-  "id": "d1f501a9-7d6c-46da-89f2-1d8b5ee1044a",
-  "title": "THE ASSAM SLUM AREAS ( IMPROVEMENT AND CLEARANCE) ACT, 1959",
-  "date": "22-04-1961",
-  "why": "year-mismatch"
- },
- {
-  "j": "assam",
-  "id": "976a97ea-a7ef-40e9-b651-9d52088ad77a",
-  "title": "The Assam State Acquisition of Lands Belonging to Religious or Charitable Institution of Public Nature Act, 1959",
-  "date": "12-04-1961",
-  "why": "year-mismatch"
- },
- {
-  "j": "assam",
-  "id": "6fec7009-eebe-4c83-a2fb-3f498ef58916",
-  "title": "The Assam Ganja and Bhang Prohibition Act, 1953",
-  "date": "01-06-1959",
-  "why": "year-mismatch"
- },
- {
-  "j": "assam",
-  "id": "16e74563-0b76-4e72-8f27-aa98fcb0d292",
-  "title": "THE ASSAM LUSHAI HILLS DISTRIC f (ACQUISITION OF CHIEFS' RIGHTS) ACT, 1954",
-  "date": "30-06-1958",
-  "why": "year-mismatch"
- },
- {
-  "j": "assam",
-  "id": "d87b13d6-5995-41d8-9def-b1e7e0152a0c",
-  "title": "The Assam Amusements and Betting Tax (Amendment) Act, 1946",
-  "date": "28-03-1958",
-  "why": "year-mismatch"
- },
- {
-  "j": "assam",
-  "id": "0d3cdc56-5640-4b9d-a5c9-99a8bd3addb5",
-  "title": "THE ASSAM MAINTENANCE OF PUBLIC ORDER - ACT, 1947",
-  "date": "28-02-1953",
-  "why": "year-mismatch"
+  "id": "0452d51f-8298-4980-8515-070891c7cc2a",
+  "title": "The Assam Finance (Sales Tax) (Amendment) Act,",
+  "date": "19-07-1980",
+  "why": "year-from-listing-date",
+  "sev": "approx"
  },
  {
   "j": "assam",
   "id": "d4e2a919-c5ff-444d-a2c2-81b8faef4d4e",
   "title": "THE CATTLE-TRESPASS (ASSAM AMENDMENT) ACT, 1986",
   "date": "03-06-1936",
-  "why": "year-mismatch"
- },
- {
-  "j": "assam",
-  "id": "74f9c6fa-b370-428e-ad0d-9f97b6cee95c",
-  "title": "THE ASSAM MONEY LENDERS' ACT, 1934.",
-  "date": "15-09-0032",
-  "why": "bad-date"
- },
- {
-  "j": "assam",
-  "id": "c3faea88-69ab-412a-89eb-ea767756d961",
-  "title": "The Assam Sales Tax (Amendment) Act, 1959",
-  "date": "09-09-0032",
-  "why": "bad-date"
- },
- {
-  "j": "assam",
-  "id": "4bdb8f2a-0dcc-4f76-9c7c-8d6da8ab50d9",
-  "title": "The Assam Municipal Corporation Act, 2022",
-  "date": "05-10-0021",
-  "why": "bad-date"
+  "why": "listing-date-before-enactment",
+  "sev": "note"
  },
  {
   "j": "bihar",
-  "id": "1bc5f8bc-1821-442f-8c97-c5fb2aa2a7ef",
-  "title": "The Rights of Persons with Disabilities Act, 2016.",
-  "date": "22-01-2021",
-  "why": "year-mismatch"
+  "id": "dacc9fae-3983-4d0f-83be-4010c6ff9a94",
+  "title": "bihar laghu udyami yojna",
+  "date": "16-01-2024",
+  "why": "year-from-listing-date",
+  "sev": "approx"
  },
  {
   "j": "bihar",
-  "id": "d78dc902-76e3-4d63-bf2f-e88eecd7b994",
-  "title": "THE BIHAR STATE HIGHER EDUCATION COUNCIL Act, 2018",
-  "date": "16-01-2020",
-  "why": "year-mismatch"
+  "id": "c7826ac2-cf5d-4e21-b3a4-f2c2012114b9",
+  "title": "Bihar Logistic Policy",
+  "date": "09-12-2023",
+  "why": "year-from-listing-date",
+  "sev": "approx"
  },
  {
   "j": "bihar",
-  "id": "4d287028-f244-4197-ab5d-47f89b34fa4d",
-  "title": "REGISTRATION (BIHAR AMENDMENT) ACT, 2010",
-  "date": "29-06-2012",
-  "why": "year-mismatch"
+  "id": "ba123491-791d-40a2-8749-288bd4624fa4",
+  "title": "In exercise of powers conferred under the prviso to Article-309 of the Constitution of india",
+  "date": "13-07-2023",
+  "why": "year-from-listing-date",
+  "sev": "approx"
+ },
+ {
+  "j": "bihar",
+  "id": "865c0f22-23d8-43ad-83d6-d99032479247",
+  "title": "Bihar Biofuel policy",
+  "date": "10-07-2023",
+  "why": "year-from-listing-date",
+  "sev": "approx"
+ },
+ {
+  "j": "bihar",
+  "id": "9ccefab7-d1d5-4963-ac5f-58b565cae98c",
+  "title": "Leather & Textile Policy",
+  "date": "03-06-2022",
+  "why": "year-from-listing-date",
+  "sev": "approx"
+ },
+ {
+  "j": "bihar",
+  "id": "792ccc40-3aa2-4106-9e74-7b45b4b23d0c",
+  "title": "MMUY",
+  "date": "13-05-2021",
+  "why": "year-from-listing-date",
+  "sev": "approx"
+ },
+ {
+  "j": "bihar",
+  "id": "67ee36c8-a976-4482-b9e5-85ce17ca5d12",
+  "title": "Bihar Ethonal Policy",
+  "date": "17-03-2021",
+  "why": "year-from-listing-date",
+  "sev": "approx"
+ },
+ {
+  "j": "bihar",
+  "id": "ed5e07e0-b3bb-47cf-bf15-5045e30e28b1",
+  "title": "In exercise of powers conferred by proviso of Act 309 of the Constitution of India.",
+  "date": "11-07-2014",
+  "why": "year-from-listing-date",
+  "sev": "approx"
+ },
+ {
+  "j": "bihar",
+  "id": "c0c14721-5e88-4c64-939c-273496df8b1a",
+  "title": "Enacted under ARTICLE 309 of THE INDIAN CONSTITUTION",
+  "date": "07-06-2011",
+  "why": "year-from-listing-date",
+  "sev": "approx"
+ },
+ {
+  "j": "bihar",
+  "id": "a3404ca5-44c6-41ae-82cc-c205463cf46b",
+  "title": "Enacted under ARTICLE 162 of THE INDIAN CONSTITUTION",
+  "date": "31-12-2005",
+  "why": "year-from-listing-date",
+  "sev": "approx"
  },
  {
   "j": "bihar",
   "id": "32ff8de0-2ecc-4e55-abd3-885a8515eff7",
   "title": "Bihar State Infrastructure Development Enabling Act, 2006",
   "date": "01-10-2004",
-  "why": "year-mismatch"
+  "why": "listing-date-before-enactment",
+  "sev": "note"
+ },
+ {
+  "j": "bihar",
+  "id": "cce792ff-b5e8-4f50-9c18-e803ddfcc2d5",
+  "title": "Bihar Udyog Seva sambhag",
+  "date": "14-09-2002",
+  "why": "year-from-listing-date",
+  "sev": "approx"
  },
  {
   "j": "bihar",
   "id": "f800e855-2fe4-4de0-8744-3c244acd1058",
   "title": "NBFC Act 2002 & Rules 2004",
   "date": "10-09-2002",
-  "why": "year-mismatch"
+  "why": "listing-date-before-enactment",
+  "sev": "note"
  },
  {
   "j": "bihar",
-  "id": "60c94756-2afa-421e-bc71-698850874404",
-  "title": "The Bihar Agricultural Credit Operations and Miscellaneous Provisions (Banks) Act, 1977",
-  "date": "07-05-1983",
-  "why": "year-mismatch"
+  "id": "533b7d13-d4c5-472f-96cf-7ffdf617fe69",
+  "title": "Bihar State Minorities Commision Act",
+  "date": "18-09-1991",
+  "why": "year-from-listing-date",
+  "sev": "approx"
  },
  {
   "j": "bihar",
-  "id": "cbc6e2b5-af0e-423e-8091-01d6318a651a",
-  "title": "BIHAR REGIONAL AREA DEVLOPMENT AUTHORITY ACT 1974",
-  "date": "25-01-1982",
-  "why": "year-mismatch"
+  "id": "8d44cffb-3baa-4883-ae6a-186fbc3963d0",
+  "title": "Handloom",
+  "date": "18-10-1978",
+  "why": "year-from-listing-date",
+  "sev": "approx"
  },
  {
   "j": "bihar",
-  "id": "d63c1fb1-af49-4057-b68d-17e8ec96b0d0",
-  "title": "THe Prisons Act 1894.",
-  "date": "01-01-1957",
-  "why": "year-mismatch"
+  "id": "bde5cca8-7faf-4f36-b9e9-469d4d837581",
+  "title": "Companies Act",
+  "date": "02-04-1965",
+  "why": "year-from-listing-date",
+  "sev": "approx"
  },
  {
   "j": "bihar",
-  "id": "a825fa5c-8a97-4554-8e21-c4ea8e547a54",
-  "title": "Bihar Shops & Establishments Act, 1953",
-  "date": "15-02-1955",
-  "why": "year-mismatch"
+  "id": "eb827dde-e9bf-4410-9579-f9daf0348985",
+  "title": "THE EMPLOYMENT EXCHANGES (COMPULSORY NOTIFICATION OF VACANCIES)",
+  "date": "02-09-1959",
+  "why": "year-from-listing-date",
+  "sev": "approx"
  },
  {
-  "j": "bihar",
-  "id": "0f5270d5-6a3d-4997-8f31-104b435458c2",
-  "title": "BIHAR KHADI & VILLAGE INDUSTRIES ACT 1956",
-  "date": "29-11-0011",
-  "why": "bad-date"
- },
- {
-  "j": "bihar",
-  "id": "197a3621-ebd1-4ff6-b5e2-8fb6b94daae0",
-  "title": "Bihar Contingency Fund (Hindi)",
-  "date": "18-11-0007",
-  "why": "bad-date"
+  "j": "central",
+  "id": "a818ec00-1f01-4c68-9d22-bc727c3edea4",
+  "title": "The Deo Estate Act",
+  "date": "10-03-1886",
+  "why": "year-from-listing-date",
+  "sev": "approx"
  },
  {
   "j": "chandigarh",
-  "id": "cd8e0738-6971-4c9e-b024-637b82e62997",
-  "title": "The Punjab Abadi Deh (Record of Rights) Act, 2021 (Punjab Act No. 8 of 2021).",
-  "date": "06-05-2026",
-  "why": "year-mismatch"
- },
- {
-  "j": "chandigarh",
-  "id": "b5963593-f106-4f62-b23a-c1f6e84e8c98",
-  "title": "The Punjab Excise Act, 1914",
-  "date": "22-06-2020",
-  "why": "year-mismatch"
- },
- {
-  "j": "chandigarh",
-  "id": "909f4867-e148-4a23-87f1-887a398328f3",
-  "title": "The Punjab Privately Managed Recognised Schools Employees (Security of Service) Act, 1979 (as extended to Chandigarh)",
-  "date": "23-05-2018",
-  "why": "year-mismatch"
- },
- {
-  "j": "chandigarh",
-  "id": "517d47f5-c870-41d0-859f-72760769fae7",
-  "title": "The Punjab Regulation of Fee of Unaided Educational Institution Act, 2016 (Punjab Act No. 47 of 2016)",
-  "date": "13-04-2018",
-  "why": "year-mismatch"
- },
- {
-  "j": "chandigarh",
-  "id": "e64e8eb3-ba22-4d4b-9ab8-04c754ddf50e",
-  "title": "The Prison (Punjab Amendment) Act, 2013 (as extended to UT Chandigarh).",
-  "date": "06-09-2016",
-  "why": "year-mismatch"
- },
- {
-  "j": "chandigarh",
-  "id": "5bf70646-1597-4bfa-8b42-8657af2f2500",
-  "title": "THE PUNJAB VALUE ADDED TAX (THIRD AMENDMENT) ACT, 2011",
-  "date": "28-07-2015",
-  "why": "year-mismatch"
- },
- {
-  "j": "chandigarh",
-  "id": "ae5f9de4-1883-4644-b217-776e6f0277f6",
-  "title": "THE ENERGY CONSERVATION ACT, 2001",
-  "date": "24-08-2010",
-  "why": "year-mismatch"
- },
- {
-  "j": "chandigarh",
-  "id": "796a0f6d-3a8f-424a-81db-9199ed1a521c",
-  "title": "The Delhi Prevention of Defacement of Property Act, 2007 (as extended to UT Chandigarh)",
-  "date": "17-01-2009",
-  "why": "year-mismatch"
- },
- {
-  "j": "chandigarh",
-  "id": "bd253ba0-375a-46e3-a688-f4152175f074",
-  "title": "The Punjab Public Moneys (Recovery of Dues) Act 1983",
-  "date": "16-04-1998",
-  "why": "year-mismatch"
- },
- {
-  "j": "chandigarh",
-  "id": "06c797f5-a838-4e68-b004-1504877e7b66",
-  "title": "The Punjab Water Supply and Sewerage Board Act, 1976 (as extended to U.T., Chandigarh).",
-  "date": "01-08-1978",
-  "why": "year-mismatch"
- },
- {
-  "j": "chandigarh",
-  "id": "6d6798ba-6161-4ac2-973f-ef6b6ca0a057",
-  "title": "The Indian stamp (Punjab Amendment) Act, 1974 as extended to UT Chandigarh.",
-  "date": "30-05-1976",
-  "why": "year-mismatch"
- },
- {
-  "j": "chandigarh",
-  "id": "629b9946-4d27-4e03-9d6c-fcc90c4cd157",
-  "title": "The Haryana Housing Board Act 1971 (as extended to Chandigarh)",
-  "date": "13-03-1975",
-  "why": "year-mismatch"
- },
- {
-  "j": "chandigarh",
-  "id": "0e680256-afd8-411c-af00-38bb771da854",
-  "title": "The Punjab Aided Schools (Security of Service) Act, 1969",
-  "date": "27-08-1971",
-  "why": "year-mismatch"
- },
- {
-  "j": "chandigarh",
-  "id": "2afd57d2-9bfc-418d-b223-eabaf9ca555f",
-  "title": "THE STREET VENDORS (PROTECTION OF LIVELIHOOD AND REGULATION OF STREET VENDING) ACT, 2014",
-  "date": "N/A",
-  "why": "bad-date"
+  "id": "8d7d2e05-e49b-43ce-8c49-c49642021ded",
+  "title": "East Punjab Police (Protection of Railways) Act",
+  "date": "13-12-1947",
+  "why": "year-from-listing-date",
+  "sev": "approx"
  },
  {
   "j": "chandigarh",
   "id": "8bffa23f-445c-4215-aefa-dbc45d773a18",
   "title": "THE EAST PUNJAB COTTON (STATISTICS) ACT, 1948",
   "date": "12-04-1943",
-  "why": "year-mismatch"
+  "why": "listing-date-before-enactment",
+  "sev": "note"
  },
  {
   "j": "chandigarh",
   "id": "02153180-c61e-47f2-8385-15930fb981c5",
   "title": "The Provincial Insolvency (Punjab Amendment) Act, 1939",
   "date": "18-04-1930",
-  "why": "year-mismatch"
+  "why": "listing-date-before-enactment",
+  "sev": "note"
  },
  {
   "j": "chhattisgarh",
-  "id": "9105ed02-5418-4f4f-ba25-009ee7831e96",
-  "title": "The Chhattisgarh Vishesh Sashastra Bal Adhiniyam, 1968.",
-  "date": "25-11-9668",
-  "why": "bad-date"
+  "id": "b9a06836-e9ad-44cd-8efa-d6128a3e600f",
+  "title": "Chhattisgarh Special Courts Act,",
+  "date": "08-04-2015",
+  "why": "year-from-listing-date",
+  "sev": "approx"
  },
  {
   "j": "chhattisgarh",
-  "id": "d4cc3d5d-54a1-4281-8d1b-a71c9cb76c49",
-  "title": "THE CIGARETTES AND OTHER TOBACCO PRODUCTS (PROHIBITION OF ADVERTISEMENT AND REGULATION OF TRADE AND COMMERCE, PRODUCTION, SUPPLY AND DISTRIBUTION)(CHHATTISGARH AMENDMENT) ACT, 2021",
-  "date": "01-02-2023",
-  "why": "year-mismatch"
+  "id": "77139284-6c7d-45a1-9f4a-eb5cf24573d5",
+  "title": "THE CHHATTISGARH NIJI VYAVSAYIK SHIKSHAN SANSTHA (PRVESH KA VINIYAMAN AVAM SHULK KA IRDHARAN) ACT,",
+  "date": "01-05-2008",
+  "why": "year-from-listing-date",
+  "sev": "approx"
  },
  {
   "j": "chhattisgarh",
-  "id": "1ae78168-b642-43e2-baae-ca3b917e367f",
-  "title": "Compensatory Afforestation Act, 2016",
-  "date": "06-02-2022",
-  "why": "year-mismatch"
+  "id": "32613fca-cb81-46bd-9ee2-95f2989297ca",
+  "title": "Pandit Sundar Lal Shamra (Open) University C.G. Act",
+  "date": "24-01-2005",
+  "why": "year-from-listing-date",
+  "sev": "approx"
  },
  {
   "j": "chhattisgarh",
-  "id": "cd03465c-6d85-42ee-be6a-1471e9100d86",
-  "title": "Chhattisgarh Police (Amendment) Act, 2007",
-  "date": "28-11-2018",
-  "why": "year-mismatch"
- },
- {
-  "j": "chhattisgarh",
-  "id": "b938fe2f-9601-4549-817b-2c93b46b4c3e",
-  "title": "The Criminal Law (Chhattisgarh Amendment) Act, 2013",
-  "date": "21-07-2015",
-  "why": "year-mismatch"
- },
- {
-  "j": "chhattisgarh",
-  "id": "4f295b63-9133-469d-ab4b-5801135afd16",
-  "title": "The Criminal Law (Chhattisgarh Amendment) (Indian Evidence Act, 1872 (1 of 1872)) Act, 2013",
-  "date": "13-07-2015",
-  "why": "year-mismatch"
- },
- {
-  "j": "chhattisgarh",
-  "id": "3ea65ea3-c3b1-4807-96bd-2beaaba1895a",
-  "title": "The Criminal Law (Chhattisgarh Amendment) (CRPC, 1972 (2 of 1974)) Act, 2013",
-  "date": "13-07-2015",
-  "why": "year-mismatch"
- },
- {
-  "j": "chhattisgarh",
-  "id": "a59122db-d5d1-46e0-b1e3-266bb8c2e2ab",
-  "title": "Criminal Law (CG Amendment) ACT, 2013",
-  "date": "13-07-2015",
-  "why": "year-mismatch"
- },
- {
-  "j": "chhattisgarh",
-  "id": "8e98b595-8805-4ff6-88f2-91fb0f3eb1ed",
-  "title": "Chhattisgarh Protection of Depositors Interest Act, 2005",
-  "date": "13-07-2015",
-  "why": "year-mismatch"
- },
- {
-  "j": "chhattisgarh",
-  "id": "bdc48c7c-24d0-426c-a92a-afa75cf51a52",
-  "title": "Chhattisgarh protection of depositors interest act, 2005",
-  "date": "13-07-2015",
-  "why": "year-mismatch"
- },
- {
-  "j": "chhattisgarh",
-  "id": "c9866044-5fcc-4b02-ae29-2235201186ff",
-  "title": "The Criminal Law (Chhattisgarh Amendment) (IPC, 1860(45 of 1860)) Act, 2013",
-  "date": "13-07-2015",
-  "why": "year-mismatch"
- },
- {
-  "j": "chhattisgarh",
-  "id": "1219913a-c238-4bd5-aed5-f11071beeb29",
-  "title": "The Chhattisgarh agricultural cattle preservation Act, 2004",
-  "date": "03-09-2006",
-  "why": "year-mismatch"
- },
- {
-  "j": "chhattisgarh",
-  "id": "5ad246f4-4d7c-4244-bdf0-7b4e6175f2e2",
-  "title": "The Chhattisgarh Ayurvigyan Parishad Adhiniyam, 1987",
-  "date": "10-07-1990",
-  "why": "year-mismatch"
- },
- {
-  "j": "chhattisgarh",
-  "id": "9d142324-4bfa-4eca-9631-9ccd65139c55",
-  "title": "THE PAYMENT OF GRATUITY ACT, 1972",
-  "date": "06-06-1980",
-  "why": "year-mismatch"
- },
- {
-  "j": "chhattisgarh",
-  "id": "8fe225e7-a551-4e04-92d7-0e5201c72f33",
-  "title": "The Official Language act, 1963. No. 19 of 1958.",
-  "date": "10-05-1963",
-  "why": "year-mismatch"
- },
- {
-  "j": "chhattisgarh",
-  "id": "d99b268f-a3fa-4d84-b9e9-71e7b90b1193",
-  "title": "The Chhattisgarh General Clauses Act, 1957",
-  "date": "01-10-1959",
-  "why": "year-mismatch"
- },
- {
-  "j": "chhattisgarh",
-  "id": "39c33f28-e5dc-4a21-9b7d-a7f1e682163d",
-  "title": "The Ancient Monuments & Archaeological Sites Remains Act 1958 (Amendment & Validation- 2010)",
-  "date": "28-08-1958",
-  "why": "year-mismatch"
+  "id": "b82677d0-b228-4199-a91f-e72e5cf6aced",
+  "title": "Chhattisgarh Shaikshanik Sansthao Mein Pratadna (Ragging) Ka Pratishedh Adhiniyam",
+  "date": "21-01-2002",
+  "why": "year-from-listing-date",
+  "sev": "approx"
  },
  {
   "j": "delhi",
-  "id": "74cc7cd9-3041-47b6-af0f-970adb4ca2fb",
-  "title": "The Delhi Prevention of Defacement of Property Act, 2007",
-  "date": "29-01-2009",
-  "why": "year-mismatch"
+  "id": "2f87fae1-2c47-4779-aa4a-6ae24377b701",
+  "title": "DRTA",
+  "date": "09-01-2019",
+  "why": "year-from-listing-date",
+  "sev": "approx"
  },
  {
   "j": "delhi",
-  "id": "a8ef894a-d5ba-42b8-bffd-44ac824ea2f4",
-  "title": "Delhi Fire Service Act 2007",
+  "id": "3c61b999-d272-4d0e-b38d-21f518090f9c",
+  "title": "Delhi Fire Sevice Act",
   "date": "17-01-2009",
-  "why": "year-mismatch"
+  "why": "year-from-listing-date",
+  "sev": "approx"
+ },
+ {
+  "j": "delhi",
+  "id": "2203d650-b8e1-4315-a4a4-ab6ce1a46193",
+  "title": "The Grant to Social Welfare Institutions/Organisations By the GNCTD",
+  "date": "12-05-2008",
+  "why": "year-from-listing-date",
+  "sev": "approx"
  },
  {
   "j": "delhi",
   "id": "be0c8458-e817-4125-896c-b4105915fbad",
   "title": "THE SEXUALHARASSMENT OF WOMEN AT WORKPLACE (PREVENTION, PROHIBITION AND REDRESSAL) ACT, 2013",
   "date": "13-09-2005",
-  "why": "year-mismatch"
+  "why": "listing-date-before-enactment",
+  "sev": "note"
  },
  {
   "j": "delhi",
-  "id": "4c99366d-b957-4634-8735-6142d42775da",
-  "title": "DCS Act 2003",
-  "date": "24-03-2005",
-  "why": "year-mismatch"
- },
- {
-  "j": "delhi",
-  "id": "deafaa74-4f0e-4988-9cdc-5924eb11b34a",
-  "title": "The Delhi Official Languages Act, 2000",
-  "date": "02-07-2003",
-  "why": "year-mismatch"
- },
- {
-  "j": "delhi",
-  "id": "5f0bebb3-b068-42e2-add2-98283ccbf85d",
-  "title": "The Delhi Nursing Council Act, 1997",
-  "date": "04-03-1999",
-  "why": "year-mismatch"
- },
- {
-  "j": "delhi",
-  "id": "414496ba-e773-4860-8013-bd9766dfb6eb",
-  "title": "Public Records Act, 1993 & Public Records Rules, 1997",
-  "date": "13-01-1999",
-  "why": "year-mismatch"
- },
- {
-  "j": "delhi",
-  "id": "4ad795b1-5b45-4458-8887-05ccc0123fdd",
-  "title": "The Local Government In Delhi (Disqualification For Membership)(Small Family) Act, 1996",
-  "date": "13-04-1998",
-  "why": "year-mismatch"
- },
- {
-  "j": "delhi",
-  "id": "99515f33-1498-4ab4-8d57-472d7ceedce9",
-  "title": "The Delhi Lokayukta and Uplokayukta Act, 1995",
-  "date": "22-09-1997",
-  "why": "year-mismatch"
- },
- {
-  "j": "delhi",
-  "id": "c8336caa-1fa0-4a48-afec-0aea42ac3303",
-  "title": "The Pre-natal Diagnostic Techniques (Regulation and Prevention of Misuse) Act, 1994",
-  "date": "01-01-1996",
-  "why": "year-mismatch"
- },
- {
-  "j": "delhi",
-  "id": "9bc5394c-1c63-434d-80fb-b21266d4ee75",
-  "title": "The Bombay Labour Welfare Fund Act, 1953 as extended to Union Territory of Delhi",
-  "date": "15-12-1986",
-  "why": "year-mismatch"
- },
- {
-  "j": "delhi",
-  "id": "ac106a41-6ddd-46c2-9397-9d1b817f2096",
-  "title": "Delhi Panchayat Raj Act, 1954",
-  "date": "12-05-1956",
-  "why": "year-mismatch"
+  "id": "fae63360-071f-48ad-a878-b56bee470f6a",
+  "title": "Act to provide for the licensing of institutions for women and children",
+  "date": "30-12-1956",
+  "why": "year-from-listing-date",
+  "sev": "approx"
  },
  {
   "j": "delhi",
   "id": "416072ad-37c5-4902-ab08-366a5fec59bf",
   "title": "THE IMMORAL TRAFFIC (PREVENTION) ACT, 1956",
   "date": "09-05-1950",
-  "why": "year-mismatch"
- },
- {
-  "j": "dnh-dd",
-  "id": "f66527de-5960-4b71-8aa2-4a02c6179595",
-  "title": "The Dadra and Nagar Haveli and Damanand Diu Union Territory Tax on Professions, Trades, Callings and Employment Act, 1976",
-  "date": "22-04-2022",
-  "why": "year-mismatch"
- },
- {
-  "j": "dnh-dd",
-  "id": "48bf1a00-be20-4a9e-8e64-8e7a049df053",
-  "title": "The Bombay Prevention of Fragmentation and Consolidation of Holdings Act, 1947",
-  "date": "04-01-2022",
-  "why": "year-mismatch"
- },
- {
-  "j": "dnh-dd",
-  "id": "b9a4ff4a-ad23-4f26-b5e7-8693bf4ca717",
-  "title": "The Dadra and Nagar Haveli and Daman and Diu Municipal Council Regulation, 2004",
-  "date": "04-01-2022",
-  "why": "year-mismatch"
- },
- {
-  "j": "dnh-dd",
-  "id": "5541b122-e355-4648-884d-5b98b70facc5",
-  "title": "The Micro, Small and Medium Enterprises Development Act, 2006",
-  "date": "20-02-2017",
-  "why": "year-mismatch"
- },
- {
-  "j": "dnh-dd",
-  "id": "864504f7-5690-4421-b061-9f0b3034e43b",
-  "title": "The Goa, Daman &amp; Diu Marine Fishing Regulation Act, 1980",
-  "date": "20-01-2012",
-  "why": "year-mismatch"
- },
- {
-  "j": "dnh-dd",
-  "id": "6e9c9161-7728-444b-9838-7a5171940f26",
-  "title": "The Goa Prohibition of Smoking and Spitting Act, 1997",
-  "date": "04-06-2011",
-  "why": "year-mismatch"
- },
- {
-  "j": "dnh-dd",
-  "id": "a400ce75-f7ba-48d8-bb26-b6e59d3d156b",
-  "title": "University Grants Commission Act, 1956",
-  "date": "28-06-2010",
-  "why": "year-mismatch"
- },
- {
-  "j": "dnh-dd",
-  "id": "5aebfe74-c528-4467-b527-7fc187700f1f",
-  "title": "Amendments proposed in the Persons with Disabilities Act, 1995",
-  "date": "04-09-2009",
-  "why": "year-mismatch"
- },
- {
-  "j": "dnh-dd",
-  "id": "09fa4d7d-4864-42b7-a57e-d4b2ccaa258d",
-  "title": "The Societies Registration Act 1860",
-  "date": "09-07-2008",
-  "why": "year-mismatch"
- },
- {
-  "j": "dnh-dd",
-  "id": "07769555-713b-4875-a0d5-4aaccca2956a",
-  "title": "The Drugs and Cosmetics Act, 1940",
-  "date": "30-05-2005",
-  "why": "year-mismatch"
- },
- {
-  "j": "dnh-dd",
-  "id": "6d720570-6a7d-4625-85bf-063e1796ff5c",
-  "title": "Central Sales Tax Act 1956",
-  "date": "13-05-2005",
-  "why": "year-mismatch"
- },
- {
-  "j": "dnh-dd",
-  "id": "0a54d911-9724-4f3c-87d6-b4abda6e25fc",
-  "title": "Animal Improvement Act, 1998",
-  "date": "21-11-2003",
-  "why": "year-mismatch"
+  "why": "listing-date-before-enactment",
+  "sev": "note"
  },
  {
   "j": "dnh-dd",
   "id": "11e9be10-6fb7-4e5d-a67a-7aeceaca45c1",
   "title": "The Information Technology ACT, 2008",
   "date": "09-06-2000",
-  "why": "year-mismatch"
- },
- {
-  "j": "dnh-dd",
-  "id": "5fddd0b1-fc7f-4566-b9d4-0cbb8dc0a659",
-  "title": "The Indian Port Act 1908",
-  "date": "13-07-1999",
-  "why": "year-mismatch"
- },
- {
-  "j": "dnh-dd",
-  "id": "31309ca5-11b9-4836-8f1e-bf48ddc440de",
-  "title": "The Societies Registration Act 1860",
-  "date": "17-07-1998",
-  "why": "year-mismatch"
- },
- {
-  "j": "dnh-dd",
-  "id": "ae9080ee-fe34-410f-af8e-a000ed9d6892",
-  "title": "The Drugs and Magic Remedies (Objectionable Advertisement) Act, 1954",
-  "date": "20-10-1988",
-  "why": "year-mismatch"
+  "why": "listing-date-before-enactment",
+  "sev": "note"
  },
  {
   "j": "dnh-dd",
   "id": "8eb0124d-91a1-4ddd-b3ec-e4a8d31a4344",
   "title": "The Goa, Daman and Diu Labour Welfare Fund Act 1986 and Rule 1990",
   "date": "04-04-1987",
-  "why": "year-mismatch"
+  "why": "listing-date-before-enactment",
+  "sev": "note"
  },
  {
   "j": "dnh-dd",
-  "id": "97d48645-fbdc-48d3-847c-62df2a4dd59b",
-  "title": "Forest (Conservation) Act, 1980 with Amendments Made in 1988",
-  "date": "25-10-1980",
-  "why": "year-mismatch"
- },
- {
-  "j": "dnh-dd",
-  "id": "0cd66ee0-0cef-466e-b4bd-0a697839e32f",
-  "title": "Insurance Act, 1948",
-  "date": "19-04-1975",
-  "why": "year-mismatch"
+  "id": "a3c94581-22d9-4baf-9314-6b58606c7829",
+  "title": "The Constitution of India",
+  "date": "26-04-1975",
+  "why": "year-from-listing-date",
+  "sev": "approx"
  },
  {
   "j": "dnh-dd",
   "id": "535c7fa5-ae28-4c90-a511-4613fbfb1f21",
   "title": "The Goa, Daman and Diu Irrigation Act, 1973 and Rules, 1975",
   "date": "29-12-1973",
-  "why": "year-mismatch"
- },
- {
-  "j": "dnh-dd",
-  "id": "d98c43b8-5523-4f14-bfba-bacfa0af38c6",
-  "title": "The Partnership Act, 1932",
-  "date": "19-10-1973",
-  "why": "year-mismatch"
+  "why": "listing-date-before-enactment",
+  "sev": "note"
  },
  {
   "j": "dnh-dd",
   "id": "8471bb6c-7d5d-4172-9ede-e1154a4b7bed",
   "title": "The Gujarat Lifts, Escalators and Moving Walks Act, 2000",
   "date": "26-01-1971",
-  "why": "year-mismatch"
+  "why": "listing-date-before-enactment",
+  "sev": "note"
  },
  {
   "j": "dnh-dd",
   "id": "a0c61f26-9924-4a7d-923d-81a30b57af65",
   "title": "The Dadra and Nagar Haveli and Daman and Diu Debt Relief Act, 1981",
   "date": "26-01-1971",
-  "why": "year-mismatch"
+  "why": "listing-date-before-enactment",
+  "sev": "note"
  },
  {
   "j": "dnh-dd",
   "id": "035c7dc6-fb48-48b7-bb6c-fbd0eb1d238c",
   "title": "The Building and other Construction Workers (Regulation of Employment and Conditions of Service) Act, 1996",
   "date": "19-08-1966",
-  "why": "year-mismatch"
+  "why": "listing-date-before-enactment",
+  "sev": "note"
  },
  {
   "j": "dnh-dd",
   "id": "e5aa3724-9c6a-49ff-a7ae-1acc58617bf8",
   "title": "The Building and other Construction Workers Welfare Cess Act, 1996",
   "date": "19-08-1966",
-  "why": "year-mismatch"
- },
- {
-  "j": "dnh-dd",
-  "id": "429d9200-9432-4697-b2e4-1cd4adaa3785",
-  "title": "Indian Registration Act 1908",
-  "date": "01-11-1965",
-  "why": "year-mismatch"
- },
- {
-  "j": "dnh-dd",
-  "id": "ee360317-2561-4667-807b-311975d3c220",
-  "title": "The Indian Registration Act 1908",
-  "date": "29-10-1965",
-  "why": "year-mismatch"
- },
- {
-  "j": "dnh-dd",
-  "id": "d44c49ed-20c1-49cb-ab0c-a73856de656b",
-  "title": "The Payment of Wages Act, 1936",
-  "date": "25-05-1964",
-  "why": "year-mismatch"
- },
- {
-  "j": "dnh-dd",
-  "id": "b9f4004e-ae37-4df3-87fa-63e5c4f0280f",
-  "title": "Central Sales Tax Act, 1956",
-  "date": "01-10-1958",
-  "why": "year-mismatch"
+  "why": "listing-date-before-enactment",
+  "sev": "note"
  },
  {
   "j": "dnh-dd",
   "id": "e20f765b-bf1d-4a82-8363-308b800f7a20",
   "title": "The Bombay Land Improvement Schemes Act, 1942 (Bombay Act No. 28 of 1942) (as in force in the State of Gujarat as extended the Union territory of Dadra and Nagar Haveli and Daman and Diu)",
   "date": "04-11-1939",
-  "why": "year-mismatch"
- },
- {
-  "j": "goa",
-  "id": "4ef84738-809c-45c9-85bf-9fa897c155ac",
-  "title": "The Goa Succession, Special Notaries and Inventory Proceeding Act, 2012",
-  "date": "19-09-2016",
-  "why": "year-mismatch"
- },
- {
-  "j": "goa",
-  "id": "e579beca-0b0a-426b-a17e-cc6a2fb8aede",
-  "title": "The Goa Health Services Development Act, 2008",
-  "date": "08-04-2010",
-  "why": "year-mismatch"
- },
- {
-  "j": "goa",
-  "id": "670a65b2-677b-43eb-b9d3-f115b2451640",
-  "title": "The Goa (Quorum in the Legislative Assembly) Act, 2001",
-  "date": "22-02-2007",
-  "why": "year-mismatch"
- },
- {
-  "j": "goa",
-  "id": "09eca04b-555e-409c-b640-0a86718c2dbd",
-  "title": "The Goa Advocates' Welfare Fund Act, 1995",
-  "date": "07-03-1997",
-  "why": "year-mismatch"
+  "why": "listing-date-before-enactment",
+  "sev": "note"
  },
  {
   "j": "goa",
   "id": "11d26770-507a-40c6-81c9-7298f7301dd4",
   "title": "Code of Comunidades of 1961",
   "date": "15-04-1951",
-  "why": "year-mismatch"
- },
- {
-  "j": "goa",
-  "id": "fa4f258c-ba42-4554-a10c-4cd74361047f",
-  "title": "The Goa Investment Promotion Act, 2014",
-  "date": "21-08-0201",
-  "why": "bad-date"
- },
- {
-  "j": "goa",
-  "id": "b2632369-5163-45b3-a885-8ffb82875228",
-  "title": "Goa Fruit and Ornamental Plant Nurseries (Regulation) Act, 1995",
-  "date": "18-09-0022",
-  "why": "bad-date"
- },
- {
-  "j": "goa",
-  "id": "20bb063c-1af1-41d8-981f-404d7baabeba",
-  "title": "The Goa Compulsory Elementary Education Act, 1995",
-  "date": "17-08-0018",
-  "why": "bad-date"
+  "why": "listing-date-before-enactment",
+  "sev": "note"
  },
  {
   "j": "gujarat",
-  "id": "e2d9dfe8-0ec4-4a79-9452-3a7ca130b82f",
-  "title": "the Gujarat Control of Terrorism and Organised Crime Act. 2015.",
-  "date": "05-11-2019",
-  "why": "year-mismatch"
+  "id": "bf61945f-961b-43e1-ab1b-e19381bec8af",
+  "title": "Gujarat Aadhar Act",
+  "date": "06-03-2017",
+  "why": "year-from-listing-date",
+  "sev": "approx"
  },
  {
   "j": "gujarat",
-  "id": "aab9c5d3-3642-4448-8fb1-11fc00cf5c0d",
-  "title": "The Gujarat Educational Institutions Services Tribunal Act, 2006.",
-  "date": "02-11-2013",
-  "why": "year-mismatch"
+  "id": "b671990f-b676-46f6-a3c2-3f6e14342259",
+  "title": "Gujarat Lokayukta Aayog Act",
+  "date": "12-09-2011",
+  "why": "year-from-listing-date",
+  "sev": "approx"
  },
  {
   "j": "gujarat",
-  "id": "45e3f8f4-e4c4-4e7a-bef6-47627f13d0d5",
-  "title": "Gujarat Public Libraries Act,2001",
-  "date": "13-12-2012",
-  "why": "year-mismatch"
+  "id": "9fbb1124-cae2-4366-b365-34d5d09c74d3",
+  "title": "Gujarat Lokayukta Act",
+  "date": "31-07-2009",
+  "why": "year-from-listing-date",
+  "sev": "approx"
  },
  {
   "j": "gujarat",
-  "id": "f5ff4b1f-6a4f-4f50-9fc4-4d1e4bee796b",
-  "title": "Legal Metrology Act 2009",
-  "date": "31-01-2011",
-  "why": "year-mismatch"
+  "id": "c7f4813f-02b3-4992-8209-04b2ff89eb81",
+  "title": "DPC ACT",
+  "date": "29-03-2008",
+  "why": "year-from-listing-date",
+  "sev": "approx"
  },
  {
   "j": "gujarat",
-  "id": "b0d5718e-3653-44aa-beed-7852ea732d8f",
-  "title": "The Gujarat Value Added Tax Act, 2003.",
-  "date": "01-04-2005",
-  "why": "year-mismatch"
+  "id": "c7286b85-c8e4-4d7f-b93c-a43a526e05bf",
+  "title": "Gujarat Civil Services Tribunal Act",
+  "date": "12-01-1973",
+  "why": "year-from-listing-date",
+  "sev": "approx"
  },
  {
   "j": "gujarat",
-  "id": "f625db11-34ac-472e-b8d4-1e788dff0b15",
-  "title": "The Gujarat Agricultural Land Ceiling Act-1960",
-  "date": "31-03-1999",
-  "why": "year-mismatch"
- },
- {
-  "j": "gujarat",
-  "id": "e40bb47a-ba6c-479d-a985-bd0bc592f1fd",
-  "title": "The Bombay Tenancy and Agricultural Lands Act-1948",
-  "date": "31-03-1990",
-  "why": "year-mismatch"
- },
- {
-  "j": "gujarat",
-  "id": "92f332d6-d164-47a9-b973-e2299c0e0f38",
-  "title": "The Gujarat Prevention of Gambling Act, 1887",
-  "date": "05-01-1988",
-  "why": "year-mismatch"
- },
- {
-  "j": "gujarat",
-  "id": "57887f88-ede1-4a25-bcb5-dcca789e41bc",
-  "title": "The Saurashtra Land Reform, 1951",
-  "date": "31-03-1983",
-  "why": "year-mismatch"
- },
- {
-  "j": "gujarat",
-  "id": "846fd923-f2e9-4520-be0e-45a75a7f2266",
-  "title": "The Saurashtra Estates Acquisition Act, 1952",
-  "date": "31-12-1982",
-  "why": "year-mismatch"
- },
- {
-  "j": "gujarat",
-  "id": "b0876531-2e3c-431d-9360-8b8e615c76cb",
-  "title": "The Gujarat Essential Services Maintenance Act,1972",
-  "date": "01-07-1981",
-  "why": "year-mismatch"
- },
- {
-  "j": "gujarat",
-  "id": "8e500e0e-36d5-46df-93c3-4d205d52d137",
-  "title": "The Gujarat Veterinary Practitioners Act 1969",
-  "date": "10-07-1973",
-  "why": "year-mismatch"
- },
- {
-  "j": "gujarat",
-  "id": "0aa0ed22-8047-4fa7-9c02-e662178a7ffa",
-  "title": "The Gujarat Ferries and Inland Vessels Act, 1868",
-  "date": "17-12-1968",
-  "why": "year-mismatch"
- },
- {
-  "j": "gujarat",
-  "id": "4e022474-e98e-47b7-a107-eb4af9c440c8",
-  "title": "The Gujarat Village Police Act, 1867",
-  "date": "21-12-1967",
-  "why": "year-mismatch"
- },
- {
-  "j": "gujarat",
-  "id": "1119db6b-e75c-48a0-a29b-9728c6604553",
-  "title": "the Gujarat Cinemas (Regulation) Act, 2004",
-  "date": "25-11-0023",
-  "why": "bad-date"
- },
- {
-  "j": "haryana",
-  "id": "b5bf5a54-8031-4c41-a8c2-b2bc4f452c25",
-  "title": "The Haryana Re-appropriation Act, 2018 (28 of 2020)",
-  "date": "03-04-2018",
-  "why": "year-mismatch"
- },
- {
-  "j": "haryana",
-  "id": "dc412774-a886-43e9-8be8-460cbf867396",
-  "title": "Bhagat Phool Singh Mahila Vishwavidyalaya Khanpur Kalan Act, 2006 (31 of 2006)",
-  "date": "10-11-2016",
-  "why": "year-mismatch"
- },
- {
-  "j": "haryana",
-  "id": "b6474699-3a66-4624-958a-3a1b6a45cf0b",
-  "title": "The Haryana Right to Service Act, 2014 (4 of 2014)",
-  "date": "15-02-2016",
-  "why": "year-mismatch"
- },
- {
-  "j": "haryana",
-  "id": "f8fdd322-cd42-48e2-99d9-7ea244ce68ef",
-  "title": "The Haryana Clinical Establishments (Registration and Regulation) Act,2014 (6 of 2014) (Adopted the Central Act 23 of 2010)",
-  "date": "22-03-2014",
-  "why": "year-mismatch"
- },
- {
-  "j": "haryana",
-  "id": "aeeafa25-99c8-4c02-abc8-3009c0f38ea9",
-  "title": "The Haryana Development and Regulation of Urban Areas Act, 1975 (8 of1975)",
-  "date": "06-08-2013",
-  "why": "year-mismatch"
+  "id": "b11a8d79-a8d0-47f9-9449-03c6362b7821",
+  "title": "The Gujarat Ancient Monuments and Archaeological Sites and Remains Act",
+  "date": "29-11-1965",
+  "why": "year-from-listing-date",
+  "sev": "approx"
  },
  {
   "j": "haryana",
   "id": "91bc2905-16bc-4412-8e6d-633daf2acb44",
   "title": "Haryana Service of Engineers, Group A PHED (Amendment) Act, 2019",
   "date": "20-03-2009",
-  "why": "year-mismatch"
+  "why": "listing-date-before-enactment",
+  "sev": "note"
  },
  {
   "j": "haryana",
-  "id": "27b43109-98bb-4af1-b118-bf97e7a0ba71",
-  "title": "The Haryana Public Moneys (Recovery of Dues) Act, 1979 (24 of 1979)",
-  "date": "08-10-2008",
-  "why": "year-mismatch"
+  "id": "f09db275-80d6-4bd5-924c-03ac08727bdc",
+  "title": "The Motor Vehicles Act",
+  "date": "14-10-1988",
+  "why": "year-from-listing-date",
+  "sev": "approx"
  },
  {
   "j": "haryana",
-  "id": "6fad73d7-d1c2-4b85-b53d-d00b72164a5c",
-  "title": "Haryana School Education Act 1995",
-  "date": "04-06-1999",
-  "why": "year-mismatch"
- },
- {
-  "j": "haryana",
-  "id": "f46bb24a-5536-490b-97a0-9765bfafb9b5",
-  "title": "The Protection of Civil Rights (PCR) Act, 1955",
-  "date": "31-03-1995",
-  "why": "year-mismatch"
- },
- {
-  "j": "haryana",
-  "id": "71e27d38-0a24-4ba5-9d14-ce952c6a88c9",
-  "title": "The Haryana Co-operative Societies Act, 1984",
-  "date": "14-05-1993",
-  "why": "year-mismatch"
- },
- {
-  "j": "haryana",
-  "id": "3ef76369-f2e0-46ca-a22d-24e00d1c3aec",
-  "title": "The Haryana Legislative Assembly Speaker’s Pension and MedicalFacilities (Retrospective Enforcement) Act, 1980 (25 of 1980)",
-  "date": "25-02-1986",
-  "why": "year-mismatch"
- },
- {
-  "j": "haryana",
-  "id": "b4414b1c-af3b-44b5-9868-2b673fac34e3",
-  "title": "The Haryana Legislative Assembly (Facilities to Members) Act, 1979 (9 of1979)",
-  "date": "17-11-1981",
-  "why": "year-mismatch"
- },
- {
-  "j": "haryana",
-  "id": "734e5064-475d-43e2-9e54-8f0db0d12d64",
-  "title": "The Haryana Cattle Fair Act, 1970",
-  "date": "16-03-1974",
-  "why": "year-mismatch"
- },
- {
-  "j": "haryana",
-  "id": "fe3a4645-916f-4664-afbf-ac5c1ff8b1b2",
-  "title": "The Haryana Contingency Fund Act, 1966 (2 of 1967)",
-  "date": "05-12-1969",
-  "why": "year-mismatch"
+  "id": "87d61957-e4ae-4fb5-8348-14488759c5ea",
+  "title": "THE HARYANA PREVENTION OF BEGGARY",
+  "date": "18-03-1971",
+  "why": "year-from-listing-date",
+  "sev": "approx"
  },
  {
   "j": "haryana",
   "id": "745a0bc1-8663-4c21-a1ff-a9ce0c724028",
   "title": "Haryana Service of Engineers, Class 1, Public Works Department(Building and Roads Branch),(Public Health Branch) and (Irrigation Branch) respectively Act, 1995",
   "date": "01-11-1966",
-  "why": "year-mismatch"
+  "why": "listing-date-before-enactment",
+  "sev": "note"
  },
  {
   "j": "haryana",
   "id": "ab52db15-e04a-4758-a88d-c2f62223a456",
   "title": "The Haryana Service of Engineers, Group A, Irrigation Department Act,2010 (21 of 2010)",
   "date": "01-11-1966",
-  "why": "year-mismatch"
- },
- {
-  "j": "haryana",
-  "id": "f9445137-7d90-4f34-b63c-d115ff6fb740",
-  "title": "The Panchkula Metropolitan Development Authority Act, 2021",
-  "date": "14-03-0015",
-  "why": "bad-date"
- },
- {
-  "j": "himachal-pradesh",
-  "id": "714cef0b-933e-4ba2-b3df-0e903d8a308c",
-  "title": "The Himachal Pradesh Road Infrastructure Protection Act, 2002",
-  "date": "25-03-2009",
-  "why": "year-mismatch"
- },
- {
-  "j": "himachal-pradesh",
-  "id": "02e8109b-7b0b-4902-b21d-ac40e1e9d85f",
-  "title": "The Himachal Pradesh Private Educational Institutions (Regulation) Act, 1997",
-  "date": "19-05-1999",
-  "why": "year-mismatch"
- },
- {
-  "j": "himachal-pradesh",
-  "id": "fcd505ca-c238-40f8-b023-890981f414ce",
-  "title": "The Himachal Pradesh Kisan Pass Book Act, 1996",
-  "date": "07-04-1998",
-  "why": "year-mismatch"
- },
- {
-  "j": "himachal-pradesh",
-  "id": "849f0863-c263-4d17-ac51-45c4bd1f5a5b",
-  "title": "The Himachal Pradesh Aided Colleges (Security of Services of the Employees) Act, 1994",
-  "date": "27-06-1996",
-  "why": "year-mismatch"
- },
- {
-  "j": "himachal-pradesh",
-  "id": "4b8dc20a-a693-4adf-9377-8f5ae9e08d99",
-  "title": "The Himachal Pradesh Minerals (Vesting of Rights) Act, 1983",
-  "date": "28-07-1987",
-  "why": "year-mismatch"
- },
- {
-  "j": "himachal-pradesh",
-  "id": "3031a64e-cda5-4776-97f0-788074c79020",
-  "title": "THE HIMACHAL PRADESH VACCINATION ACT, 1968",
-  "date": "13-01-1975",
-  "why": "year-mismatch"
- },
- {
-  "j": "himachal-pradesh",
-  "id": "b53919e1-f99a-4193-abfe-53ebc7775580",
-  "title": "The Himachal Pradesh Tenancy and Land Reforms Act, 1972",
-  "date": "21-02-1974",
-  "why": "year-mismatch"
- },
- {
-  "j": "himachal-pradesh",
-  "id": "c6f6f0f9-4829-4a91-b02a-302f60a656a9",
-  "title": "The Himachal Pradesh State Aid to Industries Act, 1968",
-  "date": "26-04-1971",
-  "why": "year-mismatch"
- },
- {
-  "j": "himachal-pradesh",
-  "id": "1a67efb1-2ea2-4b4e-ad5c-f80f8a6432ae",
-  "title": "The Himachal Pradesh Armed Bands (Arrest and Detention) Act, 1969",
-  "date": "24-02-1971",
-  "why": "year-mismatch"
- },
- {
-  "j": "himachal-pradesh",
-  "id": "54e076c9-6af4-4380-bc8d-6520e5f362db",
-  "title": "The Himachal Pradesh Armed Bands (Arrest and Detention) Act,1969",
-  "date": "24-02-1971",
-  "why": "year-mismatch"
- },
- {
-  "j": "himachal-pradesh",
-  "id": "0c631bd4-e759-4994-8a5d-511bfc6aef90",
-  "title": "THE HIMACHAL PRADESH ROADSIDE LAND CONTROL ACT, 1968",
-  "date": "06-06-1970",
-  "why": "year-mismatch"
- },
- {
-  "j": "himachal-pradesh",
-  "id": "ab32f184-4159-4528-9d94-3cd33ed9bb4a",
-  "title": "The Himachal Pradesh (Extension of Laws) Act, 1968",
-  "date": "06-06-1970",
-  "why": "year-mismatch"
- },
- {
-  "j": "himachal-pradesh",
-  "id": "f631b844-9450-4536-8a90-8725e60648a8",
-  "title": "THE HIMACHAL PRADESH URBAN ESTATES (DEVELOPMENT AND REGULATION ACT, 1968",
-  "date": "20-03-1970",
-  "why": "year-mismatch"
- },
- {
-  "j": "himachal-pradesh",
-  "id": "1c8a9972-84ea-4787-b007-f3cb033e3099",
-  "title": "The Himachal Pradesh Livestock and Birds Diseases Act, 1968",
-  "date": "22-01-1970",
-  "why": "year-mismatch"
- },
- {
-  "j": "himachal-pradesh",
-  "id": "74c46ba6-954b-4fac-bc8b-99b29f6425ad",
-  "title": "The Himachal Pradesh Repealing Act, 1954",
-  "date": "11-02-1956",
-  "why": "year-mismatch"
- },
- {
-  "j": "jammu-kashmir",
-  "id": "60b7ba6f-0c61-4f6e-b3ee-e32f35596896",
-  "title": "THE JAMMU AND KASHMIR HIGHWAYS ACT, 2007 (1950 A.D.)",
-  "date": "23-06-2007",
-  "why": "year-mismatch"
- },
- {
-  "j": "jammu-kashmir",
-  "id": "0a3a257e-0ff8-4130-9ac0-821353af64e5",
-  "title": "THE PREVENTION OF RIBBON DEVELOPMENT ACT, 2007 (1950 A . D.)",
-  "date": "23-04-2007",
-  "why": "year-mismatch"
- },
- {
-  "j": "jammu-kashmir",
-  "id": "7c90d68b-da6d-452d-bfbd-a99e74201f29",
-  "title": "THE JAMMU AND KASHMIR STATE EVACUEES’ (ADMINISTRATION OF PROPERTY) ACT, 2006 (1949 A. D.)",
-  "date": "21-09-2006",
-  "why": "year-mismatch"
- },
- {
-  "j": "jammu-kashmir",
-  "id": "32e401a1-ceb0-422f-bc9b-407303d89cc1",
-  "title": "THE JAMMU AND KASHMIR HOME GUARDS ACT, 2006 (1949 A.D.)",
-  "date": "10-06-2006",
-  "why": "year-mismatch"
- },
- {
-  "j": "jammu-kashmir",
-  "id": "e0a0c0a8-3f8a-4377-a130-49bc5e0c9f2e",
-  "title": "THE JAMMU AND KASHMIR MOTOR SPIRIT AND DIESEL OIL(TAXATION OF SALES) ACT, 2005 (1948 A.D.)",
-  "date": "06-11-2005",
-  "why": "year-mismatch"
- },
- {
-  "j": "jammu-kashmir",
-  "id": "38abc928-b8ab-45e0-8059-c1fa16001f60",
-  "title": "THE EGRESS AND INTERNAL MOVEMENT (CONTROL) ORDINANCE, 2005 (1948 A.D.)",
-  "date": "09-07-2005",
-  "why": "year-mismatch"
- },
- {
-  "j": "jammu-kashmir",
-  "id": "45748ea4-4ae0-496b-bbc3-913a4dd9b0a0",
-  "title": "THE ENEMY AGENTS ORDINANCE, 2005 (1948 A.D.)",
-  "date": "12-02-2005",
-  "why": "year-mismatch"
- },
- {
-  "j": "jammu-kashmir",
-  "id": "254ec178-7138-4e9b-a02e-27a9d4f65564",
-  "title": "THE JAMMU AND KASHMIR REGULATION OF ACCOUNTS ACT, 2001 (1944 A.D.).",
-  "date": "18-09-2001",
-  "why": "year-mismatch"
- },
- {
-  "j": "jammu-kashmir",
-  "id": "93914463-e4a8-4211-b81a-8accd97d3229",
-  "title": "THE JAMMU AND KASHMIR LAND REVENUE ACT, 1996 (1939 A.D.)",
-  "date": "01-07-1996",
-  "why": "year-mismatch"
- },
- {
-  "j": "jammu-kashmir",
-  "id": "7c1a76f9-b4fa-49a9-bdeb-a3925025814f",
-  "title": "THE LEVY OF TOLLS ACT, 1995 ( 1938 A. D. )",
-  "date": "01-06-1995",
-  "why": "year-mismatch"
- },
- {
-  "j": "jammu-kashmir",
-  "id": "e6d01b37-452d-4cef-94f9-bf84028d294b",
-  "title": "THE JAMMU AND KASHMIR GOVERNMENT GAZETTE, ACT 1945 (1888 A. D.)",
-  "date": "14-03-1945",
-  "why": "year-mismatch"
+  "why": "listing-date-before-enactment",
+  "sev": "note"
  },
  {
   "j": "jammu-kashmir",
   "id": "20a217ae-db36-4d3e-906e-32de7f31d0f6",
   "title": "THE PREVENTION OF RUM RASUM ACT, 1997 (1947 A.D.)",
   "date": "28-03-1940",
-  "why": "year-mismatch"
- },
- {
-  "j": "jammu-kashmir",
-  "id": "24cd25dd-6af3-4082-8539-8ab9e80fc38c",
-  "title": "THE CIVIL COURTS ACT, 1977 (1920 A. D.)",
-  "date": "08-04-1928",
-  "why": "year-mismatch"
+  "why": "listing-date-before-enactment",
+  "sev": "note"
  },
  {
   "j": "jammu-kashmir",
   "id": "531c2cc1-de34-42ec-92d2-2d7e8cd2ab60",
   "title": "THE POLICE ACT, 1983 (1927 A.D.)",
   "date": "29-01-1923",
-  "why": "year-mismatch"
- },
- {
-  "j": "jharkhand",
-  "id": "c6bda241-6226-4c7e-b24b-7adde63237a7",
-  "title": "The Code of Criminal Procedure (Amendment) Act, 2011",
-  "date": "22-01-2016",
-  "why": "year-mismatch"
- },
- {
-  "j": "jharkhand",
-  "id": "1494c6dd-1b01-4cf3-9fc6-a2579a91cbee",
-  "title": "Jharkhand University of Technology Act 2011 and its ammendment",
-  "date": "12-11-2015",
-  "why": "year-mismatch"
- },
- {
-  "j": "jharkhand",
-  "id": "aa203bf3-86bd-4923-a69a-43432c5c87a3",
-  "title": "THE JHARKHAND FISCAL RESPONSIBILITY AND BUDGET MANAGEMENT (AMENDMENT) ACT, 2012",
-  "date": "03-07-2014",
-  "why": "year-mismatch"
- },
- {
-  "j": "jharkhand",
-  "id": "d0f956c3-6cd7-48e9-a374-9f81f73fb0e7",
-  "title": "JHARKHAND PROTECTION OF INTEREST OF DEPOSITORS (in Financial Establishment) Act, 2011",
-  "date": "15-04-2013",
-  "why": "year-mismatch"
+  "why": "listing-date-before-enactment",
+  "sev": "note"
  },
  {
   "j": "jharkhand",
   "id": "ca8db216-47a9-4378-9d7b-69ef0d9a1302",
   "title": "USHA MARTIN UNIVERSITY ACT 2012(AMENDMENT) ACT, 2018",
   "date": "26-02-2013",
-  "why": "year-mismatch"
+  "why": "listing-date-before-enactment",
+  "sev": "note"
  },
  {
   "j": "jharkhand",
   "id": "949e0586-d6a3-4436-ada4-eef8e7c8ed4e",
   "title": "Sai Nath University, Jharkhand Act, 2012 (AMENDMENT) ACT, 2018",
   "date": "27-04-2012",
-  "why": "year-mismatch"
- },
- {
-  "j": "jharkhand",
-  "id": "7bbe4974-0bd7-437b-a77d-b20e81ee5995",
-  "title": "LAW UNIVERSITY ACT-2010; AMENDMENT 2012",
-  "date": "13-04-2010",
-  "why": "year-mismatch"
+  "why": "listing-date-before-enactment",
+  "sev": "note"
  },
  {
   "j": "jharkhand",
   "id": "69dc3bbb-fbb9-4e55-90a2-22dd94f229f5",
   "title": "National University of Study and Research in Law, Ranchi, Act, 2010",
   "date": "16-04-2008",
-  "why": "year-mismatch"
+  "why": "listing-date-before-enactment",
+  "sev": "note"
  },
  {
   "j": "jharkhand",
-  "id": "59ce5849-908d-4d89-86ab-af5468239bdb",
-  "title": "The Indian Toll (Jharkhand Amendment Act, 2002)",
-  "date": "26-03-2004",
-  "why": "year-mismatch"
+  "id": "2ca734e3-f88e-4422-9336-7724e9af5f39",
+  "title": "Jharkhand Panchayat Raj Act, 2001_English",
+  "date": "10-05-2001",
+  "why": "year-from-listing-date",
+  "sev": "approx"
  },
  {
   "j": "jharkhand",
-  "id": "b658ba86-8075-4817-bdd7-2a7ed5538998",
-  "title": "THE JHARKHAND STATE UNIVERSITY ACT 2000, Adapted and Amendment upto 2019",
-  "date": "06-05-2003",
-  "why": "year-mismatch"
+  "id": "59fcdaf1-b9c0-407d-8564-951fc34d12ed",
+  "title": "Jharkhand Combined Entrance Competitive Examination Board Act",
+  "date": "29-03-2001",
+  "why": "year-from-listing-date",
+  "sev": "approx"
  },
  {
   "j": "jharkhand",
-  "id": "fe31979f-1e8f-4b8c-9da2-ef986670ed7d",
-  "title": "JHARKHAND KHADI AND VILLAGE INDUSTRIES ACT, 1956 (ADOPTED)",
-  "date": "14-11-2002",
-  "why": "year-mismatch"
+  "id": "d3cc8dbd-769a-49c2-a061-765b176c6d43",
+  "title": "Jharkhand Regional Development Authority Act",
+  "date": "15-02-2001",
+  "why": "year-from-listing-date",
+  "sev": "approx"
  },
  {
   "j": "jharkhand",
-  "id": "f1596382-d6f0-4193-9e29-993f565ef965",
-  "title": "Jharkhand State Housing Board Act 2000",
-  "date": "28-08-2002",
-  "why": "year-mismatch"
+  "id": "a10b672c-e5e9-4156-9576-ac79f6c1ef6a",
+  "title": "Bihar Irrigation Act",
+  "date": "15-11-2000",
+  "why": "year-from-listing-date",
+  "sev": "approx"
  },
  {
   "j": "jharkhand",
-  "id": "b73be338-7dd5-470e-bea6-35a47e4ba1ce",
-  "title": "The Bihar Agricultural Credit Operations and Miscellaneous Provisions (Banks) Act, 1977",
-  "date": "30-01-1983",
-  "why": "year-mismatch"
- },
- {
-  "j": "karnataka",
-  "id": "74315195-3186-4ba3-9bb9-085c6c4d03ff",
-  "title": "THE KARNATAKA GOODS AND SERVICES TAX ACT, 2017",
-  "date": "27-06-2019",
-  "why": "year-mismatch"
- },
- {
-  "j": "karnataka",
-  "id": "e1aae450-cd19-4fed-b4ee-2aa5316cf7e8",
-  "title": "The Karnataka Good Samaritan and medical professional (protection and regulation during emergency situations) Act 2016",
-  "date": "24-08-2018",
-  "why": "year-mismatch"
- },
- {
-  "j": "karnataka",
-  "id": "39286190-b56e-4ffa-afe2-c1fd09cc8eb1",
-  "title": "THE KARNATAKA MARITIME BOARD ACT, 2015",
-  "date": "11-08-2017",
-  "why": "year-mismatch"
- },
- {
-  "j": "karnataka",
-  "id": "c5bc117d-7343-4b84-a322-9253d1c35ca3",
-  "title": "THE KARNATAKA COMPULSORY SERVICE 1 XXX1 . BY CANDIDATES COMPLETED MEDICAL COURSES ACT, 2012",
-  "date": "29-05-2015",
-  "why": "year-mismatch"
- },
- {
-  "j": "karnataka",
-  "id": "16e79920-3cf0-48d2-9b00-45c61a5d9c19",
-  "title": "THE KARNATAKA ESSENTIAL SERVICES MAINTENANCE ACT, 2013",
-  "date": "19-05-2015",
-  "why": "year-mismatch"
- },
- {
-  "j": "karnataka",
-  "id": "28f3a214-23d0-4fd6-ae43-7054c5359533",
-  "title": "THE KARNATAKA LAND GRABBING PROHIBITION ACT, 2011",
-  "date": "09-10-2014",
-  "why": "year-mismatch"
- },
- {
-  "j": "karnataka",
-  "id": "fdee3344-f177-42dc-aca2-d597557c2364",
-  "title": "THE KARNATAKA SALES TAX ACT, 1957",
-  "date": "31-07-2013",
-  "why": "year-mismatch"
+  "id": "fe42be0d-c995-4348-8579-2046ecd614e5",
+  "title": "JHARKHAND SHOPS AND ESTABLISHMENT LAWS",
+  "date": "15-02-1955",
+  "why": "year-from-listing-date",
+  "sev": "approx"
  },
  {
   "j": "karnataka",
   "id": "d0bf53d1-db3c-462d-89c2-e7753dc62702",
   "title": "THE NADAPRABHU KEMPEGOWDA HERITAGE AREA DEVELOPMENT AUTHORITY ACT, 2018",
   "date": "12-03-2012",
-  "why": "year-mismatch"
- },
- {
-  "j": "karnataka",
-  "id": "6f0a9c93-c5aa-465f-9f58-6512e4058f34",
-  "title": "THE KARNATAKA REPEALING AND AMENDING (REGIONAL LAWS) ACT, 2009",
-  "date": "26-04-2011",
-  "why": "year-mismatch"
- },
- {
-  "j": "karnataka",
-  "id": "c0b5310c-3263-4d0f-89f0-a761e92cf952",
-  "title": "THE KARNATAKA INLAND FISHERIES (CONSERVATION DEVELOPMENT AND REGULATION) ACT, 1996",
-  "date": "07-07-2003",
-  "why": "year-mismatch"
- },
- {
-  "j": "karnataka",
-  "id": "5f96393b-5a0d-4e8a-9413-67340c6834c3",
-  "title": "THE KARNATAKA PROHIBITION OF SMOKING AND PROTECTION OF HEALTH OF NON-SMOKERS ACT, 2001",
-  "date": "28-02-2003",
-  "why": "year-mismatch"
- },
- {
-  "j": "karnataka",
-  "id": "18aab749-e4c5-4504-82bc-65a442000855",
-  "title": "THE KARNATAKA RENT ACT, 1999",
-  "date": "22-11-2001",
-  "why": "year-mismatch"
- },
- {
-  "j": "karnataka",
-  "id": "6444ab62-7922-4824-82a1-7107e9723520",
-  "title": "THE HINDU RELIGIOUS INSTITUTIONS AND CHARITABLE ENDOWMENTS ACT, 1997",
-  "date": "26-10-2001",
-  "why": "year-mismatch"
- },
- {
-  "j": "karnataka",
-  "id": "0a028bd3-3391-4899-aa7d-2026bae32edb",
-  "title": "THE KARNATAKA SOUHARDA SAHAKARI ACT, 1997",
-  "date": "10-05-2000",
-  "why": "year-mismatch"
- },
- {
-  "j": "karnataka",
-  "id": "2fb2bad4-fff9-4b42-82cc-7921d27c98bc",
-  "title": "THE KARNATAKA STATE OPEN UNIVERSITY ACT, 1992",
-  "date": "08-11-1994",
-  "why": "year-mismatch"
- },
- {
-  "j": "karnataka",
-  "id": "ff650298-6edf-4134-bf7f-822f436f8ffd",
-  "title": "THE KARNATAKA KRISHNA BASIN DEVELOPMENT AUTHORITY ACT, 1992",
-  "date": "07-09-1994",
-  "why": "year-mismatch"
- },
- {
-  "j": "karnataka",
-  "id": "4df021f7-a67f-493d-b4ed-d0e5c2d2ee27",
-  "title": "THE KARNATAKA EDUCATION ACT, 1983",
-  "date": "27-10-1993",
-  "why": "year-mismatch"
- },
- {
-  "j": "karnataka",
-  "id": "7490dc8d-8291-49c2-beaa-b200257bdd6c",
-  "title": "THE KARNATAKA FISHING HARBOUR TERMINALS AUTHORITY ACT, 1986",
-  "date": "20-04-1990",
-  "why": "year-mismatch"
- },
- {
-  "j": "karnataka",
-  "id": "0b88f370-fd77-475f-93ab-88016139bc61",
-  "title": "THE KARNATAKA SUPPLY OF FOREST PRODUCE BY GOVERNMENT (REVISION OF AGREEMENTS) ACT, 1987",
-  "date": "03-09-1989",
-  "why": "year-mismatch"
- },
- {
-  "j": "karnataka",
-  "id": "1f168845-9aa7-4aac-831f-fc9c972849a9",
-  "title": "THE KARNATAKA AGRICULTURAL CREDIT PASS BOOK ACT, 1984",
-  "date": "14-01-1986",
-  "why": "year-mismatch"
- },
- {
-  "j": "karnataka",
-  "id": "dfa66eea-ced4-4586-beae-cf19d8f0d167",
-  "title": "THE KARNATAKA STATE CIVIL SERVICES ACT, 1978",
-  "date": "12-07-1985",
-  "why": "year-mismatch"
- },
- {
-  "j": "karnataka",
-  "id": "80ff809c-05ea-4c03-bdb2-3147fbb5162f",
-  "title": "THE KARNATAKA TODDY WORKERS' WELFARE FUND ACT, 1981",
-  "date": "28-04-1984",
-  "why": "year-mismatch"
- },
- {
-  "j": "karnataka",
-  "id": "e876461e-35e6-4581-a419-cbb493ca6cb1",
-  "title": "THE KARNATAKA DEVADASIS (PROHIBITION OF DEDICATION) ACT, 1982.",
-  "date": "11-01-1984",
-  "why": "year-mismatch"
- },
- {
-  "j": "karnataka",
-  "id": "2e3988e4-13a3-4feb-918b-9e7945aea9d9",
-  "title": "THE KARNATAKA MARRIAGES (REGISTRATION AND MISCELLANEOUS PROVISIONS) ACT, 1976.",
-  "date": "15-07-1983",
-  "why": "year-mismatch"
- },
- {
-  "j": "karnataka",
-  "id": "c0b1c569-0f8c-4f93-bbb3-24de748d77d2",
-  "title": "THE KARNATAKA STAMP ACT, 1957",
-  "date": "28-11-1975",
-  "why": "year-mismatch"
- },
- {
-  "j": "karnataka",
-  "id": "b7ebca7e-8474-4d5d-9555-65e9ea3e4867",
-  "title": "THE KARNATAKA TOWN AND COUNTRY PLANNING ACT, 1961",
-  "date": "08-03-1963",
-  "why": "year-mismatch"
- },
- {
-  "j": "karnataka",
-  "id": "68983d38-3548-4988-b2bc-aee2ae940bf8",
-  "title": "THE KARNATAKA ANCIENT AND HISTORICAL MONUMENTS AND ARCHAEOLOGICAL SITES AND REMAINS ACT, 1961.",
-  "date": "15-06-0020",
-  "why": "bad-date"
+  "why": "listing-date-before-enactment",
+  "sev": "note"
  },
  {
   "j": "kerala",
-  "id": "f7c6956a-2b6d-4a85-85c6-a625c4e85547",
-  "title": "THE KERALA AGRICULTURAL INCOME TAX (REPEAL) ACT, 2021",
-  "date": "07-01-2023",
-  "why": "year-mismatch"
+  "id": "33e4523a-d964-4017-972d-4767c1a36834",
+  "title": "Kerala Banning of Unregulated Deposit Schemes Rules",
+  "date": "25-11-2021",
+  "why": "year-from-listing-date",
+  "sev": "approx"
  },
  {
   "j": "kerala",
-  "id": "ae449dae-6e9a-4263-a38d-931460e7fc8b",
-  "title": "Kerala Public Services Act, 1968 (19 of 1968),",
-  "date": "11-02-2021",
-  "why": "year-mismatch"
+  "id": "5cc17c5b-497f-4a5a-9023-be39e46c853e",
+  "title": "KERALA MARITIME BOARD ACT",
+  "date": "16-09-2017",
+  "why": "year-from-listing-date",
+  "sev": "approx"
  },
  {
   "j": "kerala",
-  "id": "cf23af62-f1d8-48a7-8a2d-f76a0bd8633f",
-  "title": "THE COMMONWEALTH TRUST, KOZHIKODE (ACQUISTION AND TRANSFER OF UNDERTAKING) ACT, 2012",
-  "date": "19-02-2018",
-  "why": "year-mismatch"
+  "id": "b848ec16-4672-490b-83d4-43b265a88a85",
+  "title": "The Kerala Prohibition of Charging Exorbitant Interest Act",
+  "date": "27-08-2012",
+  "why": "year-from-listing-date",
+  "sev": "approx"
  },
  {
   "j": "kerala",
-  "id": "b78b246a-e931-4f68-aca9-6995545f89cc",
-  "title": "Higher Education Council ( amendment )Act, 2008",
-  "date": "05-07-2017",
-  "why": "year-mismatch"
+  "id": "1025e246-d4c0-4e6d-9bba-731da3754268",
+  "title": "Kerala Recognition of Trade Union Act",
+  "date": "10-05-2012",
+  "why": "year-from-listing-date",
+  "sev": "approx"
  },
  {
   "j": "kerala",
-  "id": "c9ace12f-83ad-4900-86eb-7ad56f1640e6",
-  "title": "The Kerala Protection of Interests of Depositors in Financial Establishments Act, 2013",
-  "date": "14-12-2015",
-  "why": "year-mismatch"
+  "id": "082398ce-848a-4af1-8ad3-3293da35a46b",
+  "title": "The Kerala Document Writer's , Scribes and Stamp Vendors' Welfare Fund Act",
+  "date": "31-01-2012",
+  "why": "year-from-listing-date",
+  "sev": "approx"
  },
  {
   "j": "kerala",
-  "id": "f7a494a1-e799-4119-9d1b-404842d47301",
-  "title": "The Kerala Protection of Interests of Depositors in Financial Establishments Act 2013",
-  "date": "16-02-2015",
-  "why": "year-mismatch"
+  "id": "9a08a0f3-1fc0-4b9e-aca9-61ce3fb1526a",
+  "title": "Kerala Jewellery Workers Welfare Fund Act",
+  "date": "01-08-2009",
+  "why": "year-from-listing-date",
+  "sev": "approx"
  },
  {
   "j": "kerala",
-  "id": "0d14a8bc-0be4-401c-9a5e-2312ef4e47ea",
-  "title": "The Koodalmanickam Devaswom Act 2005",
-  "date": "23-08-2007",
-  "why": "year-mismatch"
+  "id": "0ff52401-20d2-4747-b7de-36bdbcc46094",
+  "title": "High Court Services (Determination of Retirement age)",
+  "date": "27-12-2008",
+  "why": "year-from-listing-date",
+  "sev": "approx"
  },
  {
   "j": "kerala",
-  "id": "3ce30fc5-fbd6-4a6e-a399-8efc3b951d47",
-  "title": "The Koodamanickam Devaswom Act, 2005",
-  "date": "10-01-2007",
-  "why": "year-mismatch"
+  "id": "3c5e6626-cc89-4208-8547-33a59e33b941",
+  "title": "The Kerala Lottery Agents' and Sellers Welfare Fund Act",
+  "date": "12-07-2008",
+  "why": "year-from-listing-date",
+  "sev": "approx"
+ },
+ {
+  "j": "kerala",
+  "id": "82a70f1b-507a-45d6-af6a-62e72e067a4d",
+  "title": "Anti Social activities (Prevention) Act",
+  "date": "15-10-2007",
+  "why": "year-from-listing-date",
+  "sev": "approx"
  },
  {
   "j": "kerala",
   "id": "996a66c5-4ce5-41bd-86f7-bab7efc27460",
   "title": "The Kerala Kisan Pass Book Act 2025",
   "date": "26-12-2005",
-  "why": "year-mismatch"
+  "why": "listing-date-before-enactment",
+  "sev": "note"
  },
  {
   "j": "kerala",
-  "id": "432155e6-1b55-44af-b9f5-1e120cafc151",
-  "title": "The Motor Transport Workers Welfare Fund Act 1985(amendment)",
-  "date": "12-08-2005",
-  "why": "year-mismatch"
+  "id": "e5a3823e-0cd7-4808-b96e-d3de3afe3e8e",
+  "title": "Local Authorities (Prohibition of Defection )Act",
+  "date": "07-04-1999",
+  "why": "year-from-listing-date",
+  "sev": "approx"
  },
  {
   "j": "kerala",
-  "id": "90715224-200c-47c4-baf6-33b04fe80923",
-  "title": "The Kerala Forest (Vesting and Management of Ecologically Fragile Lands) Act 2003",
-  "date": "08-06-2005",
-  "why": "year-mismatch"
+  "id": "7ca810f0-1aaa-4a65-bab5-a7dcb2cc631c",
+  "title": "kerala bamboo kattuvally pandanus leaf welfare fund act",
+  "date": "10-08-1998",
+  "why": "year-from-listing-date",
+  "sev": "approx"
  },
  {
   "j": "kerala",
-  "id": "d44d21e9-61df-4d17-aafd-5e7177611066",
-  "title": "THE KERALA SPORTS ACT, 2000",
-  "date": "01-06-2002",
-  "why": "year-mismatch"
+  "id": "788ec83c-3547-40de-9298-6ee19f276952",
+  "title": "THE KERALA RATION DEALERS’ WELFARE FUND ACT",
+  "date": "09-08-1998",
+  "why": "year-from-listing-date",
+  "sev": "approx"
  },
  {
   "j": "kerala",
-  "id": "533538a9-5fd2-4ff4-bbdd-c3f5d5f8a82d",
-  "title": "The Kerala (Schedulde Castes and Scheduled Tribes) Regulation of issue of Community Certificates Act, 1996",
-  "date": "20-04-2002",
-  "why": "year-mismatch"
+  "id": "e2f00e5d-3129-4397-9b44-a730f4a75757",
+  "title": "kerala beedi cigar welfare fund act",
+  "date": "16-12-1995",
+  "why": "year-from-listing-date",
+  "sev": "approx"
  },
  {
   "j": "kerala",
-  "id": "4b864c0f-438e-48e4-8c98-7f180e54d76c",
-  "title": "The Kerala Board of Revenue Abolition Act, 1996",
-  "date": "17-03-1998",
-  "why": "year-mismatch"
+  "id": "cd3c3a10-3b8f-4657-8feb-9913dc8f937a",
+  "title": "Kerala Panchayat Raj Act",
+  "date": "23-04-1994",
+  "why": "year-from-listing-date",
+  "sev": "approx"
  },
  {
   "j": "kerala",
-  "id": "a8200b7a-20c4-40a9-af68-68b4acb617d6",
-  "title": "The Kerala Cutchi Memons Act, 1996",
-  "date": "08-01-1998",
-  "why": "year-mismatch"
- },
- {
-  "j": "kerala",
-  "id": "68442c03-33ec-4668-a0cc-748b81d87f02",
-  "title": "THE KERALA PREVENTION OF EVICTION ACT, 1966",
-  "date": "11-11-1996",
-  "why": "year-mismatch"
- },
- {
-  "j": "kerala",
-  "id": "3eca2738-ea0f-4d8a-855b-62476f1ba73e",
-  "title": "The Kerala Cashew Workers' Relief& Welfare Fund Act.1979",
-  "date": "30-07-1984",
-  "why": "year-mismatch"
- },
- {
-  "j": "kerala",
-  "id": "ee346de8-647c-4321-859b-7474653acc2d",
-  "title": "THE KERALA CASHEW WORKERS RELIEF AND WELFARE FUND ACT, 1979",
-  "date": "30-07-1984",
-  "why": "year-mismatch"
- },
- {
-  "j": "kerala",
-  "id": "ab80ce42-fda5-49a0-988b-c188e8d6f899",
-  "title": "The Kerala Buildings (Lease and Rent Control) Act, 1965",
-  "date": "01-03-1984",
-  "why": "year-mismatch"
+  "id": "6b8857c2-62b2-4124-91e3-8739ef6c81a6",
+  "title": "kerala Muncipality Act",
+  "date": "20-04-1993",
+  "why": "year-from-listing-date",
+  "sev": "approx"
  },
  {
   "j": "kerala",
   "id": "c98a3048-56b4-43fa-b3b8-0ca2a859de84",
   "title": "THE KERALA WATER SUPPLY AND SEWERAGE ACT, 1986",
   "date": "01-03-1984",
-  "why": "year-mismatch"
+  "why": "listing-date-before-enactment",
+  "sev": "note"
  },
  {
   "j": "kerala",
   "id": "20b6e47b-8d06-41de-93cd-fc750efa4b5f",
   "title": "1986-ലെ കേരള വൃക്ഷസംരക്ഷണ ആക്റ്റ്",
   "date": "18-06-1983",
-  "why": "year-mismatch"
+  "why": "listing-date-before-enactment",
+  "sev": "note"
  },
  {
   "j": "kerala",
   "id": "e6289ff9-0ef4-474a-a1ef-acd10bce0989",
   "title": "THE KERALA ESSENTIAL ARTICLES CONTROL ACT, 1986",
   "date": "11-03-1982",
-  "why": "year-mismatch"
+  "why": "listing-date-before-enactment",
+  "sev": "note"
  },
  {
   "j": "kerala",
-  "id": "db577c57-11ea-4a4a-8efc-47ce978d258a",
-  "title": "THE KERALA LABOUR WELFARE FUND ACT,1975",
-  "date": "11-04-1977",
-  "why": "year-mismatch"
+  "id": "bb0eeb15-0d08-4cc7-9334-e26130faa145",
+  "title": "The Kerala Labour Welfare Fund Act",
+  "date": "01-05-1977",
+  "why": "year-from-listing-date",
+  "sev": "approx"
  },
  {
   "j": "kerala",
-  "id": "ad77d984-644e-4d3f-8c2b-0c0be65fbf78",
-  "title": "1961-ലെ കേരള അവശ്യ സാധന നിയന്ത്രണ (താല്‍ക്കാലിക അധികാരങ്ങള്‍) ആക്ററ്",
-  "date": "20-07-1976",
-  "why": "year-mismatch"
- },
- {
-  "j": "kerala",
-  "id": "f38d553f-2324-4d68-bc57-81b2ef2ba496",
-  "title": "The kerala Parks, Play field and Open Spaces (Preservation and Regulation )Act, 1968",
-  "date": "20-01-1970",
-  "why": "year-mismatch"
- },
- {
-  "j": "kerala",
-  "id": "8a549f7a-395e-4510-8af1-af78dd0cf268",
-  "title": "The Judicial Proceedings (Validation) Act, 1971",
-  "date": "N/A",
-  "why": "bad-date"
+  "id": "5b8a0d43-9587-4f25-8df3-c6ff769a8645",
+  "title": "KERALA TODDY WORKERS WELFARE FUND ACT",
+  "date": "17-04-1969",
+  "why": "year-from-listing-date",
+  "sev": "approx"
  },
  {
   "j": "kerala",
   "id": "22c0fdb6-314d-4f21-a613-750b53dcd2da",
   "title": "THE KERALA MOTOR TRANSPORT WORKERS' PAYMENT OF FAIR WAGES ACT 1971",
   "date": "01-04-1969",
-  "why": "year-mismatch"
+  "why": "listing-date-before-enactment",
+  "sev": "note"
+ },
+ {
+  "j": "kerala",
+  "id": "68d6e086-7324-43eb-8ed7-5ebb02514c47",
+  "title": "Public Buildings ( Eviction of Unauthorised Occupants)Act",
+  "date": "24-09-1968",
+  "why": "year-from-listing-date",
+  "sev": "approx"
  },
  {
   "j": "kerala",
   "id": "c03516a9-0cde-4ed9-80f7-c850939b6ac5",
   "title": "1971-ലെ തിരുവിതാംകൂര്‍-കൊച്ചി വിദ്യുച്ഛക്തി വിതരണ സര്‍ചാര്‍ജ്ജ് (റദ്ദാക്കല്‍) ആക്റ്റ്",
   "date": "01-04-1968",
-  "why": "year-mismatch"
+  "why": "listing-date-before-enactment",
+  "sev": "note"
  },
  {
   "j": "kerala",
   "id": "32fb8244-0da0-4cc7-bb14-7dacc6d55b46",
   "title": "1971-ലെ തിരുവിതാംകൂര്‍-കൊച്ചി വിദ്യുച്ഛക്തി വിതരണ സര്‍ചാര്‍ജ്ജ് (റദ്ദാക്കല്‍) ആക്റ്റ്",
   "date": "01-04-1968",
-  "why": "year-mismatch"
+  "why": "listing-date-before-enactment",
+  "sev": "note"
  },
  {
   "j": "kerala",
-  "id": "98f7894d-02a7-4f6b-bbf0-bf82a5914ecf",
-  "title": "1963-ലെ കേരള പൊതുജനസംഗമസ്ഥല ആക‍്റ്റ്",
-  "date": "01-08-1965",
-  "why": "year-mismatch"
+  "id": "acbe8198-e776-4e7a-b574-36c8fd125c04",
+  "title": "The Kerala Taxation Laws(Continuation and Validation of Recovery Proceedings)Act",
+  "date": "05-09-1967",
+  "why": "year-from-listing-date",
+  "sev": "approx"
  },
  {
   "j": "kerala",
-  "id": "ad13b557-48c6-4b66-b034-207f2cedcc93",
-  "title": "THE KERALA CONTINGENCY FUND ACT, 1957",
-  "date": "09-01-1963",
-  "why": "year-mismatch"
+  "id": "3cd0ee36-8105-4cca-9bc5-2111fdbf2496",
+  "title": "Kerala Local Authoritie Loans Act",
+  "date": "20-07-1965",
+  "why": "year-from-listing-date",
+  "sev": "approx"
+ },
+ {
+  "j": "kerala",
+  "id": "6bea33a0-d3e8-400c-b156-fb2ef41b3d76",
+  "title": "Buildings (Lease and Rent Control)Act",
+  "date": "07-07-1965",
+  "why": "year-from-listing-date",
+  "sev": "approx"
+ },
+ {
+  "j": "kerala",
+  "id": "96f93f03-c628-49d2-bbae-7b400ee436d3",
+  "title": "Kerala Places of Public Resorts Act",
+  "date": "21-11-1963",
+  "why": "year-from-listing-date",
+  "sev": "approx"
+ },
+ {
+  "j": "kerala",
+  "id": "0e30ab59-a2c9-4395-9c33-fbc60ab86fbf",
+  "title": "THE KERALA SHOPS AND COMMERCIAL ESTABLISHMENTS ACT",
+  "date": "23-12-1960",
+  "why": "year-from-listing-date",
+  "sev": "approx"
+ },
+ {
+  "j": "kerala",
+  "id": "e8452de1-4d1c-4420-ac65-3f9bcd36d3b3",
+  "title": "Kerala Lime Shells (Control)Act",
+  "date": "26-03-1958",
+  "why": "year-from-listing-date",
+  "sev": "approx"
  },
  {
   "j": "kerala",
   "id": "1727ade2-6b1e-405a-930e-5a8a19b66b4b",
   "title": "1968-ലെ കേരള പബ്ലിക്ക് സര്‍വ്വീസുകള്‍ ആക്ററ്",
   "date": "01-11-1956",
-  "why": "year-mismatch"
- },
- {
-  "j": "kerala",
-  "id": "4ae50d49-2cbc-4951-ba8b-a76988ed9de6",
-  "title": "The Legislative Assembly (Removal of Disqualifications) Act, 1951",
-  "date": "11-10-1956",
-  "why": "year-mismatch"
+  "why": "listing-date-before-enactment",
+  "sev": "note"
  },
  {
   "j": "kerala",
   "id": "2dc9a231-d898-4b0e-9b0a-6f74741d0b05",
   "title": "1971-ലെ മദിരാശി പൊതുവില്‍പ്പന നികുതി (വീണ്ടും നടപ്പാക്കലും പ്രത്യേക വ്യവസ്ഥകളും) ആക്റ്റ്",
   "date": "01-04-1951",
-  "why": "year-mismatch"
- },
- {
-  "j": "kerala",
-  "id": "e9c11835-3373-41b6-8e0e-bfaaa8ff9adf",
-  "title": "THE KERALA PUBLIC SERVICE COMMISSION (ADDITIONAL FUNCTIONS AS RESPECTS THE SERVICES UNDER THE KERALA STATE POLLUTION CONTROL BOARD) ACT, 2015)",
-  "date": "06-06-0032",
-  "why": "bad-date"
- },
- {
-  "j": "kerala",
-  "id": "85ec1e34-1c4f-4d60-ade5-66aea231c65f",
-  "title": "The Kerala Automobiles Limited (Validation) of Appointment of Personnel) Act, 2004",
-  "date": "27-03-0021",
-  "why": "bad-date"
- },
- {
-  "j": "kerala",
-  "id": "651bfcf1-d076-45f3-a1b8-09e310347f69",
-  "title": "The Kerala Motor Vehicles (Taxation of Passengers and Goods) Act, 1963 (No.25 of 1963)",
-  "date": "14-08-0020",
-  "why": "bad-date"
- },
- {
-  "j": "kerala",
-  "id": "0ab73173-dd09-40f6-8265-e756cda94727",
-  "title": "Kerala Industrial Establishments (National and Festival Holidays) Act, 1958.",
-  "date": "30-11-0002",
-  "why": "bad-date"
- },
- {
-  "j": "ladakh",
-  "id": "5febeece-0d25-4701-ba21-5c8f55ebc19f",
-  "title": "The Jammu and Kashmir Highways Act, 2007 (1950 A. D.)",
-  "date": "23-03-2007",
-  "why": "year-mismatch"
- },
- {
-  "j": "ladakh",
-  "id": "58d48886-7332-4081-b021-87e6fdd031f1",
-  "title": "Jammu and Kashmir Motor Spirit and Diesel Oil (Taxation of Sales) Act, 2005 (1948 A.D.)",
-  "date": "06-11-2006",
-  "why": "year-mismatch"
- },
- {
-  "j": "ladakh",
-  "id": "debc89b2-31c0-42ab-b99a-5344df9138cb",
-  "title": "The Jammu and Kashmir Home Guards Act, 2006 (1949 A.D.)",
-  "date": "10-05-2006",
-  "why": "year-mismatch"
+  "why": "listing-date-before-enactment",
+  "sev": "note"
  },
  {
   "j": "ladakh",
   "id": "452c8cfb-de39-4e6d-a27c-3a8647ba65b6",
   "title": "The Jammu and Kashmir Kahcharai Act, 2011",
   "date": "21-09-1954",
-  "why": "year-mismatch"
+  "why": "listing-date-before-enactment",
+  "sev": "note"
  },
  {
   "j": "ladakh",
   "id": "6cea0d00-e904-47d6-8f32-d2bc3e0d5e2e",
   "title": "The Police Act, 1983",
   "date": "29-01-1927",
-  "why": "year-mismatch"
+  "why": "listing-date-before-enactment",
+  "sev": "note"
  },
  {
   "j": "ladakh",
   "id": "6ad61fce-734c-493f-8960-d7f50611cb14",
   "title": "The Jammu and Kashmir Ancient Monuments Preservation Act, 1977",
   "date": "08-04-1925",
-  "why": "year-mismatch"
+  "why": "listing-date-before-enactment",
+  "sev": "note"
  },
  {
   "j": "ladakh",
   "id": "df5a2aa9-a520-4d8b-8927-4bdac4178a44",
   "title": "The Probate and Administration Act, 1977",
   "date": "08-04-1925",
-  "why": "year-mismatch"
+  "why": "listing-date-before-enactment",
+  "sev": "note"
  },
  {
   "j": "ladakh",
   "id": "e12b84f6-cb71-45a8-8aef-25389bf3b73d",
   "title": "The Probate and Administration Act, 1977",
   "date": "01-04-1925",
-  "why": "year-mismatch"
+  "why": "listing-date-before-enactment",
+  "sev": "note"
  },
  {
   "j": "ladakh",
   "id": "1926cd6b-bde5-40ed-9f3a-feac32527154",
   "title": "The Civil Courts Act, 1977",
   "date": "11-09-1920",
-  "why": "year-mismatch"
+  "why": "listing-date-before-enactment",
+  "sev": "note"
  },
  {
   "j": "ladakh",
   "id": "e8f3431e-ed1a-4009-8362-7a1e1117534d",
   "title": "THE JAMMU AND KASHMIR EXCISE ACT, 1958",
   "date": "04-12-1901",
-  "why": "year-mismatch"
+  "why": "listing-date-before-enactment",
+  "sev": "note"
  },
  {
   "j": "madhya-pradesh",
-  "id": "d0dd79bf-3c5a-4650-95fb-a70a0e67387c",
-  "title": "Amendments in the schedule of M.P. vidyut shulk adhiniyam 2012",
-  "date": "05-08-2016",
-  "why": "year-mismatch"
- },
- {
-  "j": "madhya-pradesh",
-  "id": "eeb5fbcb-ad16-4cb4-86c4-30e37cc90f29",
-  "title": "Amendments in the schedule of M.P. vidyut shulk adhiniyam 2012",
-  "date": "01-04-2016",
-  "why": "year-mismatch"
- },
- {
-  "j": "madhya-pradesh",
-  "id": "08f79b18-2e1c-43db-a117-d442b48d0933",
-  "title": "Amendments in part C of the schedule of M.P.Vidyut shulk adhiniyam 2012",
-  "date": "08-01-2016",
-  "why": "year-mismatch"
- },
- {
-  "j": "madhya-pradesh",
-  "id": "f7ab67c7-6ea5-4ff2-b352-f178743a49ba",
-  "title": "amendement-2014 Human organ transplantation act 1994",
-  "date": "27-03-2014",
-  "why": "year-mismatch"
- },
- {
-  "j": "madhya-pradesh",
-  "id": "4feb96c3-633b-48e5-aff6-d46c97d78936",
-  "title": "Maharshi Panini Sanskrit Vishwavidyalaya Adhiniyam, 2006",
-  "date": "15-08-2008",
-  "why": "year-mismatch"
+  "id": "6ad0ba32-a6ef-4971-a5cc-60df1e745b3e",
+  "title": "Child Adoption",
+  "date": "17-07-2015",
+  "why": "year-from-listing-date",
+  "sev": "approx"
  },
  {
   "j": "madhya-pradesh",
   "id": "42d40835-dd38-485e-85a7-94c9535a0132",
   "title": "MP AFRC ACT 2013",
   "date": "04-08-2007",
-  "why": "year-mismatch"
+  "why": "listing-date-before-enactment",
+  "sev": "note"
  },
  {
   "j": "madhya-pradesh",
-  "id": "6c35d1cb-a812-41e6-8fdf-417a08fc0130",
-  "title": "MPMC ACT 1987 amended upto 28-01-2017",
-  "date": "29-03-1996",
-  "why": "year-mismatch"
+  "id": "2c7dc42e-b55a-4a30-9578-13db10d9858b",
+  "title": "Paramedical Act",
+  "date": "12-01-2001",
+  "why": "year-from-listing-date",
+  "sev": "approx"
  },
  {
   "j": "madhya-pradesh",
-  "id": "bfb1337a-6aad-485a-949b-50f3f4b70d47",
-  "title": "State Aviation services recruitment rules fourth class, 1987",
-  "date": "08-12-1995",
-  "why": "year-mismatch"
- },
- {
-  "j": "madhya-pradesh",
-  "id": "4e48fa2b-92da-4863-8ca4-98f73e44d4ef",
-  "title": "MADHYA PRADESH KARADHAN ADHINIYAM 1982",
-  "date": "06-05-1985",
-  "why": "year-mismatch"
- },
- {
-  "j": "madhya-pradesh",
-  "id": "7ba558aa-43ee-4fe2-b994-ecb7022656ea",
-  "title": "The Madhya Pradesh Madhyastham Adhikaran Adhiniyam, 1983",
-  "date": "01-03-1985",
-  "why": "year-mismatch"
+  "id": "21da7fb8-2b08-41be-b51d-c3a9cebaa8e0",
+  "title": "The Public Money Recovery Act Lok Dhan Adhiniyam",
+  "date": "02-01-1988",
+  "why": "year-from-listing-date",
+  "sev": "approx"
  },
  {
   "j": "madhya-pradesh",
   "id": "92afca80-cbbd-40ce-9a5f-60d19f46f7a5",
   "title": "The Madhya Pradesh Uchcha Nyayalaya (Khand Nyaypeeth Ko Appeal) Adhiniyam, 2005",
   "date": "01-07-1981",
-  "why": "year-mismatch"
+  "why": "listing-date-before-enactment",
+  "sev": "note"
+ },
+ {
+  "j": "madhya-pradesh",
+  "id": "d279220e-1849-4099-9df7-1636bd232e8d",
+  "title": "M.P. Lok Parishar Bedakhli Act_1974",
+  "date": "26-11-1974",
+  "why": "year-from-listing-date",
+  "sev": "approx"
  },
  {
   "j": "madhya-pradesh",
   "id": "91b416c6-490c-4358-a8b5-39ba5c51f0d1",
   "title": "Madhya Pradesh Griha Nirman Mandal Regulation, 1998",
   "date": "01-07-1973",
-  "why": "year-mismatch"
+  "why": "listing-date-before-enactment",
+  "sev": "note"
  },
  {
   "j": "madhya-pradesh",
   "id": "1f8e9bf5-2fb9-4b25-ad55-2aa1cfed2e6d",
   "title": "Madhya Pradesh Chikitsa Shiksha Sanstha (Niyantran) Adhiniyam, 1973, Amendment Act 1975, Amendment Act 2006",
   "date": "07-04-1973",
-  "why": "year-mismatch"
+  "why": "listing-date-before-enactment",
+  "sev": "note"
  },
  {
   "j": "madhya-pradesh",
-  "id": "5792b500-cb52-49e2-95af-4ff2b786bc1b",
-  "title": "Madhya Pradesh Mantri Vetan tatha Bhatta Adhiniyam, 1972 (30.06.2013 Tak Sanshodhit)",
-  "date": "22-08-1972",
-  "why": "year-mismatch"
- },
- {
-  "j": "madhya-pradesh",
-  "id": "af60833a-371e-4fa7-95d1-a47022131412",
-  "title": "The-Prevention-of-Cruelty-to-Animals-Act-1960",
-  "date": "31-10-1971",
-  "why": "year-mismatch"
+  "id": "d401ccc6-d95d-4068-a7a1-be69b588521c",
+  "title": "ADHIVARSHIKI-AYU",
+  "date": "23-12-1967",
+  "why": "year-from-listing-date",
+  "sev": "approx"
  },
  {
   "j": "madhya-pradesh",
   "id": "3da16aa0-85e8-4189-99a4-23a575094407",
   "title": "The Madhya Pradesh Krishik Pashu Paripakshan Adhiniyam 1959 Evam Shanshodhan Adhiniyam 1986",
   "date": "07-08-1959",
-  "why": "year-mismatch"
+  "why": "listing-date-before-enactment",
+  "sev": "note"
  },
  {
   "j": "madhya-pradesh",
   "id": "33c54a8e-289a-45c5-98fa-e41aac001a8d",
   "title": "The Madhya Bharat Prohibition of Associations Dangerous to the Public Peace Act, Samvat 2005",
   "date": "05-02-1949",
-  "why": "year-mismatch"
+  "why": "listing-date-before-enactment",
+  "sev": "note"
  },
  {
   "j": "madhya-pradesh",
-  "id": "d18c5123-38c5-48d8-b00e-1efaee6f8d38",
-  "title": "The Indian Partnership Act, 1923",
-  "date": "08-04-1932",
-  "why": "year-mismatch"
+  "id": "bfbcfc9d-8f5b-4c21-9592-c7f1a4e74a65",
+  "title": "The Madhya pradesh Police Esteblishment act",
+  "date": "05-05-1947",
+  "why": "year-from-listing-date",
+  "sev": "approx"
  },
  {
   "j": "madhya-pradesh",
-  "id": "965d276d-5afb-44c1-be38-453585b2fb95",
-  "title": "The Madhya Pradesh General Clauses Act 1957",
-  "date": "10-03-0007",
-  "why": "bad-date"
- },
- {
-  "j": "madhya-pradesh",
-  "id": "5f89f98e-73ab-4d12-b3fc-97edb14b1e75",
-  "title": "The Madhya Pradesh Civil Courts Act, 1958",
-  "date": "10-12-0006",
-  "why": "bad-date"
- },
- {
-  "j": "madhya-pradesh",
-  "id": "95a608c9-4255-425e-8c8b-d99a33fc436a",
-  "title": "The Madhya Pradesh Second Extension of Laws Act 1961",
-  "date": "16-06-0006",
-  "why": "bad-date"
- },
- {
-  "j": "madhya-pradesh",
-  "id": "fbaddd3d-1ccc-4da7-a250-f3252a5898ff",
-  "title": "The Madhya Pradesh Extension of Laws Act 1958",
-  "date": "04-05-0006",
-  "why": "bad-date"
+  "id": "359d2782-8a7c-49d0-9935-d0e54fc1f9c9",
+  "title": "MP Excise Act",
+  "date": "01-01-1915",
+  "why": "year-from-listing-date",
+  "sev": "approx"
  },
  {
   "j": "maharashtra",
-  "id": "16ffc318-2d1e-4e2b-8412-9eca6ee7401a",
-  "title": "The Maharashtra Competitive Examination (Prevention of Unfair Means) Act, 2024.",
-  "date": "12-11-2026",
-  "why": "year-mismatch"
- },
- {
-  "j": "maharashtra",
-  "id": "804bc91a-0403-47b8-8e35-a08a95f02d66",
-  "title": "The Maharashtra Lifts, Escalators and Moving Walks Act, 2017.",
-  "date": "01-11-2026",
-  "why": "year-mismatch"
- },
- {
-  "j": "maharashtra",
-  "id": "0f2ff43f-1195-4bfb-8d94-de5edce5ba38",
-  "title": "The Maharashtra Lokayukta Act, 2023.",
-  "date": "08-12-2025",
-  "why": "year-mismatch"
- },
- {
-  "j": "maharashtra",
-  "id": "695d3a8f-6f8d-4df0-b215-4ec4ccc0c17d",
-  "title": "The Maharashtra Agricultural Land Leasing Act, 2017.",
-  "date": "27-06-2023",
-  "why": "year-mismatch"
- },
- {
-  "j": "maharashtra",
-  "id": "00c3ac61-b5fe-485f-add8-a054f95e6206",
-  "title": "The Maharashtra Media Persons and Media Institutions (Prevention of Violence and Damage or Loss to Property) Act, 2017",
-  "date": "08-11-2019",
-  "why": "year-mismatch"
- },
- {
-  "j": "maharashtra",
-  "id": "527820d6-5c83-4fdc-9f94-fb188a3e790b",
-  "title": "The Maharashtra Acupuncture System of Therapy Act, 2015.",
-  "date": "03-04-2017",
-  "why": "year-mismatch"
- },
- {
-  "j": "maharashtra",
-  "id": "f13f02a9-8942-4626-9867-5edb3435c3b4",
-  "title": "The Maharashtra Paramedical Council Act, 2011",
+  "id": "e32c0292-e9fd-4bb9-b2f1-bc7d91a6a79b",
+  "title": "The Maharashtra Civil Courts Act",
   "date": "30-01-2016",
-  "why": "year-mismatch"
+  "why": "year-from-listing-date",
+  "sev": "approx"
  },
  {
   "j": "maharashtra",
-  "id": "cfa7299d-ee00-4110-80d3-db08951b5593",
-  "title": "The Maharashtra Educational Institutions (Regulation of Fee) Act, 2011",
-  "date": "21-03-2014",
-  "why": "year-mismatch"
+  "id": "0267bcc7-4e1e-4c5c-bd0d-d9c03bedc2f5",
+  "title": "The Maharashtra Khadi and Village Industries Act.",
+  "date": "11-04-1960",
+  "why": "year-from-listing-date",
+  "sev": "approx"
  },
  {
   "j": "maharashtra",
-  "id": "c6e550df-c586-4fe9-b3a3-4c60a1f114d0",
-  "title": "The Maharashtra Housing (Regulation and Development) Act, 2012.",
-  "date": "24-02-2014",
-  "why": "year-mismatch"
+  "id": "38ffc1ab-f6a2-4594-90ff-bc0e6717d567",
+  "title": "The Maharashtra Homoeopathic Practitioners' Act.",
+  "date": "18-03-1960",
+  "why": "year-from-listing-date",
+  "sev": "approx"
  },
  {
   "j": "maharashtra",
-  "id": "3e13d5e0-3fb1-4f9a-81bf-b507ce397c3d",
-  "title": "The Maharashtra Groundwater (Development and Management) Act, 2009.",
-  "date": "03-12-2013",
-  "why": "year-mismatch"
+  "id": "81f5479a-6ad2-439e-87c3-46118badd92d",
+  "title": "The Maharashtra Warehouses Act.",
+  "date": "28-01-1960",
+  "why": "year-from-listing-date",
+  "sev": "approx"
  },
  {
   "j": "maharashtra",
-  "id": "992ee1a9-2434-4459-aeab-a73bf68f204a",
-  "title": "The Maharashtra Value Added Tax Act, 2002.",
-  "date": "09-03-2005",
-  "why": "year-mismatch"
+  "id": "08c51f6a-3131-46a0-8994-97fcae1cd250",
+  "title": "The Maharashtra State Commissioners of Police Act",
+  "date": "14-10-1959",
+  "why": "year-from-listing-date",
+  "sev": "approx"
  },
  {
   "j": "maharashtra",
-  "id": "d4d69097-ce4c-4a8f-a075-240869fcff64",
-  "title": "The Maharashtra State Public Services (Reservation for Scheduled Castes, Scheduled Tribes, De-notified Tribes (Vimukta Jatis), Nomadic Tribes, Special Backward Category and Other Backward Classes) Act, 2001.",
-  "date": "22-01-2004",
-  "why": "year-mismatch"
+  "id": "6aa23ca2-9d27-4565-a07b-c75016ede7d1",
+  "title": "The Maharashtra Court-fees Act",
+  "date": "01-08-1959",
+  "why": "year-from-listing-date",
+  "sev": "approx"
  },
  {
   "j": "maharashtra",
-  "id": "94f6bd22-8aae-4ebc-9b02-97f2e2c9509e",
-  "title": "The Maharashtra State Council for Occupational Therapy and Physiotherapy Act, 2002.",
-  "date": "12-01-2004",
-  "why": "year-mismatch"
+  "id": "3263ff53-2ba3-4091-992e-3e10b2f24b18",
+  "title": "The Maharashtra Bandhijama, Udhad and Ugadia Tenures Abolition Act.",
+  "date": "29-05-1959",
+  "why": "year-from-listing-date",
+  "sev": "approx"
  },
  {
   "j": "maharashtra",
-  "id": "2f4be205-ba42-4bd7-af55-46e8d9f336c5",
-  "title": "The Maharashtra Project Affected Persons Rehabilitation Act, 1999",
-  "date": "14-03-2001",
-  "why": "year-mismatch"
+  "id": "fa3a9943-3f2c-486e-a3ea-537c091d318e",
+  "title": "The Maharashtra Non-trading Corporations Act",
+  "date": "30-04-1959",
+  "why": "year-from-listing-date",
+  "sev": "approx"
  },
  {
   "j": "maharashtra",
-  "id": "b69d8ff1-c42a-44d3-8f86-7a1c993f0702",
-  "title": "The Maharashtra Truck Terminal (Regulation of Location) Act, 1995",
-  "date": "12-05-1997",
-  "why": "year-mismatch"
+  "id": "c28d421d-6723-4f5f-8482-91f7359b0ff4",
+  "title": "The Maharashtra Village Panchayats Act.",
+  "date": "23-01-1959",
+  "why": "year-from-listing-date",
+  "sev": "approx"
  },
  {
   "j": "maharashtra",
-  "id": "9e1f00b8-d3a6-4a13-81a6-ed93ae98726e",
-  "title": "the Guardians and Wards Act, 1890.",
-  "date": "21-03-1990",
-  "why": "year-mismatch"
+  "id": "8aea5a85-d5d4-4208-ae67-80916a03f4aa",
+  "title": "The Maharashtra Inferior Village Watans Abolition Act.",
+  "date": "20-01-1959",
+  "why": "year-from-listing-date",
+  "sev": "approx"
  },
  {
   "j": "maharashtra",
-  "id": "879e3a24-f19d-4633-b618-2aa53f2b6730",
-  "title": "The Epidemic Diseases Act, 1897",
-  "date": "01-03-1989",
-  "why": "year-mismatch"
+  "id": "8602f76b-5196-403b-8929-075fd60769c2",
+  "title": "The Maharashtra Tenancy and Agricultural Lands (Vidarbha Region) Act.",
+  "date": "26-12-1958",
+  "why": "year-from-listing-date",
+  "sev": "approx"
  },
  {
   "j": "maharashtra",
-  "id": "cc0872e3-7045-4781-b886-3a2b275b97ef",
-  "title": "The Maharashtra Horticulture Development Corporation Act 1984",
-  "date": "16-11-1988",
-  "why": "year-mismatch"
+  "id": "4cd87b5f-14c3-4ba0-92cb-bf52f9f39107",
+  "title": "The Maharashtra Lotteries (Control and Tax) and Prize Competitions (Tax) Act.",
+  "date": "08-10-1958",
+  "why": "year-from-listing-date",
+  "sev": "approx"
  },
  {
   "j": "maharashtra",
-  "id": "146c13a5-a61e-423c-ad57-68abcc73c699",
-  "title": "The Maharashtra Workmen's Minimum House Rent Allowance Act, 1983",
-  "date": "17-10-1988",
-  "why": "year-mismatch"
+  "id": "59e94420-d8e5-4159-8245-cf4d95c603df",
+  "title": "The Maharashtra Motor Vehicles (Taxation of Passengers) Act",
+  "date": "03-09-1958",
+  "why": "year-from-listing-date",
+  "sev": "approx"
  },
  {
   "j": "maharashtra",
-  "id": "efbdaabb-03bf-488b-9f13-88cc1120e3de",
-  "title": "The Maharashtra Workmen’s Minimum House-rent Allowance Act, 1983.",
-  "date": "17-10-1988",
-  "why": "year-mismatch"
+  "id": "d30633b4-acd0-47be-a13e-5e301b24e622",
+  "title": "The Maharashtra Stamp Act",
+  "date": "11-06-1958",
+  "why": "year-from-listing-date",
+  "sev": "approx"
  },
  {
   "j": "maharashtra",
-  "id": "ae2b6c9d-ccc0-4891-a170-37ae5406c00c",
-  "title": "THE DENTISTS ACT, 1948",
-  "date": "01-07-1987",
-  "why": "year-mismatch"
+  "id": "552523ac-f15d-467f-ab7a-b806e12786c0",
+  "title": "The Maharashtra Relief Undertakings (Special Provisions) Act.",
+  "date": "12-02-1958",
+  "why": "year-from-listing-date",
+  "sev": "approx"
  },
  {
   "j": "maharashtra",
-  "id": "658341c7-4be5-4335-a573-34006647aae2",
-  "title": "THE MAHARASHTRA LEGISLATURE MEMBERS' PENSION ACT, 1976 (Text as On 1st November 2021)",
-  "date": "05-01-1977",
-  "why": "year-mismatch"
+  "id": "f05d0b86-79a9-4e18-b2e1-376d476f3f9f",
+  "title": "The Maharashtra Commissioners of Divisions Act",
+  "date": "10-01-1958",
+  "why": "year-from-listing-date",
+  "sev": "approx"
  },
  {
   "j": "maharashtra",
-  "id": "6f1507fd-2ad6-41d0-9cca-1e98273dcf5e",
-  "title": "THE BOMBAY PREVENTION OF BEGGING ACT, 1959",
-  "date": "02-06-1969",
-  "why": "year-mismatch"
+  "id": "2de01945-f3c8-4dbb-99aa-a7ec7dea76df",
+  "title": "The Maharashtra Shetgi Watan Rights (Ratnagiri) Abolition Act.",
+  "date": "09-01-1957",
+  "why": "year-from-listing-date",
+  "sev": "approx"
  },
  {
   "j": "maharashtra",
-  "id": "f97320f5-f99b-49c6-ba7a-96a815e73a15",
-  "title": "The Hyderabad Atiyat Inquiries Act, 1952.",
-  "date": "05-09-1956",
-  "why": "year-mismatch"
+  "id": "9810ac77-9096-4455-9046-fd96d9f9e96b",
+  "title": "The Maharashtra Legislature Members (Removal of Disqualifications) Act.",
+  "date": "17-12-1956",
+  "why": "year-from-listing-date",
+  "sev": "approx"
  },
  {
   "j": "maharashtra",
-  "id": "a4695f66-76b6-4b84-8630-a0f932537384",
-  "title": "THE TOLLS ON ROADS AND BRIDGES ACT, 1875 (AS MODIFIED UPTO THE 10TH MAY 2016)",
-  "date": "28-12-1875",
-  "why": "year-mismatch"
+  "id": "09b352c9-9ae9-40fe-a2b9-e0b7cf01dd7b",
+  "title": "THE MAHARASHTRA LEGISLATIVE COUNCIL (CHAIRMAN AND DEPUTY CHAIRMAN) AND MAHARASHTRA LEGISLATIVE ASSEBLY (SPEAKER AND DEPUTY SPEAKER) SALARIES AND ALLOWANCE ACT",
+  "date": "30-11-1956",
+  "why": "year-from-listing-date",
+  "sev": "approx"
  },
  {
   "j": "maharashtra",
-  "id": "a356b4a2-a5f7-4bbb-bcd5-30df7d1c45bd",
-  "title": "The Maharashtra Cotton Seeds (Regulation of Supply, Distribution, Sale and Fixation of Sale Price) Act, 2009",
-  "date": "03-07-0200",
-  "why": "bad-date"
+  "id": "01ee5d5f-6228-4cf7-a15c-72bf5588e9af",
+  "title": "THE MAHARASHTRA MINISTERS' SALARIES AND ALLOWANCES ACT",
+  "date": "30-11-1956",
+  "why": "year-from-listing-date",
+  "sev": "approx"
  },
  {
-  "j": "manipur",
-  "id": "473c84a2-3e9c-470a-ab7c-f99e56ed0bd9",
-  "title": "The Manipur Complusory Registration Marriage Act, 2008",
-  "date": "18-10-2013",
-  "why": "year-mismatch"
+  "j": "maharashtra",
+  "id": "90b7869a-8d83-45ab-a3ca-825025e4b8c4",
+  "title": "The Maharashtra Legislature Members’ Salaries and Allowances Act.",
+  "date": "30-11-1956",
+  "why": "year-from-listing-date",
+  "sev": "approx"
+ },
+ {
+  "j": "maharashtra",
+  "id": "bedeebd2-2951-4810-8433-943957236092",
+  "title": "The Maharashtra Contingency Fund Act.",
+  "date": "24-11-1956",
+  "why": "year-from-listing-date",
+  "sev": "approx"
+ },
+ {
+  "j": "maharashtra",
+  "id": "0cbd6cda-8188-4a3d-8f50-485549c1d623",
+  "title": "The Maharashtra Molasses (Control) Act.",
+  "date": "28-06-1956",
+  "why": "year-from-listing-date",
+  "sev": "approx"
+ },
+ {
+  "j": "maharashtra",
+  "id": "8cabccc9-061e-4833-9790-40a02c3a0976",
+  "title": "The Maharashtra Hindu Places of Public Worship (Entry Authorization) Act.",
+  "date": "28-05-1956",
+  "why": "year-from-listing-date",
+  "sev": "approx"
+ },
+ {
+  "j": "maharashtra",
+  "id": "c517cc34-c695-4a84-acd4-fa46ced7948d",
+  "title": "The Maharashtra Aerial Ropeways Act.",
+  "date": "22-02-1956",
+  "why": "year-from-listing-date",
+  "sev": "approx"
+ },
+ {
+  "j": "maharashtra",
+  "id": "b451859b-9ef8-4f92-a106-4d30ff39e4d1",
+  "title": "The Maharashtra Highways Act.",
+  "date": "22-12-1955",
+  "why": "year-from-listing-date",
+  "sev": "approx"
+ },
+ {
+  "j": "maharashtra",
+  "id": "122b3239-0263-4584-a5f0-1bf1c88ca8d3",
+  "title": "The Maharashtra Shilotri Rights (Kolaba) Abolition Act.",
+  "date": "02-12-1955",
+  "why": "year-from-listing-date",
+  "sev": "approx"
+ },
+ {
+  "j": "maharashtra",
+  "id": "4a3d83cf-1cad-4b2a-a217-9be1676a489c",
+  "title": "The Maharashtra Merged Territories Miscellaneous Alienations Abolition Act.",
+  "date": "03-06-1955",
+  "why": "year-from-listing-date",
+  "sev": "approx"
+ },
+ {
+  "j": "maharashtra",
+  "id": "61b38c59-3ef9-4192-b7e8-431f8ec323a2",
+  "title": "The Maharashtra Bhil Naik Inams Abolition Act",
+  "date": "03-06-1955",
+  "why": "year-from-listing-date",
+  "sev": "approx"
+ },
+ {
+  "j": "maharashtra",
+  "id": "c88bde5e-1dbc-4635-8fc6-5cb825cc12d3",
+  "title": "The Maharashtra Merged Territories and Areas (Jagirs Abolition) Act.",
+  "date": "18-06-1954",
+  "why": "year-from-listing-date",
+  "sev": "approx"
+ },
+ {
+  "j": "maharashtra",
+  "id": "43e48f83-4d2b-49e5-aea1-6450582bdbbd",
+  "title": "The Maharashtra Merged Territories (Janjira and Bhor) Khoti Tenure Abolition Act.",
+  "date": "28-12-1953",
+  "why": "year-from-listing-date",
+  "sev": "approx"
+ },
+ {
+  "j": "maharashtra",
+  "id": "4ef9f01d-c36c-4e84-843b-c110d6ee3202",
+  "title": "The Maharashtra Service Inams (Useful to Community) Abolition Act.",
+  "date": "22-12-1953",
+  "why": "year-from-listing-date",
+  "sev": "approx"
+ },
+ {
+  "j": "maharashtra",
+  "id": "c271cb09-c645-471a-97f5-2aabb83173a9",
+  "title": "The Maharashtra Land Tenures Abolition (Recovery of Records) Act",
+  "date": "07-10-1953",
+  "why": "year-from-listing-date",
+  "sev": "approx"
+ },
+ {
+  "j": "maharashtra",
+  "id": "8f215c0e-981b-4343-ac2e-c34745a3e781",
+  "title": "The Maharashtra Kauli and Katuban Tenures (Abolition) Act.",
+  "date": "22-06-1953",
+  "why": "year-from-listing-date",
+  "sev": "approx"
+ },
+ {
+  "j": "maharashtra",
+  "id": "9dceeaa8-00b2-45de-ba29-8821d7a621a3",
+  "title": "The Maharashtra Personal Inams Abolition Act.",
+  "date": "20-06-1953",
+  "why": "year-from-listing-date",
+  "sev": "approx"
+ },
+ {
+  "j": "maharashtra",
+  "id": "4c48bca5-b167-4635-be89-7e3cbc1798fb",
+  "title": "The Maharashtra Labour Welfare Fund Act.",
+  "date": "17-06-1953",
+  "why": "year-from-listing-date",
+  "sev": "approx"
+ },
+ {
+  "j": "maharashtra",
+  "id": "a7ad85b9-1016-445f-a9df-e9851b78118f",
+  "title": "The Maharashtra Cinemas (Regulations) Act.",
+  "date": "17-04-1953",
+  "why": "year-from-listing-date",
+  "sev": "approx"
+ },
+ {
+  "j": "maharashtra",
+  "id": "2e41444e-2ff5-4514-a290-a75a4bee170f",
+  "title": "The Maharashtra State Reserve Police Force Act.",
+  "date": "23-10-1951",
+  "why": "year-from-listing-date",
+  "sev": "approx"
+ },
+ {
+  "j": "maharashtra",
+  "id": "38a742ea-5ead-4e7e-9923-2b513dd3cbb4",
+  "title": "The Maharashtra Police Act.",
+  "date": "11-06-1951",
+  "why": "year-from-listing-date",
+  "sev": "approx"
+ },
+ {
+  "j": "maharashtra",
+  "id": "768f9069-6bb2-49b0-a53d-73293295ff7d",
+  "title": "Maharashtra Public Trusts Act.",
+  "date": "14-08-1950",
+  "why": "year-from-listing-date",
+  "sev": "approx"
+ },
+ {
+  "j": "maharashtra",
+  "id": "9cebb3e7-88f7-4191-a3ba-2b849bf71a05",
+  "title": "The Maharashtra Khoti Abolition Act.",
+  "date": "03-04-1950",
+  "why": "year-from-listing-date",
+  "sev": "approx"
+ },
+ {
+  "j": "maharashtra",
+  "id": "3b6e802c-e9d1-4753-80cd-3c1aa0e23a3a",
+  "title": "The Maharashtra Merged States (Laws) Act",
+  "date": "30-03-1950",
+  "why": "year-from-listing-date",
+  "sev": "approx"
+ },
+ {
+  "j": "maharashtra",
+  "id": "7d8ceefb-93e7-49f8-90ec-24cffaca988e",
+  "title": "The Maharashtra Municipal Corporations Act",
+  "date": "29-12-1949",
+  "why": "year-from-listing-date",
+  "sev": "approx"
+ },
+ {
+  "j": "maharashtra",
+  "id": "83aaa471-b55b-44c6-8cb3-79c6fb911904",
+  "title": "The Maharashtra Land Acquisition Officers Proceedings Validation Act.",
+  "date": "14-10-1949",
+  "why": "year-from-listing-date",
+  "sev": "approx"
+ },
+ {
+  "j": "maharashtra",
+  "id": "0b7bfcb9-c257-473d-9479-0d134b14f633",
+  "title": "The Maharashtra Bhagdari and Narwadari Tenures Abolition Act.",
+  "date": "23-06-1949",
+  "why": "year-from-listing-date",
+  "sev": "approx"
+ },
+ {
+  "j": "maharashtra",
+  "id": "c7a8d1ac-3f73-42d1-b93e-40a28d5e3b56",
+  "title": "The Maharashtra Prohibition Act",
+  "date": "20-05-1949",
+  "why": "year-from-listing-date",
+  "sev": "approx"
+ },
+ {
+  "j": "maharashtra",
+  "id": "ebb51f3a-985d-44a2-bddf-65099059bb00",
+  "title": "The Maharashtra Nursing Homes Registration Act.",
+  "date": "06-05-1949",
+  "why": "year-from-listing-date",
+  "sev": "approx"
+ },
+ {
+  "j": "maharashtra",
+  "id": "bf949449-2d56-425a-9a45-47ae6705571c",
+  "title": "The Maharashtra Anatomy Act.",
+  "date": "22-04-1949",
+  "why": "year-from-listing-date",
+  "sev": "approx"
+ },
+ {
+  "j": "maharashtra",
+  "id": "f7950ddd-a3e3-42e9-8a35-47f5a1d56111",
+  "title": "The Maharashtra Tenancy and Agricultural Lands Act.",
+  "date": "28-12-1948",
+  "why": "year-from-listing-date",
+  "sev": "approx"
+ },
+ {
+  "j": "maharashtra",
+  "id": "62ac99e8-2add-49d9-9559-0edb1bab2f35",
+  "title": "The Maharashtra Land Requisition Act.",
+  "date": "11-04-1948",
+  "why": "year-from-listing-date",
+  "sev": "approx"
+ },
+ {
+  "j": "maharashtra",
+  "id": "362b0a62-280a-4da2-a9d2-2e8438cf8367",
+  "title": "The Maharashtra Forward Contracts Control Act.",
+  "date": "07-02-1948",
+  "why": "year-from-listing-date",
+  "sev": "approx"
+ },
+ {
+  "j": "maharashtra",
+  "id": "f10633a5-5414-42ef-b98c-7135fe1fca02",
+  "title": "The Maharashtra Prevention of Fragmentation and Consolidation of Holdings Act.",
+  "date": "29-01-1948",
+  "why": "year-from-listing-date",
+  "sev": "approx"
+ },
+ {
+  "j": "maharashtra",
+  "id": "17cd0a65-bcc4-44a1-9520-6017c546eba2",
+  "title": "The Maharashtra Agricultural Debtors Relief Act.",
+  "date": "27-05-1947",
+  "why": "year-from-listing-date",
+  "sev": "approx"
+ },
+ {
+  "j": "maharashtra",
+  "id": "7ac85f1e-b028-4969-ba66-8a1690f73474",
+  "title": "The Maharashtra Home Guards Act.",
+  "date": "22-03-1947",
+  "why": "year-from-listing-date",
+  "sev": "approx"
+ },
+ {
+  "j": "maharashtra",
+  "id": "02e45923-444d-433d-9ae8-1c0d99b7dd0f",
+  "title": "The Maharashtra Land Improvement Schemes Act.",
+  "date": "25-01-1943",
+  "why": "year-from-listing-date",
+  "sev": "approx"
+ },
+ {
+  "j": "maharashtra",
+  "id": "0a32759f-bdbc-4c6f-9538-2169f8134b5f",
+  "title": "The Maharashtra Lifts Act.",
+  "date": "17-05-1939",
+  "why": "year-from-listing-date",
+  "sev": "approx"
+ },
+ {
+  "j": "maharashtra",
+  "id": "e4cef664-a478-4da8-b96c-d65651587965",
+  "title": "The Maharashtra Live-stock Improvement Act.",
+  "date": "01-12-1933",
+  "why": "year-from-listing-date",
+  "sev": "approx"
+ },
+ {
+  "j": "maharashtra",
+  "id": "bc802cce-dc97-4731-8e42-191f6c647226",
+  "title": "The Maharashtra Local Fund Audit Act.",
+  "date": "17-09-1930",
+  "why": "year-from-listing-date",
+  "sev": "approx"
+ },
+ {
+  "j": "maharashtra",
+  "id": "202dfe63-1984-4c83-a8b2-5af639b9263f",
+  "title": "The Maharashtra Entertainments Duty Act",
+  "date": "13-01-1923",
+  "why": "year-from-listing-date",
+  "sev": "approx"
+ },
+ {
+  "j": "maharashtra",
+  "id": "30797bc7-2a63-40c1-b32f-865580c33b97",
+  "title": "The Maharashtra Public Conveyances Act.",
+  "date": "17-06-1920",
+  "why": "year-from-listing-date",
+  "sev": "approx"
+ },
+ {
+  "j": "maharashtra",
+  "id": "8b7bb4b2-6836-405d-98ed-3d39e3b07733",
+  "title": "The Maharashtra General Clauses Act.",
+  "date": "30-05-1904",
+  "why": "year-from-listing-date",
+  "sev": "approx"
+ },
+ {
+  "j": "maharashtra",
+  "id": "6ef66499-4802-4a0e-9874-b2f3bf021c8e",
+  "title": "The Bombay Municipal Servants Act.",
+  "date": "15-01-1891",
+  "why": "year-from-listing-date",
+  "sev": "approx"
+ },
+ {
+  "j": "maharashtra",
+  "id": "16520106-e52e-47c8-bac6-88d0a3a09b14",
+  "title": "The Mumbai Municipal Corporation Act.",
+  "date": "14-09-1888",
+  "why": "year-from-listing-date",
+  "sev": "approx"
+ },
+ {
+  "j": "maharashtra",
+  "id": "fc4c394d-2a10-4bb3-a712-314722e48e19",
+  "title": "The Maharashtra Prevention of Gambling Act.",
+  "date": "05-01-1888",
+  "why": "year-from-listing-date",
+  "sev": "approx"
+ },
+ {
+  "j": "maharashtra",
+  "id": "ebf29205-2e69-436b-8d27-c3da0feb4a27",
+  "title": "The Maharashtra Revenue Jurisdiction Act",
+  "date": "28-03-1876",
+  "why": "year-from-listing-date",
+  "sev": "approx"
  },
  {
   "j": "manipur",
   "id": "7203bb4f-41b4-465c-acaf-02633f39e776",
   "title": "The Manipur Municipalities (Fifth Amendment) Act, 2015",
   "date": "30-03-2011",
-  "why": "year-mismatch"
+  "why": "listing-date-before-enactment",
+  "sev": "note"
  },
  {
   "j": "manipur",
-  "id": "ab4307c8-f5e2-40f0-a44f-d649eb7bc933",
-  "title": "The Manipur Home Guards Act, 1989",
-  "date": "17-11-1997",
-  "why": "year-mismatch"
+  "id": "d8b12c4d-23cb-4ab6-bef2-ca4fa497817d",
+  "title": "The Salaries and Allowances of Chairman of the Manipur Legislative Assembly(Hill Areas Committee) Amendment Acts",
+  "date": "03-04-2006",
+  "why": "year-from-listing-date",
+  "sev": "approx"
  },
  {
   "j": "manipur",
-  "id": "55757b90-338a-4c25-b1b2-0c3bed423217",
-  "title": "The Manipur Exhibition of Video Films (Regulation) Act, 1989",
-  "date": "23-01-1995",
-  "why": "year-mismatch"
- },
- {
-  "j": "manipur",
-  "id": "921b2c33-4d68-469d-8f9b-c95f04c68f55",
-  "title": "The Manipur Public Libraries Act, 1988",
-  "date": "09-06-1993",
-  "why": "year-mismatch"
- },
- {
-  "j": "manipur",
-  "id": "62e95e6a-31cb-4fad-96f8-13ca2b4ab9f6",
-  "title": "The Manipur Lotteries Control Act, 1988",
-  "date": "23-07-1992",
-  "why": "year-mismatch"
- },
- {
-  "j": "manipur",
-  "id": "b59e5600-c8e1-424b-8d9a-2a346b3e41ed",
-  "title": "The Manipur Fisheries Act, 1988",
-  "date": "01-02-1992",
-  "why": "year-mismatch"
- },
- {
-  "j": "manipur",
-  "id": "a5d76e5b-8517-4f35-b837-8bc0a8928d89",
-  "title": "The Indian Stamp (Manipur Amendment) Act, 1979",
-  "date": "21-06-1989",
-  "why": "year-mismatch"
- },
- {
-  "j": "manipur",
-  "id": "4247d7eb-2d30-426c-b2e8-4d064de9db5b",
-  "title": "The Manipur Land Laws (Amendment and Validation of Proceedings) Act, 1976",
-  "date": "20-10-1979",
-  "why": "year-mismatch"
+  "id": "7433038c-4a95-41ba-aa0c-bbd956b6d37b",
+  "title": "The Manipur Legislature (Removal of Disqualification) Amendment Acts",
+  "date": "22-04-1975",
+  "why": "year-from-listing-date",
+  "sev": "approx"
  },
  {
   "j": "meghalaya",
   "id": "349eeb9a-fe79-453a-8823-39cc77de9ac9",
   "title": "Techno Global University Act, 2008 (Act No. 5 of 2008)",
   "date": "01-12-2006",
-  "why": "year-mismatch"
+  "why": "listing-date-before-enactment",
+  "sev": "note"
  },
  {
   "j": "mizoram",
-  "id": "0689ca6b-2baa-4ff9-aca8-32193140ef56",
-  "title": "The Mizoram Land Revenue Act, 2013",
-  "date": "21-04-2023",
-  "why": "year-mismatch"
+  "id": "53c8acc2-ecc5-4995-bc6f-833a89a10110",
+  "title": "The Mizoram Private Placement Agencies (Regulation) Act, 201",
+  "date": "17-11-2015",
+  "why": "year-from-listing-date",
+  "sev": "approx"
  },
  {
   "j": "nagaland",
-  "id": "dcee1436-f52c-40d4-8dce-ce2218b5f6b4",
-  "title": "THE NAGALAND GROUNDWATER (REGULATION AND CONTROL OF DEVELOPMENT AND MANAGEMENT) ACT,2020",
-  "date": "03-12-2022",
-  "why": "year-mismatch"
- },
- {
-  "j": "nagaland",
-  "id": "871957dc-1d0e-4afd-bf26-dc6ad5175203",
-  "title": "THE NAGALAND GOODS AND SERVICES TAX (AMENDMENT) ACT, 2019",
-  "date": "12-03-2022",
-  "why": "year-mismatch"
- },
- {
-  "j": "nagaland",
-  "id": "bdf454e7-9e33-44fa-9166-cf5da2656f5b",
-  "title": "The Nagaland Sales Tax, Amendment Act, 2001. An Act to further Amend the Nagaland Sales Tax (Amendment) Act, 1967",
-  "date": "26-03-2001",
-  "why": "year-mismatch"
- },
- {
-  "j": "nagaland",
-  "id": "85e6282b-ed6d-4bb0-9922-652c27585bd5",
-  "title": "The Nagaland (Ownership & Transfer of Land and its Resources Act,1990",
-  "date": "27-05-1993",
-  "why": "year-mismatch"
- },
- {
-  "j": "nagaland",
-  "id": "720730fe-a490-42ad-bb0c-7fdbce5cd89b",
-  "title": "The Nagaland Village Area & Area Councils (Amendment) Act, 1985",
-  "date": "07-04-1987",
-  "why": "year-mismatch"
- },
- {
-  "j": "nagaland",
-  "id": "acc3b6d8-ce07-4fea-a2e5-cc2d4321a044",
-  "title": "The Rules for Administration of Justice &amp; Police in Nagaland (3rd Amendment) Act, 1984",
-  "date": "04-03-1987",
-  "why": "year-mismatch"
+  "id": "e73b6f28-ee48-4b80-aec6-d079b4ee81ae",
+  "title": "The Factories (Extension to Kohima, Mokokchung, Wokha, Zunheboto & Phek District",
+  "date": "06-06-1980",
+  "why": "year-from-listing-date",
+  "sev": "approx"
  },
  {
   "j": "nagaland",
   "id": "900787a0-5c83-4db3-874c-06b83a1f67b5",
   "title": "The Nagaland Live Stock & Poultry Contagious Diseases Act, 1980",
   "date": "10-04-1978",
-  "why": "year-mismatch"
+  "why": "listing-date-before-enactment",
+  "sev": "note"
  },
  {
   "j": "nagaland",
-  "id": "80b19a7b-c104-4e04-8501-2455bb20e9db",
-  "title": "The Nagaland(Sale of Petroleum & Petroleum Products, including Motors Spirit & Lubricant Taxation) Act,1967",
-  "date": "07-09-1976",
-  "why": "year-mismatch"
+  "id": "fd30b21e-c4f2-436d-a678-cb8bcb478720",
+  "title": "The Nagaland Minister's Salaries & Allowances Act.",
+  "date": "04-04-1964",
+  "why": "year-from-listing-date",
+  "sev": "approx"
  },
  {
   "j": "odisha",
-  "id": "3906a613-3d92-4259-b805-5051905052f7",
-  "title": "THE SRI SRI UNIVERSITY ACT, 2009",
-  "date": "01-12-2209",
-  "why": "bad-date"
+  "id": "386c1745-f969-40d0-88e1-820acb7efc6d",
+  "title": "IMPLEMENTATION OF BARISTHA BUNAKAR SAHAYATA YOJANA” (BBSY) FOR WEAVERS OF ODISHA.",
+  "date": "11-04-2017",
+  "why": "year-from-listing-date",
+  "sev": "approx"
  },
  {
   "j": "odisha",
-  "id": "6e24f31f-58c4-45c4-af31-e61ab799ffc2",
-  "title": "THE ODISHA MARITIME BOARD ACT, 2020",
-  "date": "18-02-2022",
-  "why": "year-mismatch"
+  "id": "d72a6f7e-b035-429f-8db1-af860bf11523",
+  "title": "BARISTA_NAGARIKA_TIRTHA_YATRA_YOJANA",
+  "date": "01-02-2016",
+  "why": "year-from-listing-date",
+  "sev": "approx"
  },
  {
   "j": "odisha",
-  "id": "0a9c5063-a9e1-4cb7-8dec-60a831979472",
-  "title": "THE ODISHA LOKAYUKTA ACT, 2014",
-  "date": "23-06-2018",
-  "why": "year-mismatch"
+  "id": "b3fb506b-9e06-4348-b1e6-6bf4fdfd0d83",
+  "title": "Odisha Planning Service",
+  "date": "27-08-2015",
+  "why": "year-from-listing-date",
+  "sev": "approx"
  },
  {
   "j": "odisha",
-  "id": "ab3ee112-950d-4b58-b273-8518862d993b",
-  "title": "THE CENTURION UNIVERSITY OF TECHNOLOGY AND MANAGEMENT, ORISSA ACT, 2010",
-  "date": "27-08-2017",
-  "why": "year-mismatch"
+  "id": "b3206f61-2673-4fb9-97fe-9bfe09059f5a",
+  "title": "Restructuring of the Odisha Veterinary Service Cadre",
+  "date": "24-04-2012",
+  "why": "year-from-listing-date",
+  "sev": "approx"
  },
  {
   "j": "odisha",
-  "id": "8709e815-1dd4-4a0f-8a33-5e42b83039e4",
-  "title": "THE ODISHA INDUSTRIES SERVICE (VALIDATION OF APPOINTMENT OF ASSISTANT MANAGERS AND ASSISTANT DIRECTORS) ACT, 2015",
-  "date": "18-01-2017",
-  "why": "year-mismatch"
+  "id": "8f65e82d-4322-4655-be31-3dc66c9d7639",
+  "title": "Job Chart of Veterinary stock man now designated as Livestock Inspector",
+  "date": "12-06-2008",
+  "why": "year-from-listing-date",
+  "sev": "approx"
  },
  {
   "j": "odisha",
-  "id": "b06bd7fb-28e9-4153-adcf-c40d1424599c",
-  "title": "The Odisha Scheduled Castes, Scheduled Tribes and Backward Classes (Regulation of Issuance and Verification of Caste Certificates) Act, 2011",
-  "date": "15-10-2014",
-  "why": "year-mismatch"
+  "id": "6d02adf7-187e-4141-bb41-551cae79dc08",
+  "title": "THE WESTERN ORISSA DEVELOPMENT COUNCIL",
+  "date": "31-05-2003",
+  "why": "year-from-listing-date",
+  "sev": "approx"
  },
  {
   "j": "odisha",
-  "id": "fba772ca-df73-4a3b-89a2-d0110bd58111",
-  "title": "THE ODISHA SCHEDULED CASTES, SCHEDULED TRIBES AND BACKWARD CLASSES (REGULATION OF ISSUANCE AND VERIFICATION OF CASTE CERTIFICATES) ACT, , 2011.",
-  "date": "12-09-2014",
-  "why": "year-mismatch"
+  "id": "52a01314-dc33-4566-9d4d-a0d934eb4e12",
+  "title": "RESOLUTION",
+  "date": "21-09-2001",
+  "why": "year-from-listing-date",
+  "sev": "approx"
  },
  {
   "j": "odisha",
-  "id": "d169f709-e68c-421c-b0da-ef1b4d199887",
-  "title": "Prevention and Control of Infectious and Contagious Diseases in Animals Act, 2009",
-  "date": "03-07-2014",
-  "why": "year-mismatch"
+  "id": "9bd12204-dc06-42da-b331-ab071d1cb584",
+  "title": "RESOLUTION",
+  "date": "21-09-2001",
+  "why": "year-from-listing-date",
+  "sev": "approx"
  },
  {
   "j": "odisha",
-  "id": "b4a97c4b-59c5-4dce-bbdf-935ddce4f295",
-  "title": "THE ODISHA PROTECTION OF INTERESTS OF DEPOSITORS (IN FINANCIAL ESTABLISHMENT) ACT, 2011",
-  "date": "12-08-2013",
-  "why": "year-mismatch"
- },
- {
-  "j": "odisha",
-  "id": "0f48621f-5a64-4a9c-80f0-07ba8b28139c",
-  "title": "Odisha Excise Act, 2008",
-  "date": "19-02-2013",
-  "why": "year-mismatch"
- },
- {
-  "j": "odisha",
-  "id": "78fede11-d2c6-4797-ae5e-33cc667bf755",
-  "title": "THE BHUBANESWAR MUNICIPAL COUNCIL (POSTPONEMENT OF ELECTION AND VALIDATION) ACT, 1990",
-  "date": "20-10-2012",
-  "why": "year-mismatch"
- },
- {
-  "j": "odisha",
-  "id": "571d6e22-16e5-49c9-b7b8-57f2fdaf5c92",
-  "title": "Orissa Marine Fishing Regulation Act, 1982",
-  "date": "06-01-2011",
-  "why": "year-mismatch"
- },
- {
-  "j": "odisha",
-  "id": "5fb2e9ce-6d50-469a-aaa5-f8f0100b7360",
-  "title": "THE ORISSA MINISTERS' SALARIES AND ALLOWANCES ACT, 1952",
-  "date": "27-08-2010",
-  "why": "year-mismatch"
- },
- {
-  "j": "odisha",
-  "id": "7cba4ae4-f633-47cb-b640-6a57fed5e1d9",
-  "title": "Odisha Urban Police Act, 2003",
-  "date": "24-09-2007",
-  "why": "year-mismatch"
- },
- {
-  "j": "odisha",
-  "id": "19b6557d-237b-4793-8726-e6ffd804a488",
-  "title": "Orissa Marine Fishing Regulation Act, 1982",
-  "date": "25-06-2007",
-  "why": "year-mismatch"
- },
- {
-  "j": "odisha",
-  "id": "415aedf9-90aa-4773-ad40-ca9bb15013d9",
-  "title": "THE ORISSA LABOUR WELFARE FUND ACT, 1996",
-  "date": "16-11-2005",
-  "why": "year-mismatch"
- },
- {
-  "j": "odisha",
-  "id": "5135e52d-011a-4dd6-a87b-31e891671f9f",
-  "title": "Orissa Marine Fishing Regulation Rules, 1982",
-  "date": "04-02-2005",
-  "why": "year-mismatch"
- },
- {
-  "j": "odisha",
-  "id": "46140064-cc4e-4e89-a486-29ee87939674",
-  "title": "Orissa Education Act, 1969",
-  "date": "17-10-1998",
-  "why": "year-mismatch"
- },
- {
-  "j": "odisha",
-  "id": "be7f41ba-ed6a-407b-afaf-36dabfc21c5b",
-  "title": "The Balugaon Notified Area Council (Extension of Terms of Office and Validation) Act, 1990",
-  "date": "11-11-1995",
-  "why": "year-mismatch"
- },
- {
-  "j": "odisha",
-  "id": "2a699a20-5a68-433b-a52e-285a6140367c",
-  "title": "THE ODISHA ESSENTIAL SERVICES (MAINTENANCE) ACT, 1988",
-  "date": "17-01-1992",
-  "why": "year-mismatch"
+  "id": "3c0073cb-0639-43ad-9482-adbf5f97ae72",
+  "title": "ORISSA DISTRICT PLANNING COMMITTEES ACT",
+  "date": "08-10-1998",
+  "why": "year-from-listing-date",
+  "sev": "approx"
  },
  {
   "j": "odisha",
   "id": "66fe237f-9043-43ae-9a85-15a6b15e4ac1",
   "title": "THE ODISHA DISTRICT PLANNING COMMITTEES ACT, 1998",
   "date": "28-09-1988",
-  "why": "year-mismatch"
- },
- {
-  "j": "odisha",
-  "id": "924dc019-6586-4437-aa06-b828cd894313",
-  "title": "Odisha Marine Fishing Regulation Act, 1981",
-  "date": "09-01-1984",
-  "why": "year-mismatch"
- },
- {
-  "j": "odisha",
-  "id": "4dd2172e-3727-4965-8963-dc9e338787a9",
-  "title": "THE ODISHA PROTECTION OF SCHEDULED CASTES AND SCHEDULED TRIBES (INTEREST IN TREES) ACT, 1981",
-  "date": "13-08-1983",
-  "why": "year-mismatch"
- },
- {
-  "j": "odisha",
-  "id": "a8d8c554-e2ba-4053-aea3-4287a884838b",
-  "title": "THE ODISHA ANIMAL CONTAGIOUS DISEASES ACT, 1949",
-  "date": "03-05-1978",
-  "why": "year-mismatch"
- },
- {
-  "j": "odisha",
-  "id": "cd699312-bc8f-489e-bdc2-6377ebb4728a",
-  "title": "THE ORISSA MONEY-LENDERS' ACT, 1939",
-  "date": "21-12-1975",
-  "why": "year-mismatch"
- },
- {
-  "j": "odisha",
-  "id": "dace2789-92cc-4be6-8136-a587e3d90d44",
-  "title": "THE ORISSA SPECIAL ARMED POLICE ACT, 1946",
-  "date": "20-12-1975",
-  "why": "year-mismatch"
- },
- {
-  "j": "odisha",
-  "id": "f36b0e95-bd6c-45e0-9fd6-6fcc9b737b20",
-  "title": "THE ODISHA HINDU RELIGIOUS ENDOWMENTS ACT, 1951",
-  "date": "01-01-1955",
-  "why": "year-mismatch"
- },
- {
-  "j": "odisha",
-  "id": "5edbb213-ddf2-4b46-9514-a2d15fd79e03",
-  "title": "THE ODISHA LOCAL FUND AUDIT ACT,1948",
-  "date": "13-05-1952",
-  "why": "year-mismatch"
- },
- {
-  "j": "odisha",
-  "id": "5e9484a8-1cc0-4991-a608-24801ec01f8f",
-  "title": "JAGADGURU KRIPALU UNIVERSITY, ODISHA ACT, 2020",
-  "date": "12-05-0033",
-  "why": "bad-date"
- },
- {
-  "j": "odisha",
-  "id": "eedc8113-2ba2-4ae5-8eca-e3d4aae5745e",
-  "title": "The odisha Lokayukta Act 2014",
-  "date": "08-12-0028",
-  "why": "bad-date"
+  "why": "listing-date-before-enactment",
+  "sev": "note"
  },
  {
   "j": "puducherry",
-  "id": "a2393af8-91a1-4a12-b449-3350f9a110b4",
-  "title": "THE PUDUCHERRY PREVENTION OF ANTI-SOCIAL ACTIVITIES ACT, 2008",
-  "date": "05-12-2010",
-  "why": "year-mismatch"
- },
- {
-  "j": "puducherry",
-  "id": "8e37d883-12f5-432e-aff5-2002e24a1274",
-  "title": "THE PUDUCHERRY RELIEF FROM INDEBTEDNESS ACT, 1987",
-  "date": "24-06-1989",
-  "why": "year-mismatch"
- },
- {
-  "j": "puducherry",
-  "id": "bd85aaf2-414c-405e-b9f2-c2a17caeb84c",
-  "title": "THE PUDUCHERRY TOWN AND COUNTRY PLANNING ACT, 1969",
-  "date": "15-09-1971",
-  "why": "year-mismatch"
- },
- {
-  "j": "puducherry",
-  "id": "253a0a32-48bd-447f-923b-a0eb49d108ee",
-  "title": "THE LEGAL SERVICES AUTHORITIES ACT, 1987",
-  "date": "09-03-0017",
-  "why": "bad-date"
+  "id": "696c2513-731e-44b8-bf1d-032d6aafeba3",
+  "title": "THE CONSTITUTION OF INDIA",
+  "date": "26-11-1949",
+  "why": "year-from-listing-date",
+  "sev": "approx"
  },
  {
   "j": "punjab",
-  "id": "975544e6-8ace-4eee-bcbe-6222ad899fe1",
-  "title": "The Punjab Bhondedar, Butemar, Dohlidar, Insar Miadi, Mukarraridar, Mundhimar, Panahi Qadeem, Saunjidar, or Taraddadkar (Vesting of Proprietary Rights) Act, 2020",
-  "date": "02-03-2023",
-  "why": "year-mismatch"
+  "id": "6d801e73-66fc-4e2c-a16e-6da36ab2f423",
+  "title": "Punjab Right To Business Act",
+  "date": "03-01-2022",
+  "why": "year-from-listing-date",
+  "sev": "approx"
  },
  {
   "j": "punjab",
-  "id": "c51b6486-2d80-403f-a591-55ed05543696",
-  "title": "THE PUNJAB PREVENTION OF DAMAGE TO PUBLIC AND PRIVATE PROPERTY ACT, 2014.",
-  "date": "12-06-2017",
-  "why": "year-mismatch"
+  "id": "70b762ba-684c-4354-b8ef-8eef4e534aee",
+  "title": "The Policy on Public Grievances Redressal",
+  "date": "06-04-2021",
+  "why": "year-from-listing-date",
+  "sev": "approx"
  },
  {
   "j": "punjab",
-  "id": "6096de4a-db4d-4f6d-8e53-ee723f00b540",
-  "title": "Cigarettes and Other Tobacco Products Act, 2003",
-  "date": "18-05-2013",
-  "why": "year-mismatch"
+  "id": "d0f0c5dc-ed77-43be-a16c-1d0d0cc31931",
+  "title": "The Policy on Public Grievances Redressal",
+  "date": "26-08-2020",
+  "why": "year-from-listing-date",
+  "sev": "approx"
  },
  {
   "j": "punjab",
-  "id": "50d61397-ceae-45a0-9bf8-29474a5af6c2",
-  "title": "The Punjab Self-Supporting Co-operative Societies Act, 2006",
-  "date": "08-11-2010",
-  "why": "year-mismatch"
+  "id": "ed0bff7b-aac1-4009-8a8b-cbb9ec6d856c",
+  "title": "Clinical Establishment ACT",
+  "date": "20-05-2020",
+  "why": "year-from-listing-date",
+  "sev": "approx"
  },
  {
   "j": "punjab",
-  "id": "34b67710-dad4-452a-bdb5-8da4ec246499",
-  "title": "The Punjab Self Supporting Cooperative Societies Act 2006",
-  "date": "05-12-2008",
-  "why": "year-mismatch"
+  "id": "96146632-a139-4901-8f72-434c63b4320b",
+  "title": "SAW MILLS RULES",
+  "date": "13-12-2019",
+  "why": "year-from-listing-date",
+  "sev": "approx"
  },
  {
   "j": "punjab",
-  "id": "76fa9be6-ef31-4962-8c60-880cb6f0af8a",
-  "title": "The Punjab Minerals (Vesting of Rights) Act, 1994",
-  "date": "12-12-1996",
-  "why": "year-mismatch"
+  "id": "e5a7a029-b314-4158-b568-b27f4095f3e7",
+  "title": "Punjab State Development Tax",
+  "date": "19-03-2018",
+  "why": "year-from-listing-date",
+  "sev": "approx"
  },
  {
   "j": "punjab",
-  "id": "58ba7271-812b-46b4-8729-a6c913c15af7",
-  "title": "Punjab Gram Panchayat 1986",
-  "date": "12-01-1989",
-  "why": "year-mismatch"
+  "id": "a56ad628-5dc6-4206-bfed-640290ad9537",
+  "title": "RIGHTS OF PERSONS WITH DISABILITY",
+  "date": "27-12-2016",
+  "why": "year-from-listing-date",
+  "sev": "approx"
  },
  {
   "j": "punjab",
-  "id": "a265199f-6c99-4a88-ac66-82066f4c9ae7",
-  "title": "Punjab Abolition of Village Cess (Malba) Act, 1961",
-  "date": "29-05-1987",
-  "why": "year-mismatch"
+  "id": "baa60b39-b1a9-40b4-83e1-9190f43b7fcf",
+  "title": "THE PUNJAB ALLOTMENT OF STATE: GOVERNMENT LAND",
+  "date": "24-12-2016",
+  "why": "year-from-listing-date",
+  "sev": "approx"
  },
  {
   "j": "punjab",
-  "id": "bce79c07-3893-409f-8910-a411425e5d20",
-  "title": "Punjab Land Reforms Act, 1972",
-  "date": "27-04-1987",
-  "why": "year-mismatch"
+  "id": "3dc27f75-fcc7-4f0d-9a22-3da0132d0569",
+  "title": "The C.T. University Act",
+  "date": "23-12-2016",
+  "why": "year-from-listing-date",
+  "sev": "approx"
  },
  {
   "j": "punjab",
-  "id": "0f7d4daf-4f41-4d3c-8172-8a0eaca0da9f",
-  "title": "The Punjab Revenue Patwaris (Class III) Service Rules, 1966",
-  "date": "03-03-1987",
-  "why": "year-mismatch"
+  "id": "1136c9f9-8da8-45d2-a790-8006eeaa1c54",
+  "title": "THE SRI GURU RAM DAS UNIVERSITY OF HEALTH SCIENCES ACT",
+  "date": "17-11-2016",
+  "why": "year-from-listing-date",
+  "sev": "approx"
  },
  {
   "j": "punjab",
-  "id": "10f5d9ee-d9bd-49bc-aa06-86e77586b554",
-  "title": "The Punjab Kanungo Service (State Service Class III) Rules, 1976",
-  "date": "11-02-1987",
-  "why": "year-mismatch"
+  "id": "cf46be5f-73c0-4d6a-8449-2463fa6c111b",
+  "title": "The Amritsar Culture and Tourism Development Punjab Act",
+  "date": "17-11-2016",
+  "why": "year-from-listing-date",
+  "sev": "approx"
  },
  {
   "j": "punjab",
-  "id": "d311150b-3198-4de0-a4af-40371438858c",
-  "title": "The Punjab Land Record (State Service Class III) Rules, 1976",
-  "date": "11-02-1987",
-  "why": "year-mismatch"
+  "id": "138e9bc1-5cbe-4c23-b4d5-33ed88e96adc",
+  "title": "The Punjab Bovine Breeding Act",
+  "date": "13-05-2016",
+  "why": "year-from-listing-date",
+  "sev": "approx"
  },
  {
   "j": "punjab",
-  "id": "1ea146ca-75a3-4c73-9f99-c34edc8b2f11",
-  "title": "The Punjab Public Moneys (Recovery of Dues) Act, 1983",
-  "date": "16-04-1985",
-  "why": "year-mismatch"
+  "id": "096268de-50cf-48cb-a0c8-72a4aa8c68fc",
+  "title": "The Punjab Private Health Sciences Educational Institutions",
+  "date": "27-03-2006",
+  "why": "year-from-listing-date",
+  "sev": "approx"
  },
  {
   "j": "punjab",
-  "id": "04c9eb60-18ff-41ff-b4b5-5a00578be453",
-  "title": "Punjab Schedule Castes Land Reforms and Finance Corporation Act, 1970",
-  "date": "03-06-1981",
-  "why": "year-mismatch"
+  "id": "16a60437-7149-4788-953f-1f92b129d425",
+  "title": "Punjab Fiscal Responsibility and Budget Management Act",
+  "date": "05-05-2003",
+  "why": "year-from-listing-date",
+  "sev": "approx"
  },
  {
   "j": "punjab",
-  "id": "bf4ffa3c-7f0e-4e8c-a247-f4373fd0116b",
-  "title": "Punjab Village Common Land (Regulation) Act, 1961",
-  "date": "03-06-1981",
-  "why": "year-mismatch"
+  "id": "fc716bb9-b4d0-4658-b2ac-b93b56ad51e5",
+  "title": "Punjab Infrastructure Development Board (PIDB) Act",
+  "date": "09-07-2002",
+  "why": "year-from-listing-date",
+  "sev": "approx"
+ },
+ {
+  "j": "punjab",
+  "id": "c626072a-1373-4592-a686-84144694861b",
+  "title": "GSR45/const/staff ART 309",
+  "date": "29-03-2001",
+  "why": "year-from-listing-date",
+  "sev": "approx"
+ },
+ {
+  "j": "punjab",
+  "id": "6713c75b-6d58-4e5c-bc11-a0baee5b7290",
+  "title": "Punjab Roads & Bridges Development Board (PRBDB) Act",
+  "date": "21-07-1998",
+  "why": "year-from-listing-date",
+  "sev": "approx"
+ },
+ {
+  "j": "punjab",
+  "id": "fd35d77d-dbff-48f1-978b-584aa4d0a8d3",
+  "title": "Punjab Mechanical Vehicle (PMV) Act",
+  "date": "20-04-1998",
+  "why": "year-from-listing-date",
+  "sev": "approx"
+ },
+ {
+  "j": "punjab",
+  "id": "27c430d9-a92d-45cf-bfcc-f2bc74caaf35",
+  "title": "Municipal Elections Rules for Municipal Corporations",
+  "date": "05-06-1995",
+  "why": "year-from-listing-date",
+  "sev": "approx"
+ },
+ {
+  "j": "punjab",
+  "id": "56202fe7-aff5-419b-9f78-def3a5e670d7",
+  "title": "Municipal Elections Rules for Municipal Councils",
+  "date": "05-06-1995",
+  "why": "year-from-listing-date",
+  "sev": "approx"
+ },
+ {
+  "j": "punjab",
+  "id": "4131b740-7ba7-4bf3-9d4b-20cec4e87a92",
+  "title": "PREVENTION OF ATROCITIES",
+  "date": "11-09-1989",
+  "why": "year-from-listing-date",
+  "sev": "approx"
+ },
+ {
+  "j": "punjab",
+  "id": "b8b6518f-285f-4ae6-ba99-21da24ce1ecb",
+  "title": "PUNJAB STATE UNIVERSITY TEXT BOOK BOARD CHANDIGARH",
+  "date": "31-01-1987",
+  "why": "year-from-listing-date",
+  "sev": "approx"
  },
  {
   "j": "punjab",
   "id": "62a51821-0118-417e-aeca-2cf60a0c7b22",
   "title": "Punjab Municipal Elections Office (State Service Class-III) Rules, 1978",
   "date": "21-12-1976",
-  "why": "year-mismatch"
+  "why": "listing-date-before-enactment",
+  "sev": "note"
  },
  {
   "j": "punjab",
-  "id": "bc436dc2-ba1e-4a0e-9be1-71c376af045b",
-  "title": "Societies Registration Act ( Act XXI of 1960 )",
-  "date": "15-03-1976",
-  "why": "year-mismatch"
+  "id": "8b19e8f6-24ae-4578-80a2-36f9189acdee",
+  "title": "Good Prisoner Act",
+  "date": "19-05-1962",
+  "why": "year-from-listing-date",
+  "sev": "approx"
  },
  {
   "j": "punjab",
-  "id": "db68e322-c089-4c5c-9c2d-c45b84fb2be7",
-  "title": "THE COLLECTION OF STATISTICS ACT, 1953",
-  "date": "05-05-1973",
-  "why": "year-mismatch"
+  "id": "52ced348-5ccf-4ab2-ae02-04635e5de9f5",
+  "title": "Punjab Fruit Nursery Act",
+  "date": "01-04-1961",
+  "why": "year-from-listing-date",
+  "sev": "approx"
  },
  {
   "j": "punjab",
-  "id": "74cf2b5f-828e-427c-ae1c-a9ef86aa48ed",
-  "title": "The warehousing Corporation Act,1962",
-  "date": "01-04-1969",
-  "why": "year-mismatch"
+  "id": "dfbb1f26-7241-43b4-b25e-8f7ab19dab75",
+  "title": "CIVIL RIGHTS",
+  "date": "08-05-1955",
+  "why": "year-from-listing-date",
+  "sev": "approx"
  },
  {
   "j": "punjab",
-  "id": "608fc027-52a7-453b-9886-c24ff6243f84",
-  "title": "Extracts from Representation of the People Act, 1950",
-  "date": "14-12-1966",
-  "why": "year-mismatch"
- },
- {
-  "j": "punjab",
-  "id": "c7238b57-83fa-4c81-b938-8aa6270f4c31",
-  "title": "THE WORKING JOURNALISTS (FIXATION OF RATES OF WAGES) ACT, 1955",
-  "date": "16-09-1958",
-  "why": "year-mismatch"
- },
- {
-  "j": "punjab",
-  "id": "4d55158d-de7b-4bf4-bc05-e8eefc0e8220",
-  "title": "The Road Transport Corporation Act, 1950",
-  "date": "16-10-1956",
-  "why": "year-mismatch"
- },
- {
-  "j": "punjab",
-  "id": "ffb6c83c-20e8-4c22-9c2f-bca6fbded008",
-  "title": "The Right to Fair Compensation and Transparency in Land Acquisition, Rehabilitation and Resettlement Act, 2013",
-  "date": "05-03-0032",
-  "why": "bad-date"
- },
- {
-  "j": "punjab",
-  "id": "b92db50b-5477-4b6d-aabf-75bbdd53b829",
-  "title": "The Colonization of Govt. Lands (Punjab) Act, 1912",
-  "date": "25-08-0026",
-  "why": "bad-date"
- },
- {
-  "j": "rajasthan",
-  "id": "685227dc-7b08-43d8-aaf1-8a4a5614d8c9",
-  "title": "The Rajasthan Farmers Participation in Management of Irrigation Systems Act, 2000",
-  "date": "20-11-2020",
-  "why": "year-mismatch"
- },
- {
-  "j": "rajasthan",
-  "id": "aafbf92c-75a1-4846-a1fa-34fb9bc68beb",
-  "title": "The Rajasthan Apartment Ownership Act 2015",
-  "date": "06-05-2019",
-  "why": "year-mismatch"
- },
- {
-  "j": "rajasthan",
-  "id": "5f5613fb-2f42-4ae3-bbc7-63c07d195607",
-  "title": "The Rajasthan Land Pooling Scheme Act, 2016",
-  "date": "14-06-2018",
-  "why": "year-mismatch"
- },
- {
-  "j": "rajasthan",
-  "id": "6fa8813d-c15d-4101-bad1-223fcb76e835",
-  "title": "The Rajasthan State Commission for Minorities Act, 2001",
-  "date": "24-05-2018",
-  "why": "year-mismatch"
- },
- {
-  "j": "rajasthan",
-  "id": "e3ca5bdb-219e-4351-9d77-3f2c639e88d1",
-  "title": "RAJASTHAN STATE COOPERATIVE SOCITIES ACT 2001",
-  "date": "01-04-2015",
-  "why": "year-mismatch"
- },
- {
-  "j": "rajasthan",
-  "id": "bad38d77-c531-453e-bd08-f4b86a1bee11",
-  "title": "Rajasthan Prevention of Anti-Social Activities Act, 2006",
-  "date": "05-03-2008",
-  "why": "year-mismatch"
- },
- {
-  "j": "rajasthan",
-  "id": "6f334388-2840-4c9f-96a1-c195311815bd",
-  "title": "The Rajasthan Rent Control Act, 2001",
-  "date": "11-03-2003",
-  "why": "year-mismatch"
- },
- {
-  "j": "rajasthan",
-  "id": "9539e9e2-b6d8-4df3-ac1b-993788d8438a",
-  "title": "THE RIICO INDUSTRIAL AREAS (PREVENTION OF UNAUTHORISED DEVELOPMENT AND ENCROACHMENT) ACT, 1999",
-  "date": "06-08-2002",
-  "why": "year-mismatch"
- },
- {
-  "j": "rajasthan",
-  "id": "5338c3f0-3a36-4a1b-a4ba-4f7514a0bea6",
-  "title": "The Rajasthan Warehouses Act, 1958",
-  "date": "31-10-1999",
-  "why": "year-mismatch"
- },
- {
-  "j": "rajasthan",
-  "id": "ba2070fd-e961-4add-918d-99d8a8b06cd3",
-  "title": "The Rajasthan Flood Plain Zoning Act, 1990",
-  "date": "22-09-1997",
-  "why": "year-mismatch"
- },
- {
-  "j": "rajasthan",
-  "id": "0f5a2b46-565f-418b-bb7d-bba58eb5bd54",
-  "title": "The Rajasthan Urban Improvement (Amendment and Validation) Act, 1990",
-  "date": "06-04-1995",
-  "why": "year-mismatch"
- },
- {
-  "j": "rajasthan",
-  "id": "d3276f6b-e644-4ae6-9d0f-44af05a79fdf",
-  "title": "The Jaipur Development Authority (Amendment and Validation) Act, 1990",
-  "date": "03-04-1995",
-  "why": "year-mismatch"
- },
- {
-  "j": "rajasthan",
-  "id": "2098558a-f280-4bad-b802-49658f53b078",
-  "title": "The Rajasthan Non-Government Educational Institutions Act, 1989",
-  "date": "04-06-1993",
-  "why": "year-mismatch"
- },
- {
-  "j": "rajasthan",
-  "id": "31409c81-5cd0-4938-8145-2ad1ac374124",
-  "title": "The Rajasthan Non-Government Educational Institutions Act, 1989",
-  "date": "04-06-1993",
-  "why": "year-mismatch"
- },
- {
-  "j": "rajasthan",
-  "id": "efa92fc6-4a9e-4229-9457-7097dc30af49",
-  "title": "The Rajasthan non-government educational institutions act 1989",
-  "date": "04-06-1993",
-  "why": "year-mismatch"
- },
- {
-  "j": "rajasthan",
-  "id": "305b0490-3569-4212-b47e-7af55002118b",
-  "title": "The Rajasthan Advocates Welfare Fund Act, 1987",
-  "date": "14-11-1989",
-  "why": "year-mismatch"
+  "id": "03e03181-4231-41ea-8377-78f241c7f7fb",
+  "title": "PUNJAB CONTINGENCY FUND ACT",
+  "date": "30-10-1950",
+  "why": "year-from-listing-date",
+  "sev": "approx"
  },
  {
   "j": "rajasthan",
   "id": "ab7aac0e-4ee9-4390-8480-6dae7b791d0e",
   "title": "The Rajasthan Dacoity Affected Areas Act 1986",
   "date": "26-02-1983",
-  "why": "year-mismatch"
- },
- {
-  "j": "rajasthan",
-  "id": "3c1b95ab-1da1-4921-852b-ad4a94e07997",
-  "title": "THE UNIVERSITY OF RAJASTHAN ACT, 1946",
-  "date": "01-01-1964",
-  "why": "year-mismatch"
+  "why": "listing-date-before-enactment",
+  "sev": "note"
  },
  {
   "j": "rajasthan",
   "id": "cc60c7ac-d0fc-4ff5-b5b5-584f87384a09",
   "title": "Rajasthan Noises Control Act 1993",
   "date": "29-04-1963",
-  "why": "year-mismatch"
+  "why": "listing-date-before-enactment",
+  "sev": "note"
  },
  {
   "j": "rajasthan",
-  "id": "98cd7253-d40b-4ed6-ab1b-843d5b6e097b",
-  "title": "The Rajasthan Irrigation and Drainage Act, 1954",
-  "date": "01-04-1956",
-  "why": "year-mismatch"
+  "id": "bef9888a-5aa2-4251-9069-243283c04d1b",
+  "title": "THE CONSTITUTION OF INDIA",
+  "date": "26-11-1949",
+  "why": "year-from-listing-date",
+  "sev": "approx"
+ },
+ {
+  "j": "rajasthan",
+  "id": "3d22723c-926e-4f06-a41c-f0257b3af49b",
+  "title": "The Ayurveda of Rajasthan Act",
+  "date": "01-01-1940",
+  "why": "year-from-listing-date",
+  "sev": "approx"
  },
  {
   "j": "rajasthan",
   "id": "7fd1e549-90d5-4dc4-acd7-a0ffab4315fc",
   "title": "THE RAJASTHAN LAND LAWS REPEALING ACT, 2018",
   "date": "19-03-1918",
-  "why": "year-mismatch"
- },
- {
-  "j": "rajasthan",
-  "id": "6445a762-9dcd-40a4-9b9f-1664d1b5126f",
-  "title": "Rajasthan Control of Goondas Act, 1975",
-  "date": "26-03-0197",
-  "why": "bad-date"
- },
- {
-  "j": "rajasthan",
-  "id": "e4ffdaf4-bd10-409a-b7f2-e6b867266ca0",
-  "title": "THE RAJASTHAN SOCIETIES REGISTRATION ACT, 1958",
-  "date": "09-10-0028",
-  "why": "bad-date"
+  "why": "listing-date-before-enactment",
+  "sev": "note"
  },
  {
   "j": "sikkim",
-  "id": "bc96f0ef-012f-4951-8afb-0f2e0a49597c",
-  "title": "THE SIKKIM NURSES,MIDWIVES AND HEALTH VISTORS ACT,2008",
-  "date": "08-02-2010",
-  "why": "year-mismatch"
- },
- {
-  "j": "sikkim",
-  "id": "3497d51b-a11a-4194-9b68-75d4539d430b",
-  "title": "THE SIKKIM CLINICAL ESTABLISHMENT (LICENSING AND REGISTRATION) ACT,1985",
-  "date": "30-10-1995",
-  "why": "year-mismatch"
+  "id": "3411a687-2644-4ecb-b16a-b1b0ce61e0be",
+  "title": "THE SIKKIM STRAY DOGS ANO RABIES CONTROL ACT,2OOO",
+  "date": "17-04-2000",
+  "why": "year-from-listing-date",
+  "sev": "approx"
  },
  {
   "j": "sikkim",
   "id": "981204b1-ee81-4ce0-b0db-4d781b698256",
   "title": "THE SIKKIM NATIONALISED TRANPORT (PREVENTION OF TICKETLESS TRAVEL AND MISCELLANEOUS PROVISION ACT,2008",
   "date": "19-10-1981",
-  "why": "year-mismatch"
- },
- {
-  "j": "sikkim",
-  "id": "a28f36eb-259e-4fc6-9204-683aa630a659",
-  "title": "THE SIKKIM DETERMINATION OF LEASE ACT,2014",
-  "date": "05-02-0145",
-  "why": "bad-date"
+  "why": "listing-date-before-enactment",
+  "sev": "note"
  },
  {
   "j": "tamil-nadu",
-  "id": "2187cbdd-b2e9-4be4-ac51-6474bd2e93d4",
-  "title": "Tamil Nadu Repealing Act, 2020",
-  "date": "15-03-2022",
-  "why": "year-mismatch"
+  "id": "9f3f258f-0d34-41bd-97e5-fdf2ddda4486",
+  "title": "Tamil Nadu Payment of Salaries Act",
+  "date": "22-04-2026",
+  "why": "year-from-listing-date",
+  "sev": "approx"
  },
  {
   "j": "tamil-nadu",
-  "id": "a75b244b-9790-4269-87cf-99ceccdacdac",
-  "title": "The Tamil Nadu Protected Agricultural Zone Development Act, 2020",
-  "date": "21-02-2022",
-  "why": "year-mismatch"
+  "id": "2a56cfd3-0a07-47a5-901c-38bec7eefa25",
+  "title": "ENROLLMENT IN PROFESSIONAL COURSE ACT",
+  "date": "31-08-2021",
+  "why": "year-from-listing-date",
+  "sev": "approx"
  },
  {
   "j": "tamil-nadu",
-  "id": "495e4fd2-2907-45d3-9659-946a9cfa1b9e",
-  "title": "Tamil Nadu Tamil New Year (Declaration) Repeal Act, 2011.",
-  "date": "03-03-2017",
-  "why": "year-mismatch"
- },
- {
-  "j": "tamil-nadu",
-  "id": "4a534b6c-091a-430c-a57f-5e550c44666e",
-  "title": "THE CHILD AND ADOLESCENT LABOUR (PROHIBITION AND REGULATION) ACT, 1986",
-  "date": "30-07-2016",
-  "why": "year-mismatch"
- },
- {
-  "j": "tamil-nadu",
-  "id": "8c16e176-60c1-472d-bc49-43f8d82093fc",
-  "title": "Tamil Nadu Marine Fishing Regulation Act, 1983",
-  "date": "08-07-2015",
-  "why": "year-mismatch"
- },
- {
-  "j": "tamil-nadu",
-  "id": "37e51f90-66e1-49de-a565-dad32aff1e13",
-  "title": "TAMIL NADU FISHERIES UNIVERSITY ACT 2012 UPDATED UPTO NOVEMBER 2022",
-  "date": "01-06-2012",
-  "why": "year-mismatch"
+  "id": "198b46d0-3a17-4482-9ff7-336ba0301aa6",
+  "title": "Tamil Nadu Open University Act",
+  "date": "26-05-2002",
+  "why": "year-from-listing-date",
+  "sev": "approx"
  },
  {
   "j": "tamil-nadu",
   "id": "355cfbf6-b193-41eb-a855-02dd94d1ca69",
   "title": "Tamil Nadu Transparency in Tenders Act, 1998 and Rules, 2000",
   "date": "11-12-1998",
-  "why": "year-mismatch"
+  "why": "listing-date-before-enactment",
+  "sev": "note"
  },
  {
   "j": "tamil-nadu",
-  "id": "a74d0e88-2e5a-4d48-bfd2-0591696f04f0",
-  "title": "The Tamil Nadu Compulsory Elementary Education Act, 1994",
-  "date": "01-10-1997",
-  "why": "year-mismatch"
+  "id": "d8929321-b4a0-4910-ab6e-cb16c1ae9205",
+  "title": "The Tamil Nadu Lifts And Escalators Act",
+  "date": "03-11-1997",
+  "why": "year-from-listing-date",
+  "sev": "approx"
  },
  {
   "j": "tamil-nadu",
-  "id": "efd99e8d-5d95-4696-95ee-90ff644f268a",
-  "title": "The Tamil Nadu Drugs and Other Stores (Unlawful Possession) Act, 1986",
-  "date": "17-10-1988",
-  "why": "year-mismatch"
+  "id": "4160cef6-602d-47f8-ab03-c75bb2998a94",
+  "title": "The Building And Other Construction Workers (Regulation Of Employment And Conditions Of Service) Act (CENTRAL ACT)",
+  "date": "19-08-1996",
+  "why": "year-from-listing-date",
+  "sev": "approx"
  },
  {
   "j": "tamil-nadu",
-  "id": "d8aee2c3-4f01-4f6f-b740-9bb7dfa11b84",
-  "title": "The Tamil Nadu Patta Pass Book Act, 1983.",
-  "date": "24-01-1986",
-  "why": "year-mismatch"
+  "id": "726c1e4f-dbec-41f7-b8ed-6862b0800bef",
+  "title": "MOTHER TERESA WOMEN'S UNIVERSITY, KODAIKANAL",
+  "date": "20-03-1984",
+  "why": "year-from-listing-date",
+  "sev": "approx"
  },
  {
   "j": "tamil-nadu",
-  "id": "80a70756-b447-4d1a-ab1f-da7fe29b0280",
-  "title": "TNSCST - TAMIL NADU ACT 27 OF 1975",
-  "date": "23-07-1985",
-  "why": "year-mismatch"
+  "id": "a5e55355-6690-42d1-b868-301a2b8b5425",
+  "title": "Tamil Nadu Industrial Establishments (Conferment Of Permanent Status To Workmen) Act",
+  "date": "05-08-1981",
+  "why": "year-from-listing-date",
+  "sev": "approx"
  },
  {
   "j": "tamil-nadu",
-  "id": "35adff5b-e9f0-4671-9a9f-3646b544bde0",
-  "title": "The Tamil University Act, 1982",
-  "date": "01-08-1984",
-  "why": "year-mismatch"
+  "id": "d0ef78f8-d04c-4342-88b4-211a3e2b89ea",
+  "title": "Tamil Nadu Payment of Subsistence Allowance Act",
+  "date": "21-07-1981",
+  "why": "year-from-listing-date",
+  "sev": "approx"
  },
  {
   "j": "tamil-nadu",
-  "id": "311a6030-1350-4639-9519-075cf94307a6",
-  "title": "TAMILNADU SCIENCE AND TECHNOLOGY CENTRE - TAMIL NADU ACT 27 OF 1975",
-  "date": "08-11-1982",
-  "why": "year-mismatch"
+  "id": "584fa184-cbc4-42b9-98ac-178cc6751db0",
+  "title": "The Tamil Nadu Municipal Councils (Appointment of Special Officers) Act,",
+  "date": "25-06-1976",
+  "why": "year-from-listing-date",
+  "sev": "approx"
  },
  {
   "j": "tamil-nadu",
-  "id": "7076e87e-d2c9-4cea-a306-2bc7c8c20dfd",
-  "title": "Tamil Nadu Forest (Validation) Act 1882",
-  "date": "02-11-1982",
-  "why": "year-mismatch"
+  "id": "4270ad0c-c23d-487a-b7a2-4645bd5b8f87",
+  "title": "Tamil Nadu Labour Welfare Fund Act",
+  "date": "06-12-1972",
+  "why": "year-from-listing-date",
+  "sev": "approx"
+ },
+ {
+  "j": "tamil-nadu",
+  "id": "64d43042-0e45-43fb-9f09-5a8a01b24e38",
+  "title": "Tamil Nadu Industrial Establishments (National,Festivel and Special Holidays) Act",
+  "date": "04-12-1958",
+  "why": "year-from-listing-date",
+  "sev": "approx"
+ },
+ {
+  "j": "tamil-nadu",
+  "id": "d0268ff9-7c97-4a59-971a-900d53b91d1e",
+  "title": "Tamil Nadu Catering Establishments Act",
+  "date": "01-07-1958",
+  "why": "year-from-listing-date",
+  "sev": "approx"
+ },
+ {
+  "j": "tamil-nadu",
+  "id": "57d35856-f856-4925-bb0a-b3d2011e456e",
+  "title": "The Tamil Nadu Hill Areas (Preservation Of Trees) Act",
+  "date": "02-09-1955",
+  "why": "year-from-listing-date",
+  "sev": "approx"
+ },
+ {
+  "j": "tamil-nadu",
+  "id": "fd11d7d0-411e-4518-b288-aedd20ecd823",
+  "title": "Tamil Nadu Anatomy Act",
+  "date": "14-08-1951",
+  "why": "year-from-listing-date",
+  "sev": "approx"
  },
  {
   "j": "tamil-nadu",
   "id": "32e8daae-6e81-401a-a811-d757aea2ca69",
   "title": "The Tamil Nadu Essential Articles Control and Requisitioning (Temporary Powers) Re-Enacting Act, 1956",
   "date": "31-03-1949",
-  "why": "year-mismatch"
+  "why": "listing-date-before-enactment",
+  "sev": "note"
  },
  {
   "j": "tamil-nadu",
-  "id": "f6b82ca7-c0a9-4818-b19b-155c35eda660",
-  "title": "TANSCHE ACT, 1992",
-  "date": "10-07-1002",
-  "why": "bad-date"
- },
- {
-  "j": "telangana",
-  "id": "c642818f-8b39-4209-99bb-5275da379ae9",
-  "title": "The Telangana Irrigation Act, 1357 Fasli.",
-  "date": "17-09-1367",
-  "why": "bad-date"
- },
- {
-  "j": "telangana",
-  "id": "f9686f78-6b8e-4343-81f0-676a768c272d",
-  "title": "The Telangana Non-mulki Prostitutes and Dancing Girls Act, 1350 Fasli.",
-  "date": "21-08-1360",
-  "why": "bad-date"
- },
- {
-  "j": "telangana",
-  "id": "25ae7bd7-d4d5-4e54-9d1e-2f537b3b5753",
-  "title": "The Hyderabad State Bank Act, 1350 Fasli.",
-  "date": "14-11-1350",
-  "why": "bad-date"
- },
- {
-  "j": "telangana",
-  "id": "f33b304f-30a8-46a4-b0db-c74107b7d6c8",
-  "title": "The Telangana Court of Wards Act, 1350 Fasli.",
-  "date": "27-08-1350",
-  "why": "bad-date"
- },
- {
-  "j": "telangana",
-  "id": "4935ebd6-cfcd-45e1-b07c-dadafa766bff",
-  "title": "The Telangana Money Lenders Act, 1349 Fasli.",
-  "date": "15-10-1349",
-  "why": "bad-date"
- },
- {
-  "j": "telangana",
-  "id": "872399a3-79e6-4497-bdb6-7cc7977afb40",
-  "title": "The Telangana Maternity Benefit Act. 1349 Fasli.",
-  "date": "15-10-1349",
-  "why": "bad-date"
- },
- {
-  "j": "telangana",
-  "id": "c70f3686-0bf6-4153-ad78-e1e2b479630a",
-  "title": "The Hyderabad City Police Act, 1348 Fasli.",
-  "date": "15-10-1349",
-  "why": "bad-date"
- },
- {
-  "j": "telangana",
-  "id": "6ed331e7-5d30-472f-a518-0ad462b84588",
-  "title": "The Telangana Hindu Widows Marriage Act, 1347 Fasli.",
-  "date": "12-01-1347",
-  "why": "bad-date"
- },
- {
-  "j": "telangana",
-  "id": "e2215c8f-449e-461f-8e19-d95f53c4b5e2",
-  "title": "The Government Securities Act, 1330 Fasli.",
-  "date": "15-06-1339",
-  "why": "bad-date"
- },
- {
-  "j": "telangana",
-  "id": "8e6217ff-0303-41bc-a7db-95ad4af4d132",
-  "title": "The Telangana Small Causes Courts Act, 1330 Fasli.",
-  "date": "12-03-1331",
-  "why": "bad-date"
- },
- {
-  "j": "telangana",
-  "id": "fc47039b-3ff2-4bb5-8031-b75652f6ed6f",
-  "title": "The Telangana Eunuchs Act, 1329 Fasli.",
-  "date": "26-04-1329",
-  "why": "bad-date"
- },
- {
-  "j": "telangana",
-  "id": "bf9d4795-2d73-4bc3-96fb-bf7ea18d147f",
-  "title": "The Telangana District Police Act, 1329 Fasli.",
-  "date": "20-01-1329",
-  "why": "bad-date"
- },
- {
-  "j": "telangana",
-  "id": "cf7b67be-e6c7-46e6-a5e5-dabac989101c",
-  "title": "The Telangana Railways, Government Irrigation Sources and other Public Buildings Protection Act, 1321 Fasli.",
-  "date": "07-07-1321",
-  "why": "bad-date"
- },
- {
-  "j": "telangana",
-  "id": "c38e8b23-645d-413a-95cb-0b308848ed59",
-  "title": "The Telangana Land Revenue Act, 1317 Fasli.",
-  "date": "21-11-1317",
-  "why": "bad-date"
- },
- {
-  "j": "telangana",
-  "id": "fab68d61-a0d1-4412-b811-720057f78beb",
-  "title": "The Telangana Ferries Act, 1314 Fasli.",
-  "date": "24-08-1314",
-  "why": "bad-date"
- },
- {
-  "j": "telangana",
-  "id": "1c05c98e-477c-4255-8bc2-3077b3ce11b6",
-  "title": "The Telangana Medical Act, 1312 Fasli.",
-  "date": "11-10-1312",
-  "why": "bad-date"
- },
- {
-  "j": "telangana",
-  "id": "d27fcc89-543a-4e85-b4b5-56915589bf3c",
-  "title": "The Telangana General Clauses Act, 1308 Fasli.",
-  "date": "14-04-1308",
-  "why": "bad-date"
+  "id": "d443eba0-7e9e-4747-9315-1387ec732754",
+  "title": "Tamil Nadu Shops and Establishments Act",
+  "date": "02-02-1948",
+  "why": "year-from-listing-date",
+  "sev": "approx"
  },
  {
   "j": "tripura",
-  "id": "f67ed7f9-b351-4cf4-a6f4-0c181f6552c5",
-  "title": "The Tripura Shops And Establishments Act 1970",
-  "date": "24-05-2021",
-  "why": "year-mismatch"
+  "id": "50a45dd6-3f59-427c-b8dd-a48d9f716667",
+  "title": "Maharaja Bir Bikram University Act",
+  "date": "16-09-2015",
+  "why": "year-from-listing-date",
+  "sev": "approx"
  },
  {
   "j": "tripura",
-  "id": "f6d952cf-4bd9-446a-a136-3e909b9c6862",
-  "title": "The Rights of Persons with Disabilities Act. 2016",
-  "date": "22-11-2020",
-  "why": "year-mismatch"
+  "id": "62d1fa23-db60-4937-a4a1-5bfee99635c6",
+  "title": "The Tripura Police Act",
+  "date": "09-04-2007",
+  "why": "year-from-listing-date",
+  "sev": "approx"
  },
  {
   "j": "tripura",
-  "id": "dd68c5e7-9b61-4f28-92f0-c1e227ba7207",
-  "title": "The Tripura Audit And Accounts Service (First Amendment) Rules 2018",
-  "date": "12-07-2020",
-  "why": "year-mismatch"
+  "id": "3f36f38b-4883-4c5b-897a-7181ae8021a7",
+  "title": "Tripura Municipal Act_1994",
+  "date": "01-06-1993",
+  "why": "year-from-listing-date",
+  "sev": "approx"
  },
  {
   "j": "tripura",
-  "id": "35b25625-c7a4-4174-8d1a-f27e582f0763",
-  "title": "Tripura Requisition and Control of Vehicle Act,2011",
-  "date": "05-01-2017",
-  "why": "year-mismatch"
+  "id": "d8c2de48-bee7-46e4-be93-8b8ae9cd2fc2",
+  "title": "Table of Precedence",
+  "date": "26-07-1979",
+  "why": "year-from-listing-date",
+  "sev": "approx"
  },
  {
   "j": "tripura",
-  "id": "21550c15-2b0f-41d4-a42c-b362910eb547",
-  "title": "Protection of Women from Domestic Violence Act, 2005,",
-  "date": "01-02-2014",
-  "why": "year-mismatch"
+  "id": "64769349-9804-43c4-884c-7aa2d0ebca2b",
+  "title": "General Instruction for Revision of Records of Rights",
+  "date": "14-09-1978",
+  "why": "year-from-listing-date",
+  "sev": "approx"
  },
  {
   "j": "tripura",
-  "id": "1e3eeb17-304c-4e4a-bff0-df6f75f8c737",
-  "title": "The Tripura Lokayukta Act, 2008",
-  "date": "26-06-2010",
-  "why": "year-mismatch"
+  "id": "b89643fb-0a62-4a49-902f-4dbe0fa61187",
+  "title": "Procedures to be followed and action to be taken to death of high dignitaries",
+  "date": "09-09-1976",
+  "why": "year-from-listing-date",
+  "sev": "approx"
  },
  {
   "j": "tripura",
-  "id": "8d07d743-94f1-4cc4-8117-ffdd940dd214",
-  "title": "The Tripura Apartment Ownership Act,1986",
-  "date": "12-06-1989",
-  "why": "year-mismatch"
- },
- {
-  "j": "tripura",
-  "id": "a92c08ad-6381-4aa1-86f3-753150f74e8b",
-  "title": "TRIPURA AGRICULTURAL PRODUCE MARKETS ACT, 1980",
-  "date": "15-12-1984",
-  "why": "year-mismatch"
- },
- {
-  "j": "tripura",
-  "id": "2dd21731-58f9-402e-a387-4abf03251bfe",
-  "title": "Compliance of various orders 1990",
-  "date": "13-03-0011",
-  "why": "bad-date"
+  "id": "f3b6063a-e619-40bc-b97d-f54d8c68b14a",
+  "title": "Tripura Merger Agreement",
+  "date": "15-10-1949",
+  "why": "year-from-listing-date",
+  "sev": "approx"
  },
  {
   "j": "uttar-pradesh",
-  "id": "e41c4436-0261-45a6-8607-66d27dcbded0",
-  "title": "Dr. Ram Manohar Lohia Institute of Medical Sciences Act 2015",
-  "date": "12-09-2018",
-  "why": "year-mismatch"
+  "id": "c26942a8-82c2-4fbf-bfb8-61caa119d8a1",
+  "title": "THE UTTAR PRADESH SHREE AYODHYA JEE TEERTH VIKAS PARISHAD",
+  "date": "04-01-2024",
+  "why": "year-from-listing-date",
+  "sev": "approx"
  },
  {
   "j": "uttar-pradesh",
-  "id": "f5117deb-7fa5-4e56-9bfd-10d1c22df634",
-  "title": "Uttar Pradesh Revenue Code-2006",
-  "date": "11-02-2016",
-  "why": "year-mismatch"
+  "id": "e1c5004f-3f12-4a64-8238-c416919d2cc6",
+  "title": "THE UTTAR PRADESH SHREE DEVIPATAN DHAM TEERTH VIKAS PARISHAD",
+  "date": "08-12-2023",
+  "why": "year-from-listing-date",
+  "sev": "approx"
+ },
+ {
+  "j": "uttar-pradesh",
+  "id": "205dd315-9f32-4beb-b039-a84901ba6b07",
+  "title": "Uttar Pradesh Fire And Emergency Service Act",
+  "date": "13-12-2022",
+  "why": "year-from-listing-date",
+  "sev": "approx"
+ },
+ {
+  "j": "uttar-pradesh",
+  "id": "7c989924-4e23-4386-9677-3a8122ae3778",
+  "title": "UTTAR PRADESH UNIVERSITY OF MEDICAL SCIENCES SAIFAI,ETAWAH",
+  "date": "17-05-2016",
+  "why": "year-from-listing-date",
+  "sev": "approx"
  },
  {
   "j": "uttar-pradesh",
   "id": "7d3db403-efc9-4b02-9bb4-121f951bfcc6",
   "title": "THE UTTAR PRADESH FUNDAMENTAL RULE 56 (AMENDMENT AND VALIDATION) ACT, 2021",
   "date": "28-11-2001",
-  "why": "year-mismatch"
- },
- {
-  "j": "uttar-pradesh",
-  "id": "5182a5be-90df-48fd-acb1-a40d94c88556",
-  "title": "The Urban Land (Ceiling and Regulation) Repeal, ACT, 1976",
-  "date": "22-03-1999",
-  "why": "year-mismatch"
- },
- {
-  "j": "uttar-pradesh",
-  "id": "cd8414d8-6b3b-43fa-924c-613686bb69ea",
-  "title": "THE UTTAR PRADESH LAWS (EXTENSION TO TERRITORIES TRANSFERRED FROM HARYANA) ACT, 1989",
-  "date": "23-07-1993",
-  "why": "year-mismatch"
- },
- {
-  "j": "uttar-pradesh",
-  "id": "6740c642-8ff9-445d-a34c-f49aca374160",
-  "title": "THE UTTAR PRADESH REGULATION OF BUILDINGS AND USE OF LAND (NUCLEAR INSTALLATIONS AREA) ACT, 1988",
-  "date": "20-08-1992",
-  "why": "year-mismatch"
+  "why": "listing-date-before-enactment",
+  "sev": "note"
  },
  {
   "j": "uttar-pradesh",
   "id": "fe8caee3-f2c2-444a-b615-32aa8ee4989c",
   "title": "THE UTTAR PRADESH DACOITY AFFECTED AREAS ACT, 1983",
   "date": "22-10-1981",
-  "why": "year-mismatch"
+  "why": "listing-date-before-enactment",
+  "sev": "note"
  },
  {
   "j": "uttar-pradesh",
-  "id": "0c757501-9d19-482f-8635-b97cf6fb94e4",
-  "title": "THE UTTAR PRADESH GENERAL CLAUSES ACT 1904",
-  "date": "28-04-1973",
-  "why": "year-mismatch"
+  "id": "ba24d2e7-f1ed-4bd1-86c4-224f571c9535",
+  "title": "UTTAR PRADESH KSHETTRA PANCHAYAT AND ZILA PANCHAYAT ACT",
+  "date": "01-05-1961",
+  "why": "year-from-listing-date",
+  "sev": "approx"
  },
  {
   "j": "uttar-pradesh",
-  "id": "b3ea7056-7b8f-4b52-9bbe-a621402bdddf",
-  "title": "THE UTTAR PRADESH GROUND WATER (MANAGEMENT AND REGULATION) ACT, 2019",
-  "date": "08-02-0013",
-  "why": "bad-date"
+  "id": "abb15f80-c1fb-4d71-96cb-37b8b3ea5376",
+  "title": "THE UNITED PROVINCES PANCHAYAT RAJ ACT",
+  "date": "27-12-1847",
+  "why": "year-from-listing-date",
+  "sev": "approx"
  },
  {
   "j": "uttarakhand",
-  "id": "1bde4c82-d637-4699-b233-d5287058b3c2",
-  "title": "THE SARDAR BHAGWAN SINGH UNIVERSITY ACT, 2016",
-  "date": "19-01-2018",
-  "why": "year-mismatch"
+  "id": "ffc2547f-bd3e-4ade-a78d-cabb5b8ac285",
+  "title": "THE UTTRAKHAND STATE AGRICULTURAL PRODUCE AND LIVESTOCK MARKETING ( PROMOTION & FACILITATION )",
+  "date": "22-10-2020",
+  "why": "year-from-listing-date",
+  "sev": "approx"
+ },
+ {
+  "j": "uttarakhand",
+  "id": "e1542197-e15f-4c25-bc4a-8915f2ee7fe8",
+  "title": "The witness protection Act",
+  "date": "06-05-2020",
+  "why": "year-from-listing-date",
+  "sev": "approx"
+ },
+ {
+  "j": "uttarakhand",
+  "id": "ceedb479-2e91-45ee-a3dc-770f2b78f26b",
+  "title": "The Uttarakhand Public Services (Reservation for Economically Weaker Sections) Act",
+  "date": "07-03-2019",
+  "why": "year-from-listing-date",
+  "sev": "approx"
+ },
+ {
+  "j": "uttarakhand",
+  "id": "81aaca47-ba61-4b40-b38b-575b153d2014",
+  "title": "The Uttarakhand Special Provisions for Urban Bodies and Authorities Act,",
+  "date": "16-10-2018",
+  "why": "year-from-listing-date",
+  "sev": "approx"
+ },
+ {
+  "j": "uttarakhand",
+  "id": "13ae2dd3-c669-41f9-98da-80d47a1efa9a",
+  "title": "The Uttarakhand Freedom of Religion Act",
+  "date": "14-05-2018",
+  "why": "year-from-listing-date",
+  "sev": "approx"
+ },
+ {
+  "j": "uttarakhand",
+  "id": "01de8b4b-75c9-49bc-ad62-e3218039c011",
+  "title": "The Uttarakhand Boving Breeding Act",
+  "date": "17-04-2018",
+  "why": "year-from-listing-date",
+  "sev": "approx"
+ },
+ {
+  "j": "uttarakhand",
+  "id": "c873c3e8-3bc1-46f3-b764-8ad5565a6611",
+  "title": "Uttarakand Official Language Act",
+  "date": "07-01-2018",
+  "why": "year-from-listing-date",
+  "sev": "approx"
+ },
+ {
+  "j": "uttarakhand",
+  "id": "b02e4135-da71-4e89-be65-86e69a70f10e",
+  "title": "Uttarakhand Aadhar (Targeted Delivery of Financial and Other Subsidies, Benefits and Services) Act",
+  "date": "04-01-2018",
+  "why": "year-from-listing-date",
+  "sev": "approx"
+ },
+ {
+  "j": "uttarakhand",
+  "id": "1e894405-4f36-4548-bdae-e4441b92fa0d",
+  "title": "UTTARAKHAND GST ACT",
+  "date": "26-05-2017",
+  "why": "year-from-listing-date",
+  "sev": "approx"
+ },
+ {
+  "j": "uttarakhand",
+  "id": "31c2ec47-c415-4150-8fa5-b9fd4852a2e8",
+  "title": "THE RAS BIHARI BOSE SUBHARTI UNIVERSITY",
+  "date": "08-12-2016",
+  "why": "year-from-listing-date",
+  "sev": "approx"
+ },
+ {
+  "j": "uttarakhand",
+  "id": "5f0e48ed-3754-458e-82b0-b72c9c742000",
+  "title": "The Uttarakhand state farmer comission Act",
+  "date": "30-11-2016",
+  "why": "year-from-listing-date",
+  "sev": "approx"
+ },
+ {
+  "j": "uttarakhand",
+  "id": "544c128a-dd88-44ce-b5bf-a9848569730e",
+  "title": "Uttarakhand Anti Littering and Anti Spitting Act",
+  "date": "30-11-2016",
+  "why": "year-from-listing-date",
+  "sev": "approx"
+ },
+ {
+  "j": "uttarakhand",
+  "id": "59d00eb4-2c46-4bf8-a9a2-a8ea56f6cf53",
+  "title": "Uttarakhand Hills Consolidation of Holding Land Reforms Act",
+  "date": "07-10-2016",
+  "why": "year-from-listing-date",
+  "sev": "approx"
+ },
+ {
+  "j": "uttarakhand",
+  "id": "35ba9714-152a-4670-808a-3e974c74f242",
+  "title": "UTTARAKHAND RESIDENTIAL UNIVERSITY ACT",
+  "date": "06-09-2016",
+  "why": "year-from-listing-date",
+  "sev": "approx"
+ },
+ {
+  "j": "uttarakhand",
+  "id": "629d8988-356b-40e6-8597-2b0a68e840d9",
+  "title": "The Uttrakhand Reforms, Regularization, Rehabilitation and Resettlement and Prevention of Encroachment of the Slums located in the Urban Local Bodies of the State Act",
+  "date": "10-08-2016",
+  "why": "year-from-listing-date",
+  "sev": "approx"
+ },
+ {
+  "j": "uttarakhand",
+  "id": "bae2558c-f178-45f3-813b-638c23d3f4cf",
+  "title": "Uttarakhand Benami Transaction(Prohibition)Act",
+  "date": "10-08-2016",
+  "why": "year-from-listing-date",
+  "sev": "approx"
+ },
+ {
+  "j": "uttarakhand",
+  "id": "4ad7dd1e-d342-4275-9297-9aa138a6c7fd",
+  "title": "uttarakhand Ground Water (Regulation and control of Management and Development",
+  "date": "07-04-2016",
+  "why": "year-from-listing-date",
+  "sev": "approx"
+ },
+ {
+  "j": "uttarakhand",
+  "id": "7cdbdeab-295c-4050-806e-73a6fe303fa7",
+  "title": "Uttarakhand Schedule Tribe Comission Act",
+  "date": "06-04-2015",
+  "why": "year-from-listing-date",
+  "sev": "approx"
+ },
+ {
+  "j": "uttarakhand",
+  "id": "c983785c-a2ad-4dbc-a32e-6d68ea904d57",
+  "title": "Uttarakhand Green Energy Cess Act",
+  "date": "06-04-2015",
+  "why": "year-from-listing-date",
+  "sev": "approx"
+ },
+ {
+  "j": "uttarakhand",
+  "id": "fe8b45a9-a64c-4435-a5dd-a0c147ce331e",
+  "title": "Uttarakhand Medical Education Board Act",
+  "date": "06-04-2015",
+  "why": "year-from-listing-date",
+  "sev": "approx"
+ },
+ {
+  "j": "uttarakhand",
+  "id": "22f1b1d1-8806-42f5-a787-4deb439102e8",
+  "title": "Uttarakhand State Mineral Development Board",
+  "date": "03-01-2015",
+  "why": "year-from-listing-date",
+  "sev": "approx"
+ },
+ {
+  "j": "uttarakhand",
+  "id": "41e1a8f5-27b2-4fbc-907c-b32fbccc2399",
+  "title": "Uttarakhand Ropeway Act",
+  "date": "03-01-2015",
+  "why": "year-from-listing-date",
+  "sev": "approx"
+ },
+ {
+  "j": "uttarakhand",
+  "id": "a504d426-036b-4e12-86eb-f3437f752f5e",
+  "title": "Uttarakhand State Infrastructure Development Board Act",
+  "date": "09-12-2014",
+  "why": "year-from-listing-date",
+  "sev": "approx"
+ },
+ {
+  "j": "uttarakhand",
+  "id": "3437a378-1a1c-47b1-80b4-2acac1e2e87a",
+  "title": "Uttarakhand Gairsen Development Council Act",
+  "date": "03-12-2014",
+  "why": "year-from-listing-date",
+  "sev": "approx"
+ },
+ {
+  "j": "uttarakhand",
+  "id": "8cf3a4dc-f955-4310-b178-b9eaf22e2fa0",
+  "title": "Uttarakhand Subordinate staff selection board",
+  "date": "03-12-2014",
+  "why": "year-from-listing-date",
+  "sev": "approx"
+ },
+ {
+  "j": "uttarakhand",
+  "id": "fb744a19-9f86-42a1-abf6-689528b0061c",
+  "title": "Uttarakhand sanskrit education act",
+  "date": "23-06-2014",
+  "why": "year-from-listing-date",
+  "sev": "approx"
+ },
+ {
+  "j": "uttarakhand",
+  "id": "8098f8f8-6f69-4f08-96c8-98b74c32770c",
+  "title": "Uttarakhand Road infrastructure Protection Act",
+  "date": "04-03-2014",
+  "why": "year-from-listing-date",
+  "sev": "approx"
+ },
+ {
+  "j": "uttarakhand",
+  "id": "a01d6ca2-efc1-40e4-96e1-a67e8757006f",
+  "title": "Hemwati Nandan Bahuguna Medical Education University Act",
+  "date": "18-02-2014",
+  "why": "year-from-listing-date",
+  "sev": "approx"
+ },
+ {
+  "j": "uttarakhand",
+  "id": "ce262048-3bd4-44c8-8290-958137c0edb9",
+  "title": "Uttarakhand Schedule caste sub plan and tribal plan(planning allocation and utilization act",
+  "date": "01-10-2013",
+  "why": "year-from-listing-date",
+  "sev": "approx"
+ },
+ {
+  "j": "uttarakhand",
+  "id": "8cd5085f-4fc7-43d4-b7a1-3948fe28b77b",
+  "title": "The Uttarakhand Medicare Service Persons and Institutions",
+  "date": "01-04-2013",
+  "why": "year-from-listing-date",
+  "sev": "approx"
+ },
+ {
+  "j": "uttarakhand",
+  "id": "91d58e23-cd57-4e19-8a97-d60a096bc2fa",
+  "title": "Uttarakhand Miscelleneous Act Validation Act",
+  "date": "01-04-2013",
+  "why": "year-from-listing-date",
+  "sev": "approx"
+ },
+ {
+  "j": "uttarakhand",
+  "id": "9b69d86a-8723-4d2e-9b47-87de50cbd637",
+  "title": "Uttarakhand Plastice and other non BIo Degaradble garbage(Prevention of use and disposal)",
+  "date": "01-04-2013",
+  "why": "year-from-listing-date",
+  "sev": "approx"
+ },
+ {
+  "j": "uttarakhand",
+  "id": "b386ce22-e2a7-41c9-977b-d96dece9a0d4",
+  "title": "Uttarakhand Special Area (Planned Development and Promotion of tourism) Act",
+  "date": "01-04-2013",
+  "why": "year-from-listing-date",
+  "sev": "approx"
+ },
+ {
+  "j": "uttarakhand",
+  "id": "22729a7d-5da8-48ce-8b88-f72a251b7c4f",
+  "title": "Uttarakhand water tax and electricity Generation Act",
+  "date": "15-02-2013",
+  "why": "year-from-listing-date",
+  "sev": "approx"
+ },
+ {
+  "j": "uttarakhand",
+  "id": "45809468-7843-4b0b-94d4-16e3cdfdb7c1",
+  "title": "Uttaranchal University Act",
+  "date": "15-02-2013",
+  "why": "year-from-listing-date",
+  "sev": "approx"
+ },
+ {
+  "j": "uttarakhand",
+  "id": "8b7b263f-a9cd-43c4-97eb-1e4918c46ddb",
+  "title": "The Dit University Act",
+  "date": "15-02-2013",
+  "why": "year-from-listing-date",
+  "sev": "approx"
+ },
+ {
+  "j": "uttarakhand",
+  "id": "fa5d9bf5-43ab-41c5-9d01-a89bf743557f",
+  "title": "The swami ram Himalyan act",
+  "date": "15-02-2013",
+  "why": "year-from-listing-date",
+  "sev": "approx"
+ },
+ {
+  "j": "uttarakhand",
+  "id": "ad5040db-4edd-4dd3-858f-a4934b495d52",
+  "title": "Uttarakhand Infrastructure and Road Safety Cess",
+  "date": "28-01-2013",
+  "why": "year-from-listing-date",
+  "sev": "approx"
+ },
+ {
+  "j": "uttarakhand",
+  "id": "a6c23fca-2465-4554-be68-5267eda3f944",
+  "title": "Uttarakhand Flood Plain Zoning Act",
+  "date": "28-01-2013",
+  "why": "year-from-listing-date",
+  "sev": "approx"
+ },
+ {
+  "j": "uttarakhand",
+  "id": "cf57c703-55b9-49e7-b373-e1a7f84c2009",
+  "title": "UTTARAKHAND ENTERPRISES SINGLE WINDOW FACILITATION AND CLERANCE ACT",
+  "date": "28-01-2013",
+  "why": "year-from-listing-date",
+  "sev": "approx"
+ },
+ {
+  "j": "uttarakhand",
+  "id": "542dfbca-08b7-4453-bc4b-a2629eab6485",
+  "title": "SRI DEV SUMAN UNIVERSITY ACT",
+  "date": "04-11-2011",
+  "why": "year-from-listing-date",
+  "sev": "approx"
+ },
+ {
+  "j": "uttarakhand",
+  "id": "fc534469-ac18-4d18-bd10-7b140b3c4e75",
+  "title": "The Uttarakhand Compulsory Registration of Marriage Act,",
+  "date": "26-03-2010",
+  "why": "year-from-listing-date",
+  "sev": "approx"
+ },
+ {
+  "j": "uttarakhand",
+  "id": "a3a989e0-e2bd-4da4-ab88-f6a600072b16",
+  "title": "THE UTTARAKHAND MINISTERS (SALARIES, ALLOWANCES AND MISCELLANEOUS PROVISIONS) ACT,",
+  "date": "07-01-2010",
+  "why": "year-from-listing-date",
+  "sev": "approx"
+ },
+ {
+  "j": "uttarakhand",
+  "id": "2c34cf53-df8b-4a55-9f75-99cb86f5b39a",
+  "title": "Uttarakhand Ayurvedic University",
+  "date": "21-07-2009",
+  "why": "year-from-listing-date",
+  "sev": "approx"
+ },
+ {
+  "j": "uttarakhand",
+  "id": "f5b6008b-4f35-42e8-9aae-9b429b7024d4",
+  "title": "THE PARAMEDICAL COUNCIL ACT",
+  "date": "20-07-2009",
+  "why": "year-from-listing-date",
+  "sev": "approx"
+ },
+ {
+  "j": "uttarakhand",
+  "id": "b5ae2fbe-2875-4baf-a069-3027e509c3bd",
+  "title": "Uttarakhand Protection of Cow Progeny Act",
+  "date": "19-07-2007",
+  "why": "year-from-listing-date",
+  "sev": "approx"
+ },
+ {
+  "j": "uttarakhand",
+  "id": "2ae1e52b-8011-48ce-a7a0-724b317a4824",
+  "title": "Uttarakhand un aided private professional educational institution (Regulation of Admission and fixation)Act",
+  "date": "28-10-2006",
+  "why": "year-from-listing-date",
+  "sev": "approx"
+ },
+ {
+  "j": "uttarakhand",
+  "id": "5780ae35-19d0-41b0-88bb-3803028e1363",
+  "title": "Uttarakhand School Education Act",
+  "date": "22-04-2006",
+  "why": "year-from-listing-date",
+  "sev": "approx"
+ },
+ {
+  "j": "uttarakhand",
+  "id": "f97c4dbe-cd12-4d5d-b865-2b61b9452448",
+  "title": "Uttarakhand Patanjali University Act",
+  "date": "05-04-2006",
+  "why": "year-from-listing-date",
+  "sev": "approx"
+ },
+ {
+  "j": "uttarakhand",
+  "id": "5cdea1d3-b806-481b-895a-60c3c7bb4c0b",
+  "title": "Uttarakhand Disaster Mitigation Management and Prevention act",
+  "date": "11-11-2005",
+  "why": "year-from-listing-date",
+  "sev": "approx"
+ },
+ {
+  "j": "uttarakhand",
+  "id": "697ccf09-414a-43da-9b51-7e8430ed3d22",
+  "title": "Uttarakhand Open University",
+  "date": "31-10-2005",
+  "why": "year-from-listing-date",
+  "sev": "approx"
+ },
+ {
+  "j": "uttarakhand",
+  "id": "2b25ef1c-b5a2-457c-9a16-28299b8ab8e8",
+  "title": "The Uttarakhand fiscal responsibility and Budget Management Act",
+  "date": "27-10-2005",
+  "why": "year-from-listing-date",
+  "sev": "approx"
+ },
+ {
+  "j": "uttarakhand",
+  "id": "696e62cc-87a4-4356-b2f7-8eff8aa4c1fd",
+  "title": "Doon University Act",
+  "date": "26-04-2005",
+  "why": "year-from-listing-date",
+  "sev": "approx"
+ },
+ {
+  "j": "uttarakhand",
+  "id": "dfd21978-2971-43ca-a44a-4cfb74aaf8fa",
+  "title": "Uttarakhand Public Library Act",
+  "date": "26-04-2005",
+  "why": "year-from-listing-date",
+  "sev": "approx"
+ },
+ {
+  "j": "uttarakhand",
+  "id": "43eabfb9-fc18-4b24-a99c-c6a2d323e215",
+  "title": "The Uttarakhand protection of interest of depositors (in financial establishment) Act",
+  "date": "27-01-2005",
+  "why": "year-from-listing-date",
+  "sev": "approx"
+ },
+ {
+  "j": "uttarakhand",
+  "id": "929a6b1e-92f6-4190-91f9-74bc58219b4d",
+  "title": "UTTARAKHAND TECHNICAL UNIVERSITY ACT",
+  "date": "27-01-2005",
+  "why": "year-from-listing-date",
+  "sev": "approx"
+ },
+ {
+  "j": "uttarakhand",
+  "id": "6d8ae042-2744-42b6-b2dc-fb366a654edc",
+  "title": "Uttarakhand prevention of defacement of public property Act",
+  "date": "19-01-2004",
+  "why": "year-from-listing-date",
+  "sev": "approx"
+ },
+ {
+  "j": "uttarakhand",
+  "id": "d479ba49-48c1-4b4d-bc2a-a8966b4a20f1",
+  "title": "Uttarakhand Himigiri University Act",
+  "date": "11-07-2003",
+  "why": "year-from-listing-date",
+  "sev": "approx"
+ },
+ {
+  "j": "uttarakhand",
+  "id": "c6a40364-f9a7-42fb-8dfb-071804002417",
+  "title": "Uttarakhand Petroleum and Energy Studies Act",
+  "date": "10-07-2003",
+  "why": "year-from-listing-date",
+  "sev": "approx"
+ },
+ {
+  "j": "uttarakhand",
+  "id": "676e49ba-184e-4986-8b25-046c59d1a9b0",
+  "title": "Uttarakhand fisheries Act",
+  "date": "27-05-2003",
+  "why": "year-from-listing-date",
+  "sev": "approx"
+ },
+ {
+  "j": "uttarakhand",
+  "id": "dc8d07ca-978e-4bef-9a87-77cf4912e52d",
+  "title": "Uttarakhand Schedule Caste Comission",
+  "date": "27-05-2003",
+  "why": "year-from-listing-date",
+  "sev": "approx"
+ },
+ {
+  "j": "uttarakhand",
+  "id": "f8a81d8e-e966-4901-a329-1f3516b0425f",
+  "title": "Uttarakhand Other Backward Classes Act",
+  "date": "27-05-2003",
+  "why": "year-from-listing-date",
+  "sev": "approx"
+ },
+ {
+  "j": "uttarakhand",
+  "id": "7d95a925-13b4-4afc-ad6a-cae7738d48da",
+  "title": "Uttarakhand Technical Education Board Act",
+  "date": "15-01-2003",
+  "why": "year-from-listing-date",
+  "sev": "approx"
+ },
+ {
+  "j": "uttarakhand",
+  "id": "21b8b0a6-973d-43ae-a0a7-a293493e9847",
+  "title": "Uttarakhand Minority Comission Act",
+  "date": "19-06-2002",
+  "why": "year-from-listing-date",
+  "sev": "approx"
+ },
+ {
+  "j": "uttarakhand",
+  "id": "c9702622-e89c-4371-8195-d1bb40ceffe7",
+  "title": "UTTARAKHAND DEVEPLOPMENT BOARD ACT",
+  "date": "28-11-2001",
+  "why": "year-from-listing-date",
+  "sev": "approx"
+ },
+ {
+  "j": "uttarakhand",
+  "id": "a499976a-6320-44d0-a79f-59d0ef7fa3f3",
+  "title": "THE UTTAR PRADESH BOARD OF SECONDARY SANSKRIT",
+  "date": "30-09-2000",
+  "why": "year-from-listing-date",
+  "sev": "approx"
+ },
+ {
+  "j": "uttarakhand",
+  "id": "d7c76eca-667c-49e0-b3cd-79b7bf86e4e4",
+  "title": "THE UTTAR PRADESH PLASTIC AND OTHER NON-BIODEGRADABLE GARABGE (REGULATION OF USE AND DISPOSAL)",
+  "date": "11-07-2000",
+  "why": "year-from-listing-date",
+  "sev": "approx"
+ },
+ {
+  "j": "uttarakhand",
+  "id": "7a20b06e-7238-46a5-972d-17b65ff65f1b",
+  "title": "THE UTTAR PRADESH ROAD TRANSPORT SCHEMES (VALIDATION)ACT",
+  "date": "26-05-1990",
+  "why": "year-from-listing-date",
+  "sev": "approx"
+ },
+ {
+  "j": "uttarakhand",
+  "id": "31f29835-767e-4f5d-89f3-c3993f3e5ab1",
+  "title": "THE UTTAR PRADESH GANGSTERS AND ANTI-SOCIAL ACTIVITIES (PREVENTION) ACT,",
+  "date": "19-03-1986",
+  "why": "year-from-listing-date",
+  "sev": "approx"
+ },
+ {
+  "j": "uttarakhand",
+  "id": "5e6ec117-826f-4fde-88c8-1435b7228802",
+  "title": "THE UTTAR PRADESH PROMOTION AND PROTECTION OF FRUIT TREES (REGULATION OF HARMFUL ESTABLISHMENTS AND HOUSING SCHEMES)",
+  "date": "15-05-1985",
+  "why": "year-from-listing-date",
+  "sev": "approx"
  },
  {
   "j": "uttarakhand",
   "id": "0bb83038-3afb-4a1d-beb7-2111fb5ff2f8",
   "title": "the Uttar Pradesh Special Area Development Authorities Act, 1986.",
   "date": "08-10-1982",
-  "why": "year-mismatch"
+  "why": "listing-date-before-enactment",
+  "sev": "note"
  },
  {
   "j": "uttarakhand",
   "id": "b1f8dd9c-169b-4489-a7f8-c8eb305c4a40",
   "title": "THE UTTAR PRADESH STATE ROAD TRANSPORT CORPORATION EMPLOYEES (OTHER THAN OFFICERS) (APPOINTING AUTHORITIES) ACT, 1987",
   "date": "19-06-1981",
-  "why": "year-mismatch"
+  "why": "listing-date-before-enactment",
+  "sev": "note"
  },
  {
   "j": "uttarakhand",
-  "id": "68828f32-c7bb-4fc1-9c0b-c802d620468c",
-  "title": "THE UTTAR PRADESH RURAL WEAKER SECTIONS (MORATORIUM ON RECOVERY OF DEBTS) ACT, 1975",
-  "date": "23-07-1977",
-  "why": "year-mismatch"
+  "id": "8c375e90-22fa-4a03-8523-c22e6d4e2344",
+  "title": "THE UTTAR PRADESH REGULATION OF COLD STORAGES ACT",
+  "date": "19-04-1976",
+  "why": "year-from-listing-date",
+  "sev": "approx"
  },
  {
   "j": "uttarakhand",
-  "id": "b1263da0-0b08-43b1-8c1e-7e4c5d150410",
-  "title": "THE UTTAR PRADESH INDUSTRIAL HOUSING ACT, 1955",
-  "date": "19-04-1969",
-  "why": "year-mismatch"
+  "id": "ab17288f-b8e3-4c46-a0d4-19dfce334102",
+  "title": "Uttar Pradesh Krishi Evam Prodhyogik Vishwavidyalaya Adhiniyam",
+  "date": "26-12-1958",
+  "why": "year-from-listing-date",
+  "sev": "approx"
  },
  {
   "j": "uttarakhand",
-  "id": "c73b653b-a2b5-41bf-827a-96c20e7c959b",
-  "title": "THE UTTAR PRADESH KSHETTRA PANCHAYAT AND ZILA PANCHAYAT2 ADHINIYAM, 1961",
-  "date": "10-11-1964",
-  "why": "year-mismatch"
- },
- {
-  "j": "uttarakhand",
-  "id": "f3e7d9e0-5f5b-471c-9c55-ce80a86113a8",
-  "title": "THE UTTARAKHAND AUDIT ACT, 2012",
-  "date": "08-06-0012",
-  "why": "bad-date"
- },
- {
-  "j": "uttarakhand",
-  "id": "bab6cf8a-e3e3-4e2d-95c1-7de5e3e73b15",
-  "title": "THE UTTAR PRADESH MINISTERS (SALARIES, ALLOWANCES AND MISCELLANEOUS PROVISIONS) ACT, 1981",
-  "date": "03-03-0009",
-  "why": "bad-date"
- },
- {
-  "j": "uttarakhand",
-  "id": "67eec864-103b-49bd-9e50-62b3300aa9f5",
-  "title": "THE UTTAR PRADESH PUBLIC SERVICE (TRIBUNALS) ACT, 1976",
-  "date": "27-09-0006",
-  "why": "bad-date"
- },
- {
-  "j": "west-bengal",
-  "id": "61cb7c20-0f9a-40ef-809a-1b9c7568b424",
-  "title": "The West Bengal Taxation Tribunal (Amendment) Act, 2022",
-  "date": "30-04-2025",
-  "why": "year-mismatch"
- },
- {
-  "j": "west-bengal",
-  "id": "8d492b49-6fe7-4b1e-9b75-c190fa814ed8",
-  "title": "The Howrah Municipal Corporation ( Amendment) Act, 2021",
-  "date": "30-04-2025",
-  "why": "year-mismatch"
- },
- {
-  "j": "west-bengal",
-  "id": "b2e3f214-050d-47ee-be3d-7ee401f6929e",
-  "title": "The West Bengal Land Reforms and Tenancy Tribunal (Amendment) Act, 2022.",
-  "date": "30-04-2025",
-  "why": "year-mismatch"
- },
- {
-  "j": "west-bengal",
-  "id": "b3a7b67f-3fd3-4ca9-804e-b4c7f7825732",
-  "title": "The West Bengal Commission For Backward Classes (Amendment) Act, 2018",
-  "date": "30-04-2025",
-  "why": "year-mismatch"
- },
- {
-  "j": "west-bengal",
-  "id": "f545e004-2c9c-4561-bb65-5771fa24b431",
-  "title": "The West Bengal Town And Country (Planning And Development) (Amendment) Act, 2023",
-  "date": "30-04-2025",
-  "why": "year-mismatch"
- },
- {
-  "j": "west-bengal",
-  "id": "5462a656-e7c3-4c2c-8389-27d61ab857f0",
-  "title": "The Rajghat Samadhi Act, 1951 (Bengali Version)(Central Act)",
-  "date": "23-04-2025",
-  "why": "year-mismatch"
- },
- {
-  "j": "west-bengal",
-  "id": "ccc2d21d-bd6d-4d43-a9bb-94ce0d965b9a",
-  "title": "The Prevention of Insults To National Honour Act, 1971 (Bengali Version)(Central Act)",
-  "date": "23-04-2025",
-  "why": "year-mismatch"
- },
- {
-  "j": "west-bengal",
-  "id": "8fcb9918-a4f2-43e2-b11b-6be335feb788",
-  "title": "The Contingency Fund of West Bengal Act (Bengali Version), 1950",
-  "date": "30-08-2024",
-  "why": "year-mismatch"
- },
- {
-  "j": "west-bengal",
-  "id": "ce5501f5-e940-4c0c-9087-c472373b8027",
-  "title": "The West Bengal Panchayat Act, 1973 (Bengali Version) (Central Act)",
-  "date": "12-04-2024",
-  "why": "year-mismatch"
- },
- {
-  "j": "west-bengal",
-  "id": "a13438b2-77f8-43aa-a684-4d9ba8aeea97",
-  "title": "The West Bengal Municipal Service Commission Act, 2018 (Bengali Version)",
-  "date": "05-04-2024",
-  "why": "year-mismatch"
- },
- {
-  "j": "west-bengal",
-  "id": "4dc0ef6e-e070-4061-9685-fc742f7d09ac",
-  "title": "The Private Security Agencies (Regulation) Act, 2005 (Bengali Version) (Central Act)",
-  "date": "31-08-2022",
-  "why": "year-mismatch"
- },
- {
-  "j": "west-bengal",
-  "id": "6e07d690-40d7-4f26-958f-c5193a2efd60",
-  "title": "The Cigarettes and Other Tobacco Products (Prohibition of Advertisement and Regulation of Trade and Commerce, Production, Supply and Distribution) Act, 2003 (Bengali Version) (Central Act)",
-  "date": "31-08-2022",
-  "why": "year-mismatch"
- },
- {
-  "j": "west-bengal",
-  "id": "a616892d-9e0c-49e2-9808-c037a7193d45",
-  "title": "The Protection of Women from Domestic Violence Act, 2005 (Bengali Version) (Central Act)",
-  "date": "31-08-2022",
-  "why": "year-mismatch"
- },
- {
-  "j": "west-bengal",
-  "id": "00707f0b-77df-45a2-87bf-a5c800cb6d89",
-  "title": "The West Bengal Protection Of Interest Of Depositors In Financial Establishments Act, 2013",
-  "date": "14-05-2015",
-  "why": "year-mismatch"
- },
- {
-  "j": "west-bengal",
-  "id": "42079190-9147-4d37-978c-b01a24990bae",
-  "title": "The West Bengal Rural Health Regulatory Authority Act, 2009",
-  "date": "19-09-2014",
-  "why": "year-mismatch"
- },
- {
-  "j": "west-bengal",
-  "id": "b7df5a32-f066-404a-a52e-52878a4f67ed",
-  "title": "The West Bengal Administrative ( Adjudication Of School Disputes ) Commission Act, 2008",
-  "date": "29-12-2011",
-  "why": "year-mismatch"
- },
- {
-  "j": "west-bengal",
-  "id": "7066f78a-4fa6-4790-86a2-880ed094d81a",
-  "title": "The West Bengal Co-operative Societies Act, 2006",
-  "date": "25-05-2010",
-  "why": "year-mismatch"
- },
- {
-  "j": "west-bengal",
-  "id": "e4368a86-ffd1-406e-950a-caf1a06671b8",
-  "title": "The West Bengal Municipal Corporation Act, 2006",
-  "date": "29-05-2008",
-  "why": "year-mismatch"
- },
- {
-  "j": "west-bengal",
-  "id": "e749d909-8f8e-4762-bee3-a575b96b3623",
-  "title": "The West Bengal Prohibition Of Smoking And Spitting And Protection Of Health Of Non-smokers And Minors Act, 2001",
-  "date": "12-03-2003",
-  "why": "year-mismatch"
- },
- {
-  "j": "west-bengal",
-  "id": "45a26b32-0125-4f23-98ee-0063ea73a98f",
-  "title": "The West Bengal Correctional Services Act, 1992",
-  "date": "13-06-1997",
-  "why": "year-mismatch"
- },
- {
-  "j": "west-bengal",
-  "id": "e460a889-360c-4961-a921-9c419a1ce88f",
-  "title": "The West Bengal Government Land ( Regulation Of Transfer ) Act, 1993",
-  "date": "04-03-1997",
-  "why": "year-mismatch"
- },
- {
-  "j": "west-bengal",
-  "id": "24f3aafb-5607-41e4-8d6d-c33f53d8201b",
-  "title": "The Durgapur Municipal Corporation Act, 1994",
-  "date": "01-10-1996",
-  "why": "year-mismatch"
- },
- {
-  "j": "west-bengal",
-  "id": "328346a7-c685-4b66-969b-71cdf213f71c",
-  "title": "The Chandernagore Municipal Corporation Act, 1990",
-  "date": "22-09-1993",
-  "why": "year-mismatch"
- },
- {
-  "j": "west-bengal",
-  "id": "b60a9564-b8ba-405b-824b-c7b98a4121e2",
-  "title": "The Siliguri Municipal Corporation Act, 1990",
-  "date": "15-09-1993",
-  "why": "year-mismatch"
- },
- {
-  "j": "west-bengal",
-  "id": "8de7f8af-33f6-4e97-b6c8-48f4fa45fcd3",
-  "title": "The Asansol Municipal Corporation Act, 1990",
-  "date": "15-09-1993",
-  "why": "year-mismatch"
- },
- {
-  "j": "west-bengal",
-  "id": "dfd6ba40-24da-40c7-932d-4645b7f0bde7",
-  "title": "The Alok Udyog Vanaspati And Plywood Limited ( Acquisition And Transfer Of Undertakings ) Act, 1986",
-  "date": "04-06-1988",
-  "why": "year-mismatch"
+  "id": "0294799b-4bff-43e7-920f-a069fb648656",
+  "title": "THE UNITED PROVINCES MINOR IRRIGATION",
+  "date": "03-06-1920",
+  "why": "year-from-listing-date",
+  "sev": "approx"
  },
  {
   "j": "west-bengal",
   "id": "4b964cad-58ab-4d59-90e1-fb62271fd66c",
   "title": "The West Bengal Appropriation ( Vote On Account ) Act, 1977",
   "date": "30-03-1974",
-  "why": "year-mismatch"
- },
- {
-  "j": "west-bengal",
-  "id": "d3a47ee7-edeb-4040-b36e-86d8ceb5cd58",
-  "title": "The West Bengal Children Act, 1959",
-  "date": "03-01-1961",
-  "why": "year-mismatch"
- },
- {
-  "j": "west-bengal",
-  "id": "555836a5-9922-42f3-90a3-4c627935eee9",
-  "title": "The West Bengal Appropriation ( No. 2 ) Act, 2002",
-  "date": "23-07-0200",
-  "why": "bad-date"
- },
- {
-  "j": "west-bengal",
-  "id": "44d7d125-8354-4fbe-a4e0-24449131fc6a",
-  "title": "The West Bengal Appropriation Act, 1960",
-  "date": "29-03-0196",
-  "why": "bad-date"
+  "why": "listing-date-before-enactment",
+  "sev": "note"
  }
 ]

@@ -110,7 +110,8 @@
    "id": "land-reform",
    "icon": "🌱",
    "label": "Land reforms & tenancy",
-   "re": "land reforms|ceiling on (agricultural )?holdings|tenancy|tenants|ryotwari|agricultural lands? (act|\\()"
+   "re": "land reforms|ceiling on (agricultural )?holdings|agricultural tenancy|tenancy (and|act)|tenants|ryotwari|cultivating tenants",
+   "not": "urban|premises|residential|commercial|verification|validation|rules"
   },
   {
    "id": "land-revenue",
@@ -122,7 +123,7 @@
    "id": "rent",
    "icon": "🏠",
    "label": "Rent control",
-   "re": "rent control|house rent|rent act|accommodation control|rent and eviction|rent regulation|buildings \\(lease"
+   "re": "rent control|house rent|rent act|accommodation control|rent and eviction|rent regulation|buildings? \\(lease|lease,? rent|letting|rents?, hotel"
   },
   {
    "id": "shops",
@@ -134,13 +135,14 @@
    "id": "police",
    "icon": "🚓",
    "label": "Police",
-   "re": "police act|police \\(|police force"
+   "re": "police act|\\bpolice \\(|police force",
+   "not": "amend|armed|arm police|village police|reform|urban police|extension"
   },
   {
    "id": "excise",
    "icon": "🍺",
    "label": "Excise & prohibition",
-   "re": "excise act|prohibition act|liquor|prohibition and"
+   "re": "\\bexcise (act|law|regulation)|abkari|prohibition act|liquor (\\(prohibition|prohibition)|prohibition and excise|intoxicating liquors?\\b(?!.*advertis)"
   },
   {
    "id": "coop",
@@ -164,7 +166,7 @@
    "id": "lokayukta",
    "icon": "🕵️",
    "label": "Lokayukta (anti-corruption)",
-   "re": "lok ?ayukta|ombudsman"
+   "re": "lok ?ayukta|upa-?lokayukta"
   },
   {
    "id": "services",
@@ -176,19 +178,22 @@
    "id": "forest",
    "icon": "🌳",
    "label": "Forests",
-   "re": "forest act|forests? \\("
+   "re": "forest (act|regulation)|forests? \\(|\\bforest\\b.*\\bact\\b",
+   "not": "amend|produce|development corporation|reserve|ancient|corporation|acquisition"
   },
   {
    "id": "edu",
    "icon": "🎓",
    "label": "Education",
-   "re": "education act|(school|schools) education|university act|universities act"
+   "re": "education act|school education|primary education|basic education|board of school|secondary education|education \\(",
+   "not": "amend|universit|agricultur"
   },
   {
    "id": "stamp",
    "icon": "🔖",
    "label": "Stamps & registration",
-   "re": "stamp|registration (fee|act)"
+   "re": "\\bstamp act|\\bstamp duty|indian stamp|stamps? \\(|\\bregistration act\\b|\\bregistration \\(",
+   "not": "nurse|medical|societies|births|marriages|herd|nursery|nurseries|tourism|nursing|clinic|homes"
   },
   {
    "id": "lenders",
@@ -200,13 +205,15 @@
    "id": "gaming",
    "icon": "🎲",
    "label": "Gaming & lotteries",
-   "re": "gaming|lotter|gambling|betting"
+   "re": "gaming|lotter|gambling|betting|game and",
+   "not": "tax|duty|amusement|welfare"
   },
   {
    "id": "temple",
    "icon": "🛕",
    "label": "Temples & endowments",
-   "re": "endowments?|temples?|devaswom|devasthan|wakf"
+   "re": "endowments?|\\btemples?\\b|devaswom|devasthan|wakf act|gurdwaras?",
+   "not": "recruitment|limitation|reconstruction|\\(delhi amendment\\)|extension"
   },
   {
    "id": "vat",
@@ -224,19 +231,22 @@
    "id": "health",
    "icon": "🏥",
    "label": "Public health",
-   "re": "public health|medical (council|practitioners|education|institutions)|health (act|services)|clinical establish"
+   "re": "public health|medical (council|practitioners|education|institutions)|health (act|services)|clinical establish",
+   "not": "repeal|paramedical|ayurved|nurses|education board"
   },
   {
    "id": "women",
    "icon": "👩",
    "label": "Women's protection",
-   "re": "dowry|domestic violence|women|devadasi|sati"
+   "re": "\\bdowry\\b|domestic violence|\\bwomen\\b|\\bwoman\\b|\\bdevadasis?\\b|commission for women",
+   "not": "universit|compensation|reorganis|farmers|utilis|\\bland|industrial|college|dowry prohibition \\((?:punjab|[a-z]+) amendment"
   },
   {
    "id": "cinema",
    "icon": "🎬",
    "label": "Cinemas & entertainment",
-   "re": "cinemas|entertainments?|theatre|theatres|dramatic"
+   "re": "cinemas|cinema act|dramatic performances|entertainments? (tax|duty)",
+   "not": "amendment"
   }
  ],
  "central": [

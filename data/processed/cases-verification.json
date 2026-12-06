@@ -254,5 +254,136 @@
   "ourCitation": "(2020) 9 SCC 1",
   "ourYear": 2020,
   "status": "not-found"
+ },
+ {
+  "id": "aor-njac",
+  "name": "Supreme Court Advocates-on-Record Association v. Union of India (NJAC case)",
+  "ourCitation": "(2016) 5 SCC 1",
+  "ourYear": 2015,
+  "status": "not-found"
+ },
+ {
+  "id": "gopalan",
+  "name": "A.K. Gopalan v. State of Madras",
+  "ourCitation": "AIR 1950 SC 27",
+  "ourYear": 1950,
+  "status": "confirmed",
+  "wikipedia": "https://en.wikipedia.org/wiki/A._K._Gopalan_v._State_of_Madras",
+  "infoboxCitations": "AIR 1950 SC 27; 1950 SCR 88; (1950) 51 Cri LJ 1383",
+  "infoboxDecided": "",
+  "official": null
+ },
+ {
+  "id": "kharak-singh",
+  "name": "Kharak Singh v. State of Uttar Pradesh",
+  "ourCitation": "AIR 1963 SC 1295",
+  "ourYear": 1962,
+  "status": "citation-mismatch",
+  "wikipedia": "https://en.wikipedia.org/wiki/Puttaswamy_v._Union_of_India",
+  "infoboxCitations": "Writ Petition (Civil) No 494 of 2012; (2017) 10 SCC 1; AIR 2017 SC 4161",
+  "infoboxDecided": "",
+  "official": null
+ },
+ {
+  "id": "bachan-singh",
+  "name": "Bachan Singh v. State of Punjab",
+  "ourCitation": "(1980) 2 SCC 684",
+  "ourYear": 1980,
+  "status": "not-found"
+ },
+ {
+  "id": "rudul-sah",
+  "name": "Rudul Sah v. State of Bihar",
+  "ourCitation": "(1983) 4 SCC 141",
+  "ourYear": 1983,
+  "status": "not-found"
+ },
+ {
+  "id": "shah-bano",
+  "name": "Mohd. Ahmed Khan v. Shah Bano Begum",
+  "ourCitation": "(1985) 2 SCC 556",
+  "ourYear": 1985,
+  "status": "confirmed",
+  "wikipedia": "https://en.wikipedia.org/wiki/Mohd._Ahmed_Khan_v._Shah_Bano_Begum",
+  "infoboxCitations": "1985 (1) SCALE 767; 1985 (3) SCR 844; 1985 (2) SCC 556; AIR 1985 SC 945",
+  "infoboxDecided": "",
+  "official": null
+ },
+ {
+  "id": "mc-mehta-oleum",
+  "name": "M.C. Mehta v. Union of India (Oleum Gas Leak case)",
+  "ourCitation": "(1987) 1 SCC 395",
+  "ourYear": 1986,
+  "status": "citation-mismatch",
+  "wikipedia": "https://en.wikipedia.org/wiki/M._C._Mehta_v._Union_of_India",
+  "infoboxCitations": "1987 SCR (1) 819; AIR 1987 965",
+  "infoboxDecided": "",
+  "official": null
+ },
+ {
+  "id": "subhash-kumar",
+  "name": "Subhash Kumar v. State of Bihar",
+  "ourCitation": "(1991) 1 SCC 598",
+  "ourYear": 1991,
+  "status": "citation-mismatch",
+  "wikipedia": "https://en.wikipedia.org/wiki/List_of_former_chief_justices_of_the_high_courts_of_India",
+  "infoboxCitations": "",
+  "infoboxDecided": "",
+  "official": null
+ },
+ {
+  "id": "kihoto-hollohan",
+  "name": "Kihoto Hollohan v. Zachillhu",
+  "ourCitation": "1992 Supp (2) SCC 651",
+  "ourYear": 1991,
+  "status": "citation-mismatch",
+  "wikipedia": "https://en.wikipedia.org/wiki/Judicial_review_in_India",
+  "infoboxCitations": "",
+  "infoboxDecided": "",
+  "official": null
+ },
+ {
+  "id": "prakash-singh",
+  "name": "Prakash Singh v. Union of India",
+  "ourCitation": "(2006) 8 SCC 1",
+  "ourYear": 2006,
+  "status": "citation-mismatch",
+  "wikipedia": "https://en.wikipedia.org/wiki/Prakash_Singh",
+  "infoboxCitations": "",
+  "infoboxDecided": "",
+  "official": null
+ },
+ {
+  "id": "aruna-shanbaug",
+  "name": "Aruna Ramchandra Shanbaug v. Union of India",
+  "ourCitation": "(2011) 4 SCC 454",
+  "ourYear": 2011,
+  "status": "citation-mismatch",
+  "wikipedia": "https://en.wikipedia.org/wiki/Aruna_Shanbaug_case",
+  "infoboxCitations": "",
+  "infoboxDecided": "",
+  "official": null
+ },
+ {
+  "id": "subramanian-swamy",
+  "name": "Subramanian Swamy v. Union of India (criminal defamation)",
+  "ourCitation": "(2016) 7 SCC 221",
+  "ourYear": 2016,
+  "status": "citation-mismatch",
+  "wikipedia": "https://en.wikipedia.org/wiki/Supreme_Court_of_India",
+  "infoboxCitations": "",
+  "infoboxDecided": "",
+  "official": null
+ },
+ {
+  "id": "sabarimala",
+  "name": "Indian Young Lawyers Association v. State of Kerala (Sabarimala)",
+  "ourCitation": "(2019) 11 SCC 1",
+  "ourYear": 2018,
+  "status": "citation-mismatch",
+  "wikipedia": "https://en.wikipedia.org/wiki/Entry_of_women_to_Sabarimala",
+  "infoboxCitations": "",
+  "infoboxDecided": "",
+  "official": null
  }
 ]

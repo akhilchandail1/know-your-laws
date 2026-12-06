@@ -1,0 +1,58 @@
+{
+ "_doc": "Hand-picked fixes to the automatic 'popular acts' choice. {jurisdiction: {kind: unique title substring | null}}. A substring must match exactly one law of that jurisdiction; null removes a bad automatic pick. Checked by build-stats.",
+ "kerala": {
+  "excise": null,
+  "municipal": null
+ },
+ "tamil-nadu": {
+  "municipal": "Tamil Nadu Urban Local Bodies Act",
+  "land-revenue": null,
+  "coop": null
+ },
+ "jharkhand": {
+  "excise": "EXCISE LAW OF BIHAR",
+  "municipal": "Jharkhand Municipal Act 2011",
+  "rent": "Jharkhand Building (Lease, Rent"
+ },
+ "andaman-nicobar": {
+  "excise": "EXCISE REGULATI0N, 2012",
+  "municipal": "Municipal Regulation 1994"
+ },
+ "odisha": {
+  "municipal": "THE ODISHA MUNICIPAL ACT, 1950"
+ },
+ "assam": {
+  "land-revenue": null,
+  "municipal": null
+ },
+ "arunachal-pradesh": {
+  "municipal": "ARUNACHAL PRADESH MUNICIPAL ACT, 2OO7",
+  "police": null
+ },
+ "manipur": {
+  "municipal": null,
+  "police": null,
+  "land-revenue": null
+ },
+ "nagaland": {
+  "municipal": "Nagaland Municipal Act,2023",
+  "police": null
+ },
+ "tripura": {
+  "municipal": "Tripura Municipal Act_1994"
+ },
+ "meghalaya": {
+  "excise": null,
+  "municipal": null
+ },
+ "uttar-pradesh": {
+  "excise": "UNITED PROVINCES EXCISE ACT 1910",
+  "land-revenue": null
+ },
+ "west-bengal": {
+  "municipal": "The West Bengal Municipal Act, 1993"
+ },
+ "bihar": {
+  "land-revenue": null
+ }
+}

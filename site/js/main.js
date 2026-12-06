@@ -12,6 +12,7 @@ import { renderCases } from './cases.js';
 document.getElementById('notice').textContent = NOTICE;
 const app = document.getElementById('app');
 
+let first = true;
 async function route() {
   const [path, query = ''] = location.hash.replace(/^#\/?/, '').split('?');
   const seg = path.split('/').filter(Boolean).map(decodeURIComponent);
@@ -30,6 +31,9 @@ async function route() {
     mount(app, h('div', { class: 'wrap' }, h('h1', {}, 'Something went wrong'), h('p', {}, 'Could not load this page. If you opened the file directly, serve the folder with a web server instead.')));
   }
   if ((seg[0] === 'help' || seg[0] === 'cases' || seg[0] === 'constitution' || seg[0] === 'state') && seg[1]) addShare(app, app.querySelector('h1')?.textContent || document.title);
+  // Keyboard and screen-reader users: land at the top of the new page and have it announced via the heading.
+  if (!first && !(seg[0] === '' && params.has('s'))) { scrollTo(0, 0); (app.querySelector('h1') || app).setAttribute('tabindex', '-1'); (app.querySelector('h1') || app).focus({ preventScroll: true }); }
+  first = false;
   document.title = seg[0] === 'constitution' ? 'Constitution — Know Your Laws' : 'Know Your Laws — India';
 }
 addEventListener('hashchange', route);
