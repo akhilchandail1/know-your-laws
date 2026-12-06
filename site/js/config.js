@@ -12,4 +12,4 @@ export const SOURCES = {
 // Google Analytics 4 measurement ID (looks like 'G-XXXXXXXXXX'). Leave empty to disable analytics entirely.
 export const GA_ID = '';
 // Google Tag Manager container ID ('GTM-XXXXXXX'). The GA4 tag itself is configured inside Tag Manager. Leave empty to disable.
-export const GTM_ID = 'GTM-N4CXTG3R';
+export const GTM_ID = 'GTM-M6SL33QB';
