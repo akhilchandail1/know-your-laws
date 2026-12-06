@@ -1,0 +1,6 @@
+node_modules/
+.DS_Store
+.claude/
+.claude-flow/
+# Raw downloads are reproducible with the scripts in scripts/ (see README)
+data/raw/

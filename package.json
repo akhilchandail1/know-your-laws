@@ -1,0 +1,19 @@
+{
+  "name": "india-laws",
+  "private": true,
+  "type": "module",
+  "description": "Static explorer of Indian laws: Constitution, central and state Acts",
+  "scripts": {
+    "crawl:states": "node scripts/crawl-indiacode.mjs",
+    "build:laws": "node scripts/build-laws.mjs",
+    "build:constitution": "node scripts/build-constitution.mjs",
+    "build:map": "python3 -I scripts/build-map.py   # needs shapely+pyshp; uses the sibling india-civ project",
+    "build:site-data": "cp data/processed/laws.json data/processed/jurisdictions.json data/processed/map-states.json data/processed/constitution.json site/data/ && node scripts/build-content.mjs",
+    "serve": "cd site && python3 -m http.server 8766 --bind 127.0.0.1",
+    "build:content": "node scripts/build-content.mjs"
+  },
+  "dependencies": {
+    "pdfjs-dist": "^6.5.438",
+    "playwright": "^1.65.2"
+  }
+}

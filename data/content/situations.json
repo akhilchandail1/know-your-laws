@@ -1,0 +1,97 @@
+[
+{"id":"police-wont-file-fir","title":"The police won't register my complaint","group":"Police & courts","summary":"For a serious (cognizable) offence, the police must register your FIR. You have fallback options if they refuse.",
+ "rights":["You can report a cognizable offence at any police station, even if it happened somewhere else (a “Zero FIR”). They must register it and transfer it.","You are entitled to a free copy of the FIR once it is registered.","You can give the information orally, in writing, or electronically. If you send it electronically, you must sign it within three days for it to be recorded.","For some offences, the police may do a short preliminary inquiry first, but they cannot simply turn you away."],
+ "steps":["Go to the police station and give your complaint in writing. Keep a copy and ask for a receipt or the diary entry number.","If they refuse, send the complaint by post or email to the Superintendent of Police of the district.","If that fails, you can apply to the Magistrate to direct the police to register the FIR.","For emergencies, dial 112."],
+ "acts":[{"act":"The Bharatiya Nagarik Suraksha Sanhita, 2023","note":"Section 173: information in cognizable cases, Zero FIR, free copy, and what to do if the officer refuses"}],
+ "articles":["21"],"cases":["lalita-kumari"],"help":["Emergency: 112"]},
+
+{"id":"stopped-or-arrested","title":"I have been stopped, detained or arrested by the police","group":"Police & courts","summary":"Arrest is allowed only on legal grounds, and you have protections from the moment you are taken into custody.",
+ "rights":["You must be told the grounds of your arrest.","You can have a relative or friend informed of your arrest and where you are held.","You must be produced before a Magistrate within 24 hours (not counting travel time).","You have the right to consult a lawyer of your choice. You cannot be forced to be a witness against yourself.","For offences with a lighter punishment, the police should usually send a notice to appear instead of arresting you.","Police must follow the Supreme Court's D.K. Basu guidelines: identification badges, an arrest memo signed by a witness, and a medical check-up."],
+ "steps":["Stay calm and do not resist. Ask for the grounds of arrest and the officer's name and number.","Ask the police to inform a family member. Say clearly that you want a lawyer.","Do not sign blank papers or statements you have not read.","If you cannot afford a lawyer, ask for the free legal aid lawyer at the court (see “I can't afford a lawyer”).","Tell the Magistrate about any ill-treatment when produced."],
+ "acts":[{"act":"The Bharatiya Nagarik Suraksha Sanhita, 2023","note":"Sections 35 (notice of appearance), 47 (grounds of arrest) and 58 (production before a Magistrate within 24 hours)"}],
+ "articles":["20","21","22"],"cases":["dk-basu","arnesh-kumar"],"help":["Emergency: 112","Free legal aid: 15100"]},
+
+{"id":"legal-aid","title":"I can't afford a lawyer","group":"Police & courts","summary":"Free legal services are a legal entitlement for many people, not a favour.",
+ "rights":["Free legal aid is available to women and children, members of Scheduled Castes and Scheduled Tribes, persons with disabilities, victims of trafficking, industrial workers, people in custody, and people below an income limit set by each State.","Free legal aid covers a lawyer, court fees and other charges, and copies of documents.","The State must provide equal justice and free legal aid. This is a Directive Principle (Article 39A)."],
+ "steps":["Call the NALSA helpline 15100, or go to your District Legal Services Authority (usually at the district court).","Take an ID and any papers about your case. Say which category you qualify under.","If you are in custody, tell the Magistrate you need a legal aid lawyer."],
+ "acts":[{"act":"The Legal Services Authorities Act, 1987","note":"Who qualifies for free legal services"}],
+ "articles":["14","21","39A"],"cases":[],"help":["NALSA helpline: 15100"]},
+
+{"id":"file-rti","title":"I want information from a government office (RTI)","group":"Your government","summary":"Every citizen can ask any public authority for information, and the authority must answer within 30 days.",
+ "rights":["Any citizen can ask a central or state public authority for records, documents, or details about its work.","The authority must reply within 30 days. If the request concerns a person's life or liberty, within 48 hours.","The application fee is small (₹10 for central bodies). People below the poverty line are exempt from the fee.","Some information is exempt, for example matters affecting national security. The refusal must give reasons."],
+ "steps":["Write a clear application to the Public Information Officer (PIO) of the office, saying exactly what you want. You can also apply online on the RTI portal for central bodies.","Pay the fee and keep the receipt.","If there is no reply in 30 days, or the answer is incomplete, file a first appeal with the senior officer named in the reply.","If that fails, file a second appeal with the Central or State Information Commission."],
+ "acts":[{"act":"The Right to Information Act, 2005","note":"Section 6 (apply), 7 (30-day reply), 19 (appeals), 8 (exemptions)"}],
+ "articles":["19"],"cases":["pucl-2003"],"help":["RTI Online (central bodies): rtionline.gov.in"]},
+
+{"id":"consumer-complaint","title":"I bought a faulty product or got poor service","group":"Money & property","summary":"You can complain to a Consumer Commission for defective goods, deficient services, unfair prices and misleading ads.",
+ "rights":["You are protected against defective goods, deficient service, unfair trade practices and misleading advertisements.","You can complain about online purchases too.","You can claim a refund, replacement, repair or compensation.","The complaint fee is nil for claims up to ₹5 lakh. You generally have two years from the cause of action to file."],
+ "steps":["Keep the bill, warranty, messages and photos. Write to the seller or company first and keep a record of it.","Call the National Consumer Helpline (1915) for help in resolving the matter.","File your complaint at the District Consumer Commission. You can do this online through e-Daakhil.","Claims up to ₹50 lakh go to the District Commission, larger ones to the State or National Commission."],
+ "acts":[{"act":"The Consumer Protection Act, 2019","note":"Who can complain, where, and the time limit"}],
+ "articles":[],"cases":[],"help":["National Consumer Helpline: 1915"]},
+
+{"id":"online-fraud","title":"I was cheated by an online or UPI fraud","group":"Money & property","summary":"Speed matters: report it within hours to improve the chance of stopping the money.",
+ "rights":["Online fraud, identity theft and cheating by impersonation are offences under the IT Act and the Bharatiya Nyaya Sanhita.","You can report even if you are not sure who did it.","Banks must be told promptly. For unauthorised transactions, your liability depends on how quickly you report."],
+ "steps":["Call 1930 (the National Cybercrime Helpline) as soon as possible, and report at cybercrime.gov.in.","Call your bank immediately to block the card, account or UPI.","Save screenshots, transaction IDs, phone numbers and messages.","You can also file an FIR at your local police station."],
+ "acts":[{"act":"The Information Technology Act, 2000","note":"Offences such as identity theft and cheating by personation"},{"act":"The Bharatiya Nyaya Sanhita, 2023","note":"Cheating and related offences"}],
+ "articles":["21"],"cases":["puttaswamy"],"help":["Cybercrime helpline: 1930","Portal: cybercrime.gov.in"]},
+
+{"id":"domestic-violence","title":"I face violence or cruelty at home","group":"Family & safety","summary":"The law protects you whether or not you are married, and you can get protection without leaving your home.",
+ "rights":["Domestic violence includes physical, sexual, verbal, emotional and economic abuse.","You have a right to live in the shared household, and cannot be thrown out of it.","A Magistrate can order protection from the abuser, monetary relief, custody of children, and compensation.","You can also file a criminal complaint for cruelty."],
+ "steps":["If you are in danger, call 112. The Women Helpline is 181.","Contact a Protection Officer or a Service Provider (an NGO), or go straight to the Magistrate.","A Protection Officer can help you file a Domestic Incident Report and apply for orders.","Keep records: medical reports, photos, messages."],
+ "acts":[{"act":"The Protection of Women from Domestic Violence Act, 2005","note":"Protection orders, residence orders and monetary relief"},{"act":"The Bharatiya Nyaya Sanhita, 2023","note":"Cruelty by a husband or his relatives is a criminal offence"}],
+ "articles":["14","15","21"],"cases":[],"help":["Emergency: 112","Women Helpline: 181"]},
+
+{"id":"workplace-harassment","title":"I am being sexually harassed at work","group":"Work","summary":"Every workplace with 10 or more employees must have a committee to hear your complaint.",
+ "rights":["Sexual harassment includes unwelcome touching, remarks, requests for favours, and showing pornography.","Every employer with 10 or more employees must set up an Internal Committee. Smaller workplaces fall under a Local Committee at district level.","The complaint is confidential, and you are protected from retaliation.","The Committee can recommend action against the harasser and relief for you."],
+ "steps":["Write a complaint to the Internal Committee within three months of the incident (the Committee can extend this by another three months for good reason).","You can ask for interim relief, such as a transfer or leave, while the inquiry runs.","If there is no committee, approach the Local Committee at the District Officer's office.","You can also file a police complaint."],
+ "acts":[{"act":"The Sexual Harassment of Women at Workplace (Prevention, Prohibition and Redressal) Act, 2013","note":"Internal Committee, time limits, interim relief"}],
+ "articles":["14","15","19","21"],"cases":["vishaka"],"help":["Emergency: 112","Women Helpline: 181"]},
+
+{"id":"unpaid-wages","title":"My employer has not paid my salary","group":"Work","summary":"Wages must be paid on time and without unauthorised deductions.",
+ "rights":["Employers must pay wages on time and in full. Deductions are allowed only as the law permits.","Minimum wages are fixed by law, and equal pay for equal work applies regardless of gender.","The labour laws have been consolidated into Codes. Which rules apply to you depends on your job and your State, so check the current position before filing."],
+ "steps":["Write to your employer or HR and keep a copy. Keep payslips, bank statements and your appointment letter.","Approach the labour department's office in your district, or the labour officer or inspector.","If they cannot resolve it, a claim can be filed before the competent authority or labour court.","A legal aid lawyer is available if you cannot afford one."],
+ "acts":[{"act":"The Code on Wages, 2019","note":"Payment of wages, minimum wages and equal remuneration"},{"act":"The Industrial Relations Code, 2020","note":"Disputes, layoffs and retrenchment"}],
+ "articles":["14","21","23"],"cases":["bandhua-mukti-morcha"],"help":["Free legal aid: 15100"]},
+
+{"id":"rented-home","title":"I have a problem with my landlord or tenant","group":"Money & property","summary":"Tenancy law is mostly made by each State, so the rules differ depending on where you live.",
+ "rights":["Rent, eviction and security deposits are governed by your State's Rent Control or Tenancy law.","A landlord generally cannot evict you without following the legal process, and cannot cut water or electricity to force you out.","A written agreement protects both sides. Under the Registration Act, a lease of one year or more must be registered (many agreements run for 11 months to avoid this, so check your State's rules).","Central law, such as the Transfer of Property Act, sets the general rules for leases."],
+ "steps":["Read your rent agreement and keep proof of every rent payment.","Send a written notice by registered post about the problem (for example the deposit refund).","Look up your State's tenancy law on the state page here.","Disputes go to the Rent Controller or Civil Court, depending on your State."],
+ "acts":[{"act":"The Transfer of Property Act, 1882","note":"General law on leases"},{"act":"The Registration Act, 1908","note":"Registration of leases"}],
+ "articles":["21"],"cases":[],"help":["Check your State's tenancy law on the State page"],"statePage":true},
+
+{"id":"buying-property","title":"I am buying a flat or land","group":"Money & property","summary":"A sale of property is valid only when it is done in writing and registered.",
+ "rights":["A sale of immovable property above a small value must be by a registered document.","For homes in new projects, the builder must register the project with the State Real Estate Regulatory Authority (RERA) and give you the registration number.","If the builder delays possession or the quality is poor, you can complain to RERA for a refund with interest or compensation."],
+ "steps":["Check the seller's title documents and any loans or disputes on the property.","For an under-construction project, look up its registration on your State RERA website.","Pay stamp duty and register the sale deed at the Sub-Registrar's office. Stamp duty varies by State.","If there is a problem, file a complaint with your State RERA."],
+ "acts":[{"act":"The Real Estate (Regulation and Development) Act, 2016","note":"Registration of projects and buyer protections"},{"act":"The Registration Act, 1908","note":"Registration of sale deeds"},{"act":"The Transfer of Property Act, 1882","note":"Rules for sale of property"}],
+ "articles":["300A"],"cases":[],"help":["Your State RERA website"]},
+
+{"id":"daughters-property","title":"Do daughters have a share in family property?","group":"Family & safety","summary":"Under Hindu law, daughters have the same rights as sons in ancestral property.",
+ "rights":["For Hindus, daughters are coparceners by birth with the same rights and liabilities as sons. This is true whether the father was alive or not on 9 September 2005.","A daughter can claim a share in ancestral and, if there is no will, in the father's self-acquired property.","This applies to Hindus, including Buddhists, Jains and Sikhs. Other communities follow their own personal laws."],
+ "steps":["Gather documents showing the family tree and the property.","Speak to a legal aid lawyer or a family lawyer before signing any relinquishment or release deed.","A claim can be filed as a suit for partition in the civil court."],
+ "acts":[{"act":"The Hindu Succession Act, 1956","note":"Equal rights for daughters (2005 amendment)"}],
+ "articles":["14","15"],"cases":[],"help":["Free legal aid: 15100"]},
+
+{"id":"free-speech-protest","title":"Can I speak my mind online or protest peacefully?","group":"Your government","summary":"Yes, within limits. Free speech and peaceful assembly are Fundamental Rights, subject to reasonable restrictions.",
+ "rights":["You have the right to free speech and to assemble peacefully without arms.","The State can restrict these only on the grounds listed in the Constitution, such as public order, decency, defamation or the security of the State, and the restriction must be reasonable.","Authorities can ban gatherings in an area for a limited time under a prohibitory order, but it must not be used to suppress lawful protest.","The Supreme Court has held that a vague rule that chills speech online is unconstitutional."],
+ "steps":["Check whether a prohibitory order is in force in your area.","For a protest, tell the local police and ask for permission where a rule requires it.","Stay peaceful and keep records of any police action.","If your rights are violated, you can go directly to the High Court (Article 226) or the Supreme Court (Article 32)."],
+ "acts":[{"act":"The Bharatiya Nagarik Suraksha Sanhita, 2023","note":"Section 163: orders against unlawful assembly and public nuisance (earlier Section 144)"}],
+ "articles":["19","32"],"cases":["shreya-singhal","anuradha-bhasin"],"help":[]},
+
+{"id":"register-to-vote","title":"I want to register as a voter","group":"Your government","summary":"Every citizen aged 18 or above can vote, and registering is free.",
+ "rights":["Every adult citizen has the right to vote, regardless of religion, race, caste or sex.","You can enrol in the electoral roll of the place you ordinarily live.","Registration is free, and you can apply online."],
+ "steps":["Check that your name is on the roll at the Election Commission's voter services portal.","If not, apply using Form 6 online or at the booth level officer's office.","Keep your acknowledgement and track the application status.","To correct details or change address, use the correction forms on the same portal."],
+ "acts":[{"act":"The Representation of the People Act, 1950","note":"Preparation of electoral rolls and who can register"}],
+ "articles":["326"],"cases":["pucl-2003"],"help":["Voter helpline: 1950"]},
+
+{"id":"school-admission","title":"I want my child to get a school place","group":"Education","summary":"Every child aged 6 to 14 has a right to free and compulsory education.",
+ "rights":["Education is a Fundamental Right for children from 6 to 14 years.","No child can be denied admission for lack of documents or turned away mid-year.","Private unaided schools must reserve 25% of entry-level seats for children from disadvantaged groups and weaker sections, with the State paying the fees.","No child can be held back or expelled until elementary education is complete, and capitation fees and screening tests are banned."],
+ "steps":["Contact the local school or the Block Education Officer.","For the 25% quota, apply through your State's RTE admissions portal when it opens each year.","If a school refuses, complain to the District Education Officer or your State Commission for Protection of Child Rights."],
+ "acts":[{"act":"The Right of Children to Free and Compulsory Education Act, 2009","note":"Admission, the 25% reservation and the ban on capitation fees"}],
+ "articles":["21A","45"],"cases":["unni-krishnan"],"help":["Your State's RTE admissions portal"]},
+
+{"id":"emergency-medical-care","title":"A hospital refused to treat an emergency","group":"Family & safety","summary":"The right to life includes the right to emergency medical care.",
+ "rights":["The Supreme Court has held that the right to life under Article 21 includes timely medical care, and that doctors must give emergency treatment first, without waiting for formalities.","Government hospitals cannot refuse emergency treatment for lack of a bed or paperwork.","A person who helps an injured road accident victim is protected from harassment for doing so."],
+ "steps":["Call 112 or 108 for an ambulance.","If a hospital refuses, note the name, time and the person who refused, and keep any record.","Complain to the hospital's head, the State Medical Council or the District Health Officer. For a loss suffered, you can also approach the Consumer Commission or the High Court."],
+ "acts":[{"act":"The Motor Vehicles Act, 1988","note":"Protection for Good Samaritans who help accident victims"}],
+ "articles":["21"],"cases":["parmanand-katara"],"help":["Emergency: 112","Ambulance: 108 (in most States)"]}
+]
