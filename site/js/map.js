@@ -1,10 +1,11 @@
 import { h, svg, mount, load, fmt } from './dom.js';
 import { situationCards } from './situations.js';
+import { finderBox } from './finder.js';
 import { buildModes, ramp, tOf, ranking, valueOf } from './lenses.js';
 import { defaultPanel, statePanel } from './panel.js';
 
 export async function renderHome(root) {
-  const [map, stats, sit] = await Promise.all([load('map-states'), load('stats'), situationCards()]);
+  const [map, stats, sit, sits] = await Promise.all([load('map-states'), load('stats'), situationCards(), load('situations')]);
   const modes = buildModes(stats);
   const q = new URLSearchParams(location.hash.split('?')[1] || '');
   let mode = modes.find((m) => m.id === q.get('l')) || modes[0];
@@ -101,6 +102,7 @@ export async function renderHome(root) {
         h('p', { class: 'lede' }, 'Switch the lens, tap a state, and see what its laws are about.'),
         h('form', { class: 'searchbar', role: 'search', onsubmit: (e) => { e.preventDefault(); location.hash = `#/search?q=${encodeURIComponent(e.target.q.value.trim())}`; } },
           h('input', { name: 'q', type: 'search', placeholder: 'Search laws, e.g. “consumer”, “land”, “tenancy”', 'aria-label': 'Search laws' }), h('button', {}, 'Search'))),
+      finderBox(sits),
       h('div', { class: 'explorer' },
         h('div', { class: 'lenscol' }, jump, lenses),
         h('div', { class: 'stage' }, h('div', { class: 'lensbar' }, title, desc, legend), timebar, stage),

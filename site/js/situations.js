@@ -1,6 +1,7 @@
 import { h, mount, load } from './dom.js';
+import { finderBox } from './finder.js';
 
-const GROUPS = ['Police & courts', 'Your government', 'Money & property', 'Work', 'Family & safety', 'Education'];
+const GROUPS = ['Police & courts', 'Your government', 'Money & property', 'Work', 'Family & safety', 'Health & environment', 'Digital life', 'Education'];
 
 export async function renderSituations(root, id) {
   const sits = await load('situations');
@@ -27,6 +28,7 @@ export async function renderSituations(root, id) {
 function list(root, sits) {
   mount(root, h('div', { class: 'wrap' }, h('h1', {}, 'Everyday situations'),
     h('p', { class: 'lede' }, 'Pick what is happening to you. Each page explains your rights, the steps you can take, and the law behind it.'),
+    finderBox(sits),
     GROUPS.map((g) => h('section', {}, h('h2', {}, g), h('div', { class: 'cards' }, sits.filter((s) => s.group === g).map((s) =>
       h('a', { class: 'card', href: `#/help/${s.id}` }, h('b', {}, s.title), h('span', {}, s.summary))))))));
 }

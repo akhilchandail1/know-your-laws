@@ -133,3 +133,9 @@ This project is open source at https://github.com/akhilchandail1/know-your-laws.
 
 ## Languages
 The header language switcher uses Google's website translator, loaded only after a visitor picks a non-English language (English visitors never contact Google). Translations are machine-generated; a notice says the English text and official sources are authoritative.
+
+## Also in the site
+- **Problem finder** (`site/js/finder.js`): type a problem in plain words and get the closest everyday situations. It is transparent keyword matching with a synonym table, not AI.
+- **Share buttons** on situations, articles, cases and state pages (native share sheet on phones, WhatsApp and copy-link elsewhere).
+- **Offline use**: a small service worker (`site/sw.js`) and a web manifest make the site installable; pages already visited work without a connection.
+- **Content scripts**: `npm run build:content` validates situations, cases and summaries and fails on an unknown Act, article or case; `npm run build:stats` rebuilds the map lenses; `node scripts/build-cases-official.mjs` pins each case to its official Supreme Court record and checks the judgment PDF link.

@@ -16,7 +16,7 @@ export async function renderCases(root, id) {
         h('dl', {}, h('dt', {}, 'Decided'), h('dd', {}, new Date(c.official.decided).toLocaleDateString('en-IN', { day: 'numeric', month: 'long', year: 'numeric' })),
           c.official.neutral ? [h('dt', {}, 'Neutral citation'), h('dd', {}, c.official.neutral)] : null,
           c.official.scr ? [h('dt', {}, 'Supreme Court Reports'), h('dd', {}, c.official.scr)] : null,
-          h('dt', {}, 'SCC citation'), h('dd', {}, c.citation, h('small', {}, c.sccVerified ? ' · cross-checked' : ' · not yet verified'))),
+          h('dt', {}, 'Reporter citation (SCC / AIR)'), h('dd', {}, c.citation, h('small', {}, c.sccVerified ? ' · cross-checked' : ' · not yet verified'))),
         c.official.pdf ? h('p', {}, h('a', { href: c.official.pdf, target: '_blank', rel: 'noopener' }, `Read the full judgment (PDF, ${c.official.pdfMB} MB) ↗`)) : null),
       h('section', {}, h('h2', {}, 'What happened'), h('p', {}, c.story)),
       h('section', {}, h('h2', {}, 'What the Court decided'), h('p', {}, c.holding)),

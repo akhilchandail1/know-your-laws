@@ -1,4 +1,5 @@
 import { initTranslate } from './translate.js';
+import { addShare } from './share.js';
 import { NOTICE } from './config.js';
 import { h, mount } from './dom.js';
 import { renderHome } from './map.js';
@@ -28,9 +29,12 @@ async function route() {
     console.error(e);
     mount(app, h('div', { class: 'wrap' }, h('h1', {}, 'Something went wrong'), h('p', {}, 'Could not load this page. If you opened the file directly, serve the folder with a web server instead.')));
   }
+  if ((seg[0] === 'help' || seg[0] === 'cases' || seg[0] === 'constitution' || seg[0] === 'state') && seg[1]) addShare(app, app.querySelector('h1')?.textContent || document.title);
   document.title = seg[0] === 'constitution' ? 'Constitution — Know Your Laws' : 'Know Your Laws — India';
 }
 addEventListener('hashchange', route);
 route();
 
 initTranslate();
+
+if ('serviceWorker' in navigator && location.protocol.startsWith('http')) navigator.serviceWorker.register('sw.js').catch(() => {});

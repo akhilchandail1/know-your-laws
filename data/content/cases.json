@@ -354,5 +354,184 @@
   "story": "Parliament passed the 99th Constitutional Amendment and the NJAC Act to replace the collegium system with a National Judicial Appointments Commission that included members from the government.",
   "holding": "A five-judge Constitution Bench, by a 4:1 majority, struck down the amendment and the Act, holding that they violated the independence of the judiciary, which is part of the basic structure.",
   "why": "This is why judges of the Supreme Court and High Courts continue to be appointed through the collegium system."
+ },
+ {
+  "id": "gopalan",
+  "name": "A.K. Gopalan v. State of Madras",
+  "year": 1950,
+  "citation": "AIR 1950 SC 27",
+  "topic": "Life & liberty",
+  "articles": [
+   "14",
+   "19",
+   "21",
+   "22"
+  ],
+  "story": "A.K. Gopalan, a communist leader, was held under the Preventive Detention Act, 1950, and argued that his detention violated his fundamental rights.",
+  "holding": "The Court upheld the detention law (apart from one section). It read Article 21 narrowly: any procedure laid down by a valid law would do, and each fundamental right was treated as a separate compartment.",
+  "why": "This narrow approach was effectively reversed by Maneka Gandhi (1978), which required that any procedure affecting life or liberty must be fair, just and reasonable."
+ },
+ {
+  "id": "kharak-singh",
+  "name": "Kharak Singh v. State of Uttar Pradesh",
+  "year": 1962,
+  "citation": "AIR 1963 SC 1295",
+  "topic": "Privacy",
+  "articles": [
+   "19",
+   "21"
+  ],
+  "story": "Kharak Singh was released for lack of evidence in a dacoity case, but the UP police kept him under surveillance, including night-time visits to his home.",
+  "holding": "The majority struck down the night-time home visits as violating personal liberty, but upheld the other surveillance and said there was no fundamental right to privacy. Justice Subba Rao dissented, saying privacy is part of personal liberty.",
+  "why": "In 2017 the nine-judge Bench in Puttaswamy overruled the part that denied a right to privacy, and endorsed the dissent."
+ },
+ {
+  "id": "bachan-singh",
+  "name": "Bachan Singh v. State of Punjab",
+  "year": 1980,
+  "citation": "(1980) 2 SCC 684",
+  "topic": "Life & liberty",
+  "articles": [
+   "14",
+   "19",
+   "21"
+  ],
+  "story": "Bachan Singh was sentenced to death for murder and challenged the constitutionality of the death penalty.",
+  "holding": "A five-judge Bench, by 4:1 (Justice Bhagwati dissenting), upheld the death penalty but held that it may be given only in the “rarest of rare” cases, after weighing the circumstances of the crime and of the offender. Life imprisonment is the rule.",
+  "why": "The “rarest of rare” test is still applied by courts in every death sentence case."
+ },
+ {
+  "id": "rudul-sah",
+  "name": "Rudul Sah v. State of Bihar",
+  "year": 1983,
+  "citation": "(1983) 4 SCC 141",
+  "topic": "Police & arrest",
+  "articles": [
+   "21",
+   "32"
+  ],
+  "story": "Rudul Sah stayed in a Bihar jail for about 14 years after a court had acquitted him.",
+  "holding": "The Court held that detention after release is ordered is a violation of Article 21 and, using its power under Article 32, ordered the State to pay compensation.",
+  "why": "This was the first major case in which the Court awarded money for violation of a fundamental right, which opened the way for compensation in later custody and police cases."
+ },
+ {
+  "id": "shah-bano",
+  "name": "Mohd. Ahmed Khan v. Shah Bano Begum",
+  "year": 1985,
+  "citation": "(1985) 2 SCC 556",
+  "topic": "Family & property",
+  "articles": [
+   "14",
+   "15",
+   "21",
+   "44"
+  ],
+  "story": "Shah Bano was divorced by her husband after decades of marriage and asked for maintenance under Section 125 of the Code of Criminal Procedure.",
+  "holding": "A five-judge Bench held that the secular maintenance provision applies to Muslim women as well, and that the husband had to pay. The Court also noted that the Constitution expects a uniform civil code (Article 44).",
+  "why": "Parliament responded with the Muslim Women (Protection of Rights on Divorce) Act, 1986. In Danial Latifi (2001) the Court read that Act so that a divorced woman still gets a fair and reasonable provision."
+ },
+ {
+  "id": "mc-mehta-oleum",
+  "name": "M.C. Mehta v. Union of India (Oleum Gas Leak case)",
+  "year": 1986,
+  "citation": "(1987) 1 SCC 395",
+  "topic": "Environment",
+  "articles": [
+   "21",
+   "32",
+   "48A",
+   "51A"
+  ],
+  "story": "Oleum gas leaked from a factory in Delhi in December 1985. A person died and others fell ill.",
+  "holding": "The Court held that an enterprise engaged in a hazardous or inherently dangerous activity owes an absolute and non-delegable duty to the community, and is absolutely liable for harm, with no exceptions. Compensation should be related to the size and capacity of the enterprise.",
+  "why": "This created the Indian rule of absolute liability and shaped later environmental law."
+ },
+ {
+  "id": "subhash-kumar",
+  "name": "Subhash Kumar v. State of Bihar",
+  "year": 1991,
+  "citation": "(1991) 1 SCC 598",
+  "topic": "Environment",
+  "articles": [
+   "21",
+   "48A",
+   "51A"
+  ],
+  "story": "A petitioner complained that waste from washeries was polluting a river near Bokaro in Bihar.",
+  "holding": "The Court said the right to life under Article 21 includes the right to enjoy pollution-free water and air. It dismissed that particular petition because it was not brought in the public interest.",
+  "why": "The principle that a clean environment is part of the right to life is now the basis of many environmental cases."
+ },
+ {
+  "id": "kihoto-hollohan",
+  "name": "Kihoto Hollohan v. Zachillhu",
+  "year": 1991,
+  "citation": "1992 Supp (2) SCC 651",
+  "topic": "Elections",
+  "articles": [
+   "102",
+   "191",
+   "368"
+  ],
+  "story": "The 52nd Amendment (1985) added the Tenth Schedule, the anti-defection law, and made the Speaker the authority to decide on disqualification.",
+  "holding": "A five-judge Bench, by 3:2, upheld the anti-defection law, but struck down the paragraph that stopped courts from reviewing a Speaker's decision. The Speaker acts as a tribunal and the decision can be reviewed by the courts.",
+  "why": "The Speaker's decisions on defection can still be taken to the High Courts and the Supreme Court."
+ },
+ {
+  "id": "prakash-singh",
+  "name": "Prakash Singh v. Union of India",
+  "year": 2006,
+  "citation": "(2006) 8 SCC 1",
+  "topic": "Police & arrest",
+  "articles": [
+   "14",
+   "21"
+  ],
+  "story": "A retired police officer, Prakash Singh, asked the Court to order reforms to make the police independent of political interference.",
+  "holding": "The Court gave seven directions, including State Security Commissions, a fixed minimum tenure for the Director General of Police and other key officers, separating investigation from law and order, Police Establishment Boards, and Police Complaints Authorities.",
+  "why": "These directions are the basis of police reform in India, though states have implemented them unevenly."
+ },
+ {
+  "id": "aruna-shanbaug",
+  "name": "Aruna Ramchandra Shanbaug v. Union of India",
+  "year": 2011,
+  "citation": "(2011) 4 SCC 454",
+  "topic": "Life & liberty",
+  "articles": [
+   "21"
+  ],
+  "story": "Aruna Shanbaug, a nurse, was assaulted in 1973 and lived in a vegetative state for decades. A friend asked the Court to allow her life support to end.",
+  "holding": "The Court rejected that request in her case, but held that passive euthanasia (withdrawing life support) can be allowed in principle for a patient in a permanent vegetative state, with the High Court's approval, until Parliament makes a law.",
+  "why": "This laid the ground for Common Cause (2018), which recognised the right to die with dignity and living wills."
+ },
+ {
+  "id": "subramanian-swamy",
+  "name": "Subramanian Swamy v. Union of India (criminal defamation)",
+  "year": 2016,
+  "citation": "(2016) 7 SCC 221",
+  "topic": "Free speech",
+  "articles": [
+   "19",
+   "21"
+  ],
+  "story": "Several political leaders challenged the criminal law on defamation, arguing it limits free speech.",
+  "holding": "The Court upheld criminal defamation, holding that it is a reasonable restriction on free speech because reputation is part of the right to life under Article 21.",
+  "why": "Defamation remains a criminal offence, although the debate over whether it should be continues."
+ },
+ {
+  "id": "sabarimala",
+  "name": "Indian Young Lawyers Association v. State of Kerala (Sabarimala)",
+  "year": 2018,
+  "citation": "(2019) 11 SCC 1",
+  "topic": "Equality & dignity",
+  "articles": [
+   "14",
+   "15",
+   "17",
+   "25",
+   "26"
+  ],
+  "story": "The Sabarimala temple in Kerala did not allow women between the ages of 10 and 50 to enter.",
+  "holding": "A five-judge Bench, by 4:1 (Justice Indu Malhotra dissenting), held that the exclusion violated women's right to equality and to worship, and that it was not an essential religious practice.",
+  "why": "In 2019 a review referred wider questions about religious freedom to a larger Bench, so this area of law is still developing."
  }
 ]

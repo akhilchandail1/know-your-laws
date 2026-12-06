@@ -273,5 +273,137 @@
   "path": "2020_10_135_237",
   "pdf": "https://indian-supreme-court-judgments.s3.amazonaws.com/data/pdf/year=2020/english/2020_10_135_237_EN.pdf",
   "pdfMB": 0.9
+ },
+ "gopalan": {
+  "officialTitle": "A.K. GOPALAN  versus THE STATE OF MADRAS.",
+  "decided": "1950-05-19",
+  "neutral": "1950 INSC 13",
+  "scr": "[1950] 1 S.C.R. 88",
+  "bench": 1,
+  "judges": "HARILAL JEKISUNDAS KANIA",
+  "path": "1950_1_88_334",
+  "pdf": "https://indian-supreme-court-judgments.s3.amazonaws.com/data/pdf/year=1950/english/1950_1_88_334_EN.pdf",
+  "pdfMB": 8.2
+ },
+ "kharak-singh": {
+  "officialTitle": "KHARAK SINGH versus THE STATE OF U. P. & OTHERS",
+  "decided": "1962-12-18",
+  "neutral": "1962 INSC 389",
+  "scr": "[1964] 1 S.C.R. 332",
+  "bench": 1,
+  "judges": "BHUVNESHWAR PRASAD SINHA",
+  "path": "1964_1_332_361",
+  "pdf": "https://indian-supreme-court-judgments.s3.amazonaws.com/data/pdf/year=1962/english/1964_1_332_361_EN.pdf",
+  "pdfMB": 0.9
+ },
+ "bachan-singh": {
+  "officialTitle": "BACHAN SINGH ETC. ETC. versus STATE OF PUNJAB ETC. ETC.",
+  "decided": "1980-05-09",
+  "neutral": "1980 INSC 120",
+  "scr": "[1983] 1 S.C.R. 145",
+  "bench": 1,
+  "judges": "Y.V. CHANDRACHUD",
+  "path": "1983_1_145_371",
+  "pdf": "https://indian-supreme-court-judgments.s3.amazonaws.com/data/pdf/year=1980/english/1983_1_145_371_EN.pdf",
+  "pdfMB": 8.2
+ },
+ "rudul-sah": {
+  "officialTitle": "RUDUL SAH versus STATE OF BIHAR AND ANOTHER",
+  "decided": "1983-08-01",
+  "neutral": "1983 INSC 85",
+  "scr": "[1983] 3 S.C.R. 508",
+  "bench": 1,
+  "judges": "Y.V. CHANDRACHUD",
+  "path": "1983_3_508_515",
+  "pdf": "https://indian-supreme-court-judgments.s3.amazonaws.com/data/pdf/year=1983/english/1983_3_508_515_EN.pdf",
+  "pdfMB": 0.2
+ },
+ "shah-bano": {
+  "officialTitle": "MOHD. AHMED KHAN versus SHAH BANO BEGUM AND ORS.",
+  "decided": "1985-04-23",
+  "neutral": "1985 INSC 97",
+  "scr": "[1985] 3 S.C.R. 844",
+  "bench": 1,
+  "judges": "Y.V. CHANDRACHUD",
+  "path": "1985_3_844_868",
+  "pdf": "https://indian-supreme-court-judgments.s3.amazonaws.com/data/pdf/year=1985/english/1985_3_844_868_EN.pdf",
+  "pdfMB": 0.7
+ },
+ "mc-mehta-oleum": {
+  "officialTitle": "M.C. MEHTA AND ANR. versus UNION OF INDIA & ORS.",
+  "decided": "1986-12-20",
+  "neutral": "1986 INSC 281",
+  "scr": "[1987] 1 S.C.R. 819",
+  "bench": 1,
+  "judges": "P.N. BHAGWATI",
+  "path": "1987_1_819_845",
+  "pdf": "https://indian-supreme-court-judgments.s3.amazonaws.com/data/pdf/year=1986/english/1987_1_819_845_EN.pdf",
+  "pdfMB": 0.9
+ },
+ "subhash-kumar": {
+  "officialTitle": "SUBHASH KUMAR versus STATE OF BIHAR AND ORS.",
+  "decided": "1991-01-09",
+  "neutral": "1991 INSC 3",
+  "scr": "[1991] 1 S.C.R. 5",
+  "bench": 1,
+  "judges": "K.N. SINGH",
+  "path": "1991_1_5_14",
+  "pdf": "https://indian-supreme-court-judgments.s3.amazonaws.com/data/pdf/year=1991/english/1991_1_5_14_EN.pdf",
+  "pdfMB": 0.5
+ },
+ "kihoto-hollohan": {
+  "officialTitle": "KIHOTO HOLLOHAN versus ZACHILLHU AND OTHERS",
+  "decided": "1991-11-12",
+  "neutral": "1991 INSC 287",
+  "scr": "[1992] 1 S.C.R. 686",
+  "bench": 1,
+  "judges": "L.M. SHARMA",
+  "path": "1992_1_686_806",
+  "pdf": "https://indian-supreme-court-judgments.s3.amazonaws.com/data/pdf/year=1991/english/1992_1_686_806_EN.pdf",
+  "pdfMB": 3.6
+ },
+ "prakash-singh": {
+  "officialTitle": "PRAKASH SINGH AND ORS. versus UNION OF INDIA AND ORS.",
+  "decided": "2006-09-22",
+  "neutral": "2006 INSC 642",
+  "scr": "[2006] SUPP. 6 S.C.R. 473",
+  "bench": 3,
+  "judges": "Y.K. SABHARWAL, C.K. THAKKER, P.K. BALASUBRAMANYAN",
+  "path": "S_2006_6_473_489",
+  "pdf": "https://indian-supreme-court-judgments.s3.amazonaws.com/data/pdf/year=2006/english/S_2006_6_473_489_EN.pdf",
+  "pdfMB": 0.6
+ },
+ "aruna-shanbaug": {
+  "officialTitle": "ARUNA RAMCHANDRA SHANBAUG versus UNION OF INDIA AND OTHERS",
+  "decided": "2011-03-07",
+  "neutral": "2011 INSC 187",
+  "scr": "[2011] 4 S.C.R. 1057",
+  "bench": 1,
+  "judges": "MARKANDEY KATJU",
+  "path": "2011_4_1057_1175",
+  "pdf": "https://indian-supreme-court-judgments.s3.amazonaws.com/data/pdf/year=2011/english/2011_4_1057_1175_EN.pdf",
+  "pdfMB": 3.6
+ },
+ "subramanian-swamy": {
+  "officialTitle": "SUBRAMANIAN SWAMY versus UNION OF INDIA, MINISTRY OF LAW & ORS.",
+  "decided": "2016-05-13",
+  "neutral": "2016 INSC 427",
+  "scr": "[2016] 3 S.C.R. 865",
+  "bench": 2,
+  "judges": "DIPAK MISRA, PRAFULLA C. PANT",
+  "path": "2016_3_865_1017",
+  "pdf": "https://indian-supreme-court-judgments.s3.amazonaws.com/data/pdf/year=2016/english/2016_3_865_1017_EN.pdf",
+  "pdfMB": 5.5
+ },
+ "sabarimala": {
+  "officialTitle": "INDIAN YOUNG LAWYERS ASSN. versus STATE OF KERALA 561 INDIAN YOUNG LAWYERS ASSOCIATION & ORS.V. THE STATE OF KERALA & ORS.",
+  "decided": "2018-09-28",
+  "neutral": "2017 INSC 1040",
+  "scr": "[2018] 9 S.C.R. 561",
+  "bench": 1,
+  "judges": "DIPAK MISRA",
+  "path": "2018_9_561_898",
+  "pdf": "https://indian-supreme-court-judgments.s3.amazonaws.com/data/pdf/year=2018/english/2018_9_561_898_EN.pdf",
+  "pdfMB": 3.1
  }
 }

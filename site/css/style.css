@@ -116,3 +116,9 @@ h2{font-size:22px;margin:1.6em 0 .5em}
 /* hide Google's own toolbar/banner and keep the page in place */
 .skiptranslate iframe,.goog-te-banner-frame{display:none!important}body{top:0!important}#goog-gt-tt,.goog-tooltip{display:none!important}.goog-text-highlight{background:none!important;box-shadow:none!important}
 font{vertical-align:baseline}
+/* ---- problem finder ---- */
+.finder{background:#fff;border:1px solid var(--line);border-radius:16px;padding:16px 18px;margin:0 0 22px}
+.finder h2{margin:0 0 8px;font-size:20px}.finder input{width:100%;font:inherit;padding:12px 14px;border:2px solid var(--navy);border-radius:12px}
+.finder .hints{font-size:13px;color:var(--muted);margin:8px 0 4px}.finder .hints .linkish{margin-right:12px;font-weight:500}
+.finder-out .cards{margin-top:6px}
+.sharebar{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin:6px 0 14px}.sharebar .ghost{margin:0}.copied{font-size:13px;color:var(--green)}

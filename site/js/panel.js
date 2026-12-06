@@ -1,7 +1,10 @@
 import { h, fmt } from './dom.js';
 
 const link = (l, text) => h('a', { href: l.u, target: '_blank', rel: 'noopener' }, text ?? l.t);
-const clean = (t) => t.replace(/\s*\((?:[A-Za-z .]+ )?Act (?:No\.?|Number)[^)]*\)/i, '').replace(/\s+as adapted.*$/i, '').replace(/^the\s+/i, (m) => m.toUpperCase().slice(0, 1) + m.slice(1));
+const SMALL = new Set(['of', 'and', 'the', 'in', 'for', 'to', 'on', 'by', 'a', 'an']);
+const caps = (t) => (t.replace(/[^A-Za-z]/g, '').replace(/[a-z]/g, '').length > 0.7 * t.replace(/[^A-Za-z]/g, '').length
+  ? t.toLowerCase().replace(/\b[a-z]/g, (m, i) => m.toUpperCase()).replace(/\b(Of|And|The|In|For|To|On|By|A|An)\b(?!^)/g, (m, _w, off) => (off ? m.toLowerCase() : m)) : t);
+const clean = (t) => caps(t).replace(/\s*\((?:[A-Za-z .]+ )?Act (?:No\.?|Number)[^)]*\)/i, '').replace(/\s+as adapted.*$/i, '').replace(/^the\s+/i, (m) => m.toUpperCase().slice(0, 1) + m.slice(1));
 
 export function centralBlock(stats) {
   return h('section', { class: 'pblock' }, h('h3', {}, '🇮🇳 Popular laws that apply everywhere'),
