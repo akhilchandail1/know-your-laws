@@ -46,6 +46,9 @@ export async function renderHome(root) {
   const groups = [...new Set(modes.map((m) => m.group))];
   const lenses = h('nav', { class: 'lenses', 'aria-label': 'Map lenses' }, groups.map((g) => h('div', { class: 'lgroup' }, h('h3', {}, g === 'Overview' ? 'Explore' : 'Laws about…'),
     h('div', { class: 'lchips' }, modes.filter((m) => m.group === g).map((m) => (lensBtns[m.id] = h('button', { class: 'lens', 'aria-pressed': 'false', onclick: () => setMode(m) }, h('span', { 'aria-hidden': 'true' }, m.icon), ` ${m.label}`)))))));
+  // Phones get a dropdown instead of a long row of chips (CSS shows one or the other).
+  const lensSel = h('select', { class: 'lenspick', 'aria-label': 'Choose a map lens', onchange: (e) => setMode(modes.find((m) => m.id === e.target.value)) },
+    groups.map((g) => h('optgroup', { label: g === 'Overview' ? 'Explore' : 'Laws about…' }, modes.filter((m) => m.group === g).map((m) => h('option', { value: m.id }, `${m.icon} ${m.label}`)))));
   const jump = h('select', { 'aria-label': 'Jump to a state or union territory', onchange: (e) => e.target.value && select(e.target.value) },
     h('option', { value: '' }, 'Jump to a state or UT…'), h('option', { value: 'central' }, '🇮🇳 Central laws (all India)'),
     Object.entries(stats.states).filter(([k]) => k !== 'central').sort((a, b) => a[1].name.localeCompare(b[1].name)).map(([k, v]) => h('option', { value: k }, v.name)));
@@ -73,6 +76,7 @@ export async function renderHome(root) {
     if (mode.time) { const tot = Object.entries(stats.states).filter(([k]) => k !== 'central').reduce((a, [k]) => a + valueOf(stats, mode, k, year), 0); yearLabel.textContent = `${year} · ${fmt(tot)} laws so far`; slider.value = year; }
     panel.replaceChildren(sel ? statePanel(stats, sel, mode, ranks, year, select) : defaultPanel(stats, mode, ranks, select));
     jump.value = sel || '';
+    lensSel.value = mode.id;
   }
   function select(slug) { sel = slug; paint(); sync(); if (matchMedia('(max-width:900px)').matches) panel.scrollIntoView({ behavior: 'smooth', block: 'start' }); }
   function setMode(m) { stopPlay(); mode = m; if (m.time && year === Y1) year = Y0 + 10; paint(); sync(); if (m.time) togglePlay(); }
@@ -94,7 +98,7 @@ export async function renderHome(root) {
           h('input', { name: 'q', type: 'search', placeholder: 'Search laws, e.g. “consumer”, “land”, “tenancy”', 'aria-label': 'Search laws' }), h('button', {}, 'Search'))),
       finderBox(sits),
       h('div', { class: 'explorer' },
-        h('div', { class: 'lenscol' }, jump, lenses),
+        h('div', { class: 'lenscol' }, jump, lensSel, lenses),
         h('div', { class: 'stage' }, h('div', { class: 'lensbar' }, title, desc, legend), timebar, stage),
         panel),
       h('div', { class: 'cards' },
