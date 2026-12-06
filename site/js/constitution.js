@@ -1,11 +1,12 @@
 import { h, mount, load } from './dom.js';
 import { SOURCES } from './config.js';
+import { preamble, schedule, scheduleNames } from './schedules.js';
 
 const isOmitted = (a) => /^(omitted|repealed)/i.test(a.text);
 const label = (a) => `Article ${a.article}`;
 
-export async function renderConstitution(root, current) {
-  const [data, sums, cases] = await Promise.all([load('constitution'), load('summaries'), load('cases')]);
+export async function renderConstitution(root, current, sub) {
+  const [data, sums, cases, scheds] = await Promise.all([load('constitution'), load('summaries'), load('cases'), scheduleNames()]);
   const arts = data.articles;
   const parts = [];
   for (const a of arts) {
@@ -15,15 +16,18 @@ export async function renderConstitution(root, current) {
   }
   const q = h('input', { type: 'search', placeholder: 'Search articles…', 'aria-label': 'Search the Constitution' });
   const nav = h('nav', { class: 'toc', 'aria-label': 'Articles by part' });
+  const special = (href, text, on) => h('a', { href, class: `special${on ? ' on' : ''}` }, text);
   const drawNav = () => {
     const t = q.value.trim().toLowerCase();
-    nav.replaceChildren(...parts.map((p) => {
+    const showSched = !t || 'schedule seventh union state concurrent list'.includes(t);
+    nav.replaceChildren(!t ? special('#/constitution/preamble', 'Preamble', current === 'preamble') : null, ...parts.map((p) => {
       const items = p.items.filter((a) => !t || `${a.article} ${a.title} ${a.text}`.toLowerCase().includes(t));
       if (!items.length) return null;
       return h('details', { open: !!t || p.items.some((a) => a.article === current) || (!current && p.id === 'III') },
         h('summary', {}, `Part ${p.id} · ${p.name}`),
         h('ul', {}, items.slice(0, 80).map((a) => h('li', {}, h('a', { href: `#/constitution/${a.article}`, class: a.article === current ? 'on' : '', 'aria-current': a.article === current ? 'page' : null }, h('b', {}, a.article), ' ', a.title)))));
-    }));
+    }), showSched ? h('details', { open: current === 'schedule' }, h('summary', {}, 'The 12 Schedules'),
+      h('ul', {}, scheds.map((x) => h('li', {}, h('a', { href: `#/constitution/schedule/${x.n}`, class: current === 'schedule' && +sub === x.n ? 'on' : '' }, h('b', {}, x.n), ' ', x.name))))) : null);
   };
   q.addEventListener('input', drawNav);
   drawNav();
@@ -31,7 +35,9 @@ export async function renderConstitution(root, current) {
   const idx = arts.findIndex((a) => a.article === current);
   const a = idx >= 0 ? arts[idx] : null;
   let main;
-  if (a) {
+  if (current === 'preamble') { document.title = 'Preamble — Constitution of India'; main = await preamble(); }
+  else if (current === 'schedule') { document.title = `Schedule ${sub} — Constitution of India`; main = await schedule(sub); }
+  else if (a) {
     document.title = `${label(a)} — Constitution of India`;
     const prev = arts[idx - 1], next = arts[idx + 1];
     main = h('article', { class: 'article' },
@@ -50,6 +56,7 @@ export async function renderConstitution(root, current) {
       h('h1', {}, 'The Constitution of India'),
       h('p', { class: 'lede' }, `${arts.filter((x) => !isOmitted(x)).length} articles in force, grouped into parts. Start with the rights every person in India has.`),
       current ? h('p', { class: 'tag' }, `Article ${current} was not found.`) : null,
+      h('div', { class: 'cards' }, h('a', { class: 'card', href: '#/constitution/preamble' }, h('b', {}, 'The Preamble'), h('span', {}, 'What India promises its people')), h('a', { class: 'card', href: '#/constitution/schedule/7' }, h('b', {}, 'Who makes the law?'), h('span', {}, 'Union, State and Concurrent Lists')), h('a', { class: 'card', href: '#/constitution/schedule/8' }, h('b', {}, '22 languages'), h('span', {}, 'The Eighth Schedule'))),
       h('h2', {}, 'Fundamental Rights (Part III)'),
       h('ul', { class: 'chips' }, fr.map((x) => h('li', {}, h('a', { href: `#/constitution/${x.article}` }, h('b', {}, x.article), ' ', x.title.replace(/\.$/, ''))))));
   }

@@ -12,13 +12,18 @@ export async function renderCases(root, id) {
     document.title = `${c.name} — Know Your Laws`;
     return mount(root, h('div', { class: 'wrap narrow' }, h('a', { class: 'back', href: '#/cases' }, '← All cases'),
       h('p', { class: 'crumb' }, `${c.topic} · Supreme Court of India · ${c.year}`), h('h1', {}, c.name),
-      h('p', { class: 'cite' }, c.citation),
+      h('div', { class: 'official' }, h('b', {}, 'Official record'),
+        h('dl', {}, h('dt', {}, 'Decided'), h('dd', {}, new Date(c.official.decided).toLocaleDateString('en-IN', { day: 'numeric', month: 'long', year: 'numeric' })),
+          c.official.neutral ? [h('dt', {}, 'Neutral citation'), h('dd', {}, c.official.neutral)] : null,
+          c.official.scr ? [h('dt', {}, 'Supreme Court Reports'), h('dd', {}, c.official.scr)] : null,
+          h('dt', {}, 'SCC citation'), h('dd', {}, c.citation, h('small', {}, c.sccVerified ? ' · cross-checked' : ' · not yet verified'))),
+        c.official.pdf ? h('p', {}, h('a', { href: c.official.pdf, target: '_blank', rel: 'noopener' }, `Read the full judgment (PDF, ${c.official.pdfMB} MB) ↗`)) : null),
       h('section', {}, h('h2', {}, 'What happened'), h('p', {}, c.story)),
       h('section', {}, h('h2', {}, 'What the Court decided'), h('p', {}, c.holding)),
       h('section', {}, h('h2', {}, 'Why it matters'), h('p', {}, c.why)),
       h('section', {}, h('h2', {}, 'Constitution articles'), h('ul', { class: 'pills' }, c.articles.map((n) => h('li', {}, h('a', { href: `#/constitution/${n}` }, `Article ${n}${art[n] ? ` · ${art[n].title.replace(/\.$/, '')}` : ''}`))))),
       sits.some((s) => s.cases.includes(c.id)) ? h('section', {}, h('h2', {}, 'Related situations'), h('ul', { class: 'pills' }, sits.filter((s) => s.cases.includes(c.id)).map((s) => h('li', {}, h('a', { href: `#/help/${s.id}` }, s.title))))) : null,
-      h('p', { class: 'src' }, 'Summary is AI-drafted. To read the full judgment, ', h('a', { href: link(c), target: '_blank', rel: 'noopener' }, 'search for it on Indian Kanoon ↗'), ' or the Supreme Court’s website. Citations should be checked against the official report.')));
+      h('p', { class: 'src' }, 'The summary above is AI-drafted. The case name, decision date and citations in the box come from the Supreme Court’s own records (via the AWS Open Data registry). ', h('a', { href: link(c), target: '_blank', rel: 'noopener' }, 'Also on Indian Kanoon ↗'))));
   }
   const topics = [...new Set(cases.map((x) => x.topic))].sort();
   const sel = h('select', { 'aria-label': 'Filter by topic' }, h('option', { value: '' }, 'All topics'), topics.map((t) => h('option', { value: t }, t)));

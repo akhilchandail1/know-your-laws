@@ -1,0 +1,252 @@
+{
+ "topics": [
+  {
+   "id": "land",
+   "icon": "🏡",
+   "label": "Land & property",
+   "hue": 28,
+   "desc": "Land revenue, tenancy, rent, ceilings, registration, property",
+   "re": "\\b(land|revenue|tenan|rent|landlord|estate|inam|zamin|ryot|property|holdings?|ceiling|survey|settlement|patta|pattadar|stamp|registration of)\\b"
+  },
+  {
+   "id": "forest",
+   "icon": "🌳",
+   "label": "Forests & environment",
+   "hue": 135,
+   "desc": "Forests, wildlife, pollution, trees, biodiversity",
+   "re": "\\b(forests?|wild ?life|environment|pollution|biodiversity|trees?|coastal|sanctuar|national park|elephant|plantation|timber|sandalwood|bamboo)\\b"
+  },
+  {
+   "id": "education",
+   "icon": "🎓",
+   "label": "Education",
+   "hue": 215,
+   "desc": "Schools, colleges, universities, teachers",
+   "re": "\\b(education|educational|universit|school|college|institut|teachers?|academy|vidyalaya|vidyapeeth|examination)"
+  },
+  {
+   "id": "farm",
+   "icon": "🌾",
+   "label": "Farming & food",
+   "hue": 48,
+   "desc": "Agriculture, farmers, crops, markets, cattle, fisheries, food",
+   "re": "\\b(agricultur|farmers?|crops?\\b|seeds?\\b|cattle|fisher|fish\\b|dairy\\b|milk\\b|food\\b|foodgrains?|produce|sugarcane|cotton|tobacco|tea\\b|coffee|rubber|horticultur|livestock|poultry)"
+  },
+  {
+   "id": "tax",
+   "icon": "💰",
+   "label": "Taxes & money",
+   "hue": 160,
+   "desc": "Taxes, VAT, cess, duties, money-lending, finance",
+   "re": "\\b(tax\\b|taxes\\b|taxation|vat\\b|sales tax|goods and services|cess\\b|duty\\b|duties|levy\\b|money-?lenders?|moneylenders?|finance|financial|fiscal|loans?\\b|debt\\b|indebtedness|bank\\b|chit\\b)"
+  },
+  {
+   "id": "police",
+   "icon": "🚓",
+   "label": "Police & public order",
+   "hue": 350,
+   "desc": "Police, public order, detention, offences",
+   "re": "\\b(police|public order|goondas?|preventive detention|offenders?|offences?|criminal|arms\\b|explosives?|security|antisocial|anti-social|disturbed areas?|terroris|organised crime|prison|jail\\b|habitual)"
+  },
+  {
+   "id": "health",
+   "icon": "🏥",
+   "label": "Health",
+   "hue": 188,
+   "desc": "Hospitals, doctors, public health, medicines",
+   "re": "\\b(health|medical|hospitals?|nursing|clinical|epidemic|drugs?\\b|medicine|ayurved|homoeopath|unani\\b|dental|pharmac|nurses?|blood\\b|organ\\b|leprosy|disease)"
+  },
+  {
+   "id": "local",
+   "icon": "🏙️",
+   "label": "Cities & villages",
+   "hue": 262,
+   "desc": "Municipalities, panchayats, towns, local bodies",
+   "re": "\\b(municipal|municipalit|panchayat|panchayats|urban\\b|town\\b|towns\\b|corporations?|nagar\\b|local authorit|gram\\b|zilla\\b|city\\b|cities|metropolitan|village|villages|cantonment)"
+  },
+  {
+   "id": "water",
+   "icon": "💧",
+   "label": "Water & irrigation",
+   "hue": 200,
+   "desc": "Irrigation, canals, drinking water, rivers, flood",
+   "re": "\\b(irrigation|water\\b|canals?|drainage|rivers?|flood\\b|embankment|dams?\\b|tank\\b|tanks\\b|watershed|groundwater|ground water|reservoir)"
+  },
+  {
+   "id": "vice",
+   "icon": "🎲",
+   "label": "Liquor & gambling",
+   "hue": 320,
+   "desc": "Excise, prohibition, lotteries, gaming, betting",
+   "re": "\\b(excise|liquor|prohibition|intoxicat|lotter|gaming|gambling|betting|toddy\\b|opium\\b|hemp\\b|narcotic|spirit)"
+  },
+  {
+   "id": "temple",
+   "icon": "🛕",
+   "label": "Temples & endowments",
+   "hue": 38,
+   "desc": "Religious and charitable endowments, temples, wakf",
+   "re": "\\b(endowments?|temples?|wakf\\b|waqf\\b|religious|mutt\\b|math\\b|devasthan|devaswom|trust\\b|charitable|gurdwara|shrine|pilgrim|mandir|church|debottar)"
+  },
+  {
+   "id": "women",
+   "icon": "👩‍👧",
+   "label": "Women & children",
+   "hue": 330,
+   "desc": "Women's rights, dowry, marriage, child protection",
+   "re": "\\b(women\\b|woman\\b|dowry\\b|child\\b|children|marriage|marriages|girl\\b|maternity|juvenile|widow\\b|devadasi|sati\\b|bride\\b|minors?)"
+  },
+  {
+   "id": "work",
+   "icon": "🏭",
+   "label": "Work & business",
+   "hue": 18,
+   "desc": "Shops, factories, labour, industry, trade, co-operatives",
+   "re": "\\b(shops?\\b|establishments?|factories|factory|labour|labor\\b|industrial|industries|industry|workmen|workers?|trade\\b|traders?|commerce|co-?operative|employment|wages\\b|workmen's|contract|handloom|handicraft|mining|minerals?|business)"
+  }
+ ],
+ "kinds": [
+  {
+   "id": "land-reform",
+   "icon": "🌱",
+   "label": "Land reforms & tenancy",
+   "re": "land reforms|ceiling on (agricultural )?holdings|tenancy|tenants|ryotwari|agricultural lands? (act|\\()"
+  },
+  {
+   "id": "land-revenue",
+   "icon": "📜",
+   "label": "Land revenue",
+   "re": "land revenue"
+  },
+  {
+   "id": "rent",
+   "icon": "🏠",
+   "label": "Rent control",
+   "re": "rent control|house rent|rent act|accommodation control|rent and eviction|rent regulation|buildings \\(lease"
+  },
+  {
+   "id": "shops",
+   "icon": "🏪",
+   "label": "Shops & establishments",
+   "re": "shops and (commercial )?establishments?"
+  },
+  {
+   "id": "police",
+   "icon": "🚓",
+   "label": "Police",
+   "re": "police act|police \\(|police force"
+  },
+  {
+   "id": "excise",
+   "icon": "🍺",
+   "label": "Excise & prohibition",
+   "re": "excise act|prohibition act|liquor|prohibition and"
+  },
+  {
+   "id": "coop",
+   "icon": "🤝",
+   "label": "Co-operative societies",
+   "re": "co-?operative societies"
+  },
+  {
+   "id": "panchayat",
+   "icon": "🏘️",
+   "label": "Panchayats",
+   "re": "panchayat"
+  },
+  {
+   "id": "municipal",
+   "icon": "🏙️",
+   "label": "Municipalities",
+   "re": "municipalit|municipal corporation"
+  },
+  {
+   "id": "lokayukta",
+   "icon": "🕵️",
+   "label": "Lokayukta (anti-corruption)",
+   "re": "lok ?ayukta|ombudsman"
+  },
+  {
+   "id": "services",
+   "icon": "🧾",
+   "label": "Right to services",
+   "re": "right to (public )?services|services guarantee|guarantee of services|public services? (guarantee|delivery)|delivery of (public )?services|right to service"
+  },
+  {
+   "id": "forest",
+   "icon": "🌳",
+   "label": "Forests",
+   "re": "forest act|forests? \\("
+  },
+  {
+   "id": "edu",
+   "icon": "🎓",
+   "label": "Education",
+   "re": "education act|(school|schools) education|university act|universities act"
+  },
+  {
+   "id": "stamp",
+   "icon": "🔖",
+   "label": "Stamps & registration",
+   "re": "stamp|registration (fee|act)"
+  },
+  {
+   "id": "lenders",
+   "icon": "💳",
+   "label": "Money-lenders",
+   "re": "money-?lenders?"
+  },
+  {
+   "id": "gaming",
+   "icon": "🎲",
+   "label": "Gaming & lotteries",
+   "re": "gaming|lotter|gambling|betting"
+  },
+  {
+   "id": "temple",
+   "icon": "🛕",
+   "label": "Temples & endowments",
+   "re": "endowments?|temples?|devaswom|devasthan|wakf"
+  },
+  {
+   "id": "vat",
+   "icon": "🧮",
+   "label": "Sales tax, VAT & GST",
+   "re": "value added tax|goods and services tax|sales tax|general sales tax"
+  },
+  {
+   "id": "water",
+   "icon": "💧",
+   "label": "Irrigation & water",
+   "re": "irrigation|water (supply|act|resources|users)|canals?"
+  },
+  {
+   "id": "health",
+   "icon": "🏥",
+   "label": "Public health",
+   "re": "public health|medical (council|practitioners|education|institutions)|health (act|services)|clinical establish"
+  },
+  {
+   "id": "women",
+   "icon": "👩",
+   "label": "Women's protection",
+   "re": "dowry|domestic violence|women|devadasi|sati"
+  },
+  {
+   "id": "cinema",
+   "icon": "🎬",
+   "label": "Cinemas & entertainment",
+   "re": "cinemas|entertainments?|theatre|theatres|dramatic"
+  }
+ ],
+ "central": [
+  "The Bharatiya Nyaya Sanhita, 2023",
+  "The Bharatiya Nagarik Suraksha Sanhita, 2023",
+  "The Bharatiya Sakshya Adhiniyam, 2023",
+  "The Right to Information Act, 2005",
+  "The Consumer Protection Act, 2019",
+  "The Information Technology Act, 2000",
+  "The Motor Vehicles Act, 1988",
+  "The Protection of Women from Domestic Violence Act, 2005"
+ ]
+}

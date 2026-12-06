@@ -18,7 +18,7 @@ async function route() {
     a.dataset.nav === (['constitution', 'search', 'help', 'cases'].includes(seg[0]) ? seg[0] : 'home')));
   try {
     if (seg[0] === 'state' && seg[1]) await renderJurisdiction(app, seg[1], params);
-    else if (seg[0] === 'constitution') await renderConstitution(app, seg[1]);
+    else if (seg[0] === 'constitution') await renderConstitution(app, seg[1], seg[2]);
     else if (seg[0] === 'help') await renderSituations(app, seg[1]);
     else if (seg[0] === 'cases') await renderCases(app, seg[1]);
     else if (seg[0] === 'search') await renderSearch(app, params.get('q') || '');

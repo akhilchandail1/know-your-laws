@@ -19,6 +19,72 @@ A free, static website to explore India's laws: the Constitution, central and st
 | State outlines | Survey of India district index map via [DataMeet](https://github.com/datameet/maps) (CC BY 4.0), from the sibling `india-civ` project |
 | Situations, article summaries, cases | Hand-written, AI-drafted: `data/content/*.json` |
 
+## System design
+
+```
+ India Code ──crawl──▶ data/raw/indiacode ──build-laws──────────▶ laws.json ───────────┐
+ Legislative Dept PDF ─▶ build-constitution / build-schedules ──▶ constitution.json ────┤
+ Survey of India (DataMeet) ─▶ build-map.py ────────────────────▶ map-states.json ─────┤ build:site-data
+ Hand-written content (data/content/*.json) ─▶ build-content (validates, links Acts) ───┤        │
+ Supreme Court metadata ─▶ build-cases-official ─▶ cases-official.json ────────────────┘        ▼
+                                                                                          site/data/*.json
+                                    static HTML + ES modules (site/) on GitHub Pages ◀───────────┘
+```
+
+- **No backend, no database.** All data is pre-built JSON served as static files; the browser fetches it and
+  renders everything client-side. Routing is hash-based (`#/constitution`, ...), so GitHub Pages needs no rewrites.
+- **Offline pipeline, online site.** Scripts in `scripts/` crawl and normalise upstream data into
+  `data/processed/`; `build:site-data` copies the result into `site/data/`. The site never calls upstream
+  sources at runtime, apart from outbound links.
+- **Validation at build time.** `build:content` fails if an Act can't be matched to India Code or an article or
+  case ID doesn't exist. `verify-cases` and `verify-sections` cross-check cases and sections against other
+  sources and write reports to `data/processed/*-verification.json`.
+- **Analytics.** Google Analytics 4 loads only if `GA_ID` is set in `site/js/config.js` (see below).
+
+## Data sources and caveats
+
+| Data | Source | Licence / terms |
+|---|---|---|
+| Act titles, dates, links (Centre, 28 States, 8 UTs) | [India Code](https://indiacode.gov.in), Legislative Department | Government of India publication |
+| Constitution text, Schedules | Official edition PDF from [legislative.gov.in](https://www.legislative.gov.in) | Government of India publication |
+| State outlines | Survey of India district index map via [DataMeet](https://github.com/datameet/maps) | CC BY 4.0 |
+| Supreme Court case records | [Indian Supreme Court judgments metadata](https://registry.opendata.aws/indian-supreme-court-judgments/) (AWS Open Data) | CC BY 4.0 |
+| Case citation cross-checks | Wikipedia API (secondary source, verification only) | CC BY-SA |
+| Situation guides, article and case summaries | Written in this repo, AI-drafted | MIT |
+
+Caveats:
+
+- **Not legal advice.** Explanations are AI-drafted and have not been reviewed by lawyers. A banner says so on
+  every page.
+- **Listings, not full texts.** For Acts we hold metadata (title, year, date, link to India Code), not the text.
+  The Constitution is reproduced in full, as on 1 May 2026, and will go stale as it is amended.
+- **Crawled metadata can be wrong.** India Code has inconsistent dates and years. The build flags these and some
+  entries remain unresolved. Act counts are as of the last crawl.
+- **Constitution parsing is heuristic.** Article, Part and Schedule boundaries come from parsing a PDF, and some
+  headings needed special rules (see `scripts/build-constitution.mjs`). Please report wrong text via an issue.
+- **Case citations are still being verified.** They are cross-checked against Supreme Court metadata and
+  Wikipedia; mismatches are flagged in the verification reports. Check the official report before citing.
+- **Map.** State outlines are generalised from 2011 district boundaries and are not authoritative for borders
+  (Telangana, Ladakh and disputed territory are approximations).
+
+## APIs, libraries and external services
+
+**Runtime (the site itself):** no framework, bundler or third-party JavaScript, except:
+
+- **Google Analytics 4** (`googletagmanager.com`), only when `GA_ID` is set. It records page views, with IP
+  anonymisation on. If you enable it, say so in a privacy notice.
+- **Outbound links** to India Code, legislative.gov.in and [Indian Kanoon](https://indiankanoon.org) (case search).
+
+**Build time only:**
+
+| Dependency | Used for |
+|---|---|
+| [`pdfjs-dist`](https://github.com/mozilla/pdf.js) | Extracting text from the Constitution PDF |
+| [`hyparquet`](https://github.com/hyparam/hyparquet) | Reading Supreme Court metadata (Parquet) |
+| [`playwright`](https://playwright.dev) | Crawling India Code and browser checks |
+| Python 3, `shapely`, `pyshp` | Building state outlines from district shapefiles |
+| Wikipedia API, AWS Open Data S3 bucket | Case verification and official case records (polite, cached requests) |
+
 ## Run locally
 
 ```bash
@@ -40,6 +106,17 @@ npm run build:site-data     # copies processed data into site/data/
 
 `build:content` fails if an Act can't be found or an article or case ID doesn't exist.
 
+## Analytics
+
+Set your GA4 measurement ID in `site/js/config.js`:
+
+```js
+export const GA_ID = 'G-XXXXXXXXXX';
+```
+
+Leave it empty to ship with no analytics. The site is a single page with hash routes, so `site/js/analytics.js`
+sends a `page_view` on every route change.
+
 ## Review status
 
 The notice banner is one setting in `site/js/config.js` (`REVIEW`). Switch it to `lawyer-reviewed` only after a
@@ -47,4 +124,8 @@ lawyer has reviewed the content in `data/content/`.
 
 ## Licence
 
-Code: MIT. Law texts are Government of India publications. Map data: CC BY 4.0 (Survey of India via DataMeet).
+Code: [MIT](LICENSE). Law texts are Government of India publications. Map data and Supreme Court metadata:
+CC BY 4.0. Content in `data/content/` is MIT, but AI-drafted and not legal advice.
+
+This project is open source at https://github.com/akhilchandail1/know-your-laws. Corrections are welcome:
+[open an issue](https://github.com/akhilchandail1/know-your-laws/issues) or a pull request.
