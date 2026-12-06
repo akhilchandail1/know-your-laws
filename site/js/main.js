@@ -1,3 +1,4 @@
+import { initTranslate } from './translate.js';
 import { NOTICE } from './config.js';
 import { h, mount } from './dom.js';
 import { renderHome } from './map.js';
@@ -31,3 +32,5 @@ async function route() {
 }
 addEventListener('hashchange', route);
 route();
+
+initTranslate();

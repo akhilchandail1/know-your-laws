@@ -129,3 +129,7 @@ CC BY 4.0. Content in `data/content/` is MIT, but AI-drafted and not legal advic
 
 This project is open source at https://github.com/akhilchandail1/know-your-laws. Corrections are welcome:
 [open an issue](https://github.com/akhilchandail1/know-your-laws/issues) or a pull request.
+
+
+## Languages
+The header language switcher uses Google's website translator, loaded only after a visitor picks a non-English language (English visitors never contact Google). Translations are machine-generated; a notice says the English text and official sources are authoritative.
