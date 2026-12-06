@@ -39,7 +39,7 @@ A free, static website to explore India's laws: the Constitution, central and st
 - **Validation at build time.** `build:content` fails if an Act can't be matched to India Code or an article or
   case ID doesn't exist. `verify-cases` and `verify-sections` cross-check cases and sections against other
   sources and write reports to `data/processed/*-verification.json`.
-- **Analytics.** Google Analytics 4 loads only if `GA_ID` is set in `site/js/config.js` (see below).
+- **Analytics.** Google Tag Manager / Analytics loads only if `GTM_ID` or `GA_ID` is set in `site/js/config.js` (see below).
 
 ## Data sources and caveats
 
@@ -71,7 +71,7 @@ Caveats:
 
 **Runtime (the site itself):** no framework, bundler or third-party JavaScript, except:
 
-- **Google Analytics 4** (`googletagmanager.com`), only when `GA_ID` is set. It records page views, with IP
+- **Google Tag Manager / Google Analytics 4** (`googletagmanager.com`), only when `GTM_ID` or `GA_ID` is set. It records page views, with IP
   anonymisation on. If you enable it, say so in a privacy notice.
 - **Outbound links** to India Code, legislative.gov.in and [Indian Kanoon](https://indiankanoon.org) (case search).
 
@@ -108,14 +108,17 @@ npm run build:site-data     # copies processed data into site/data/
 
 ## Analytics
 
-Set your GA4 measurement ID in `site/js/config.js`:
+`site/js/config.js` supports two options; use one:
 
 ```js
-export const GA_ID = 'G-XXXXXXXXXX';
+export const GTM_ID = 'GTM-XXXXXXX';   // Google Tag Manager container (the GA4 tag is set up inside GTM)
+export const GA_ID = 'G-XXXXXXXXXX';   // or load GA4 directly with gtag.js (ignored when GTM_ID is set)
 ```
 
-Leave it empty to ship with no analytics. The site is a single page with hash routes, so `site/js/analytics.js`
-sends a `page_view` on every route change.
+Leave both empty to ship with no analytics. The site is a single page with hash routes. With GTM, each route change
+pushes a `virtual_page_view` event to `dataLayer`; in Tag Manager, add a GA4 Configuration/Event tag fired by a
+Custom Event trigger on `virtual_page_view` (plus the usual All Pages trigger for the first load). If you fork this,
+use your own ID. These IDs are public, not secrets.
 
 ## Review status
 
