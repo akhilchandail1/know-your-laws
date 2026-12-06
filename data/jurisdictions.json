@@ -1,0 +1,298 @@
+[
+ {
+  "slug": "andaman-nicobar",
+  "name": "Andaman and Nicobar Islands",
+  "type": "ut",
+  "count": 70,
+  "fetched": "2026-12-06T09:09:19.369Z",
+  "source": "https://indiacode.gov.in"
+ },
+ {
+  "slug": "andhra-pradesh",
+  "name": "Andhra Pradesh",
+  "type": "state",
+  "count": 256,
+  "fetched": "2026-12-06T09:27:20.833Z",
+  "source": "https://indiacode.gov.in"
+ },
+ {
+  "slug": "arunachal-pradesh",
+  "name": "Arunachal Pradesh",
+  "type": "state",
+  "count": 149,
+  "fetched": "2026-12-06T09:27:39.074Z",
+  "source": "https://indiacode.gov.in"
+ },
+ {
+  "slug": "assam",
+  "name": "Assam",
+  "type": "state",
+  "count": 1128,
+  "fetched": "2026-12-06T08:49:57.279Z",
+  "source": "https://indiacode.gov.in"
+ },
+ {
+  "slug": "bihar",
+  "name": "Bihar",
+  "type": "state",
+  "count": 334,
+  "fetched": "2026-12-06T08:50:36.350Z",
+  "source": "https://indiacode.gov.in"
+ },
+ {
+  "slug": "central",
+  "name": "Central (Union)",
+  "type": "central",
+  "count": 848,
+  "fetched": "2026-12-06T09:26:51.893Z",
+  "source": "https://indiacode.gov.in"
+ },
+ {
+  "slug": "chandigarh",
+  "name": "Chandigarh",
+  "type": "ut",
+  "count": 263,
+  "fetched": "2026-12-06T09:09:47.971Z",
+  "source": "https://indiacode.gov.in"
+ },
+ {
+  "slug": "chhattisgarh",
+  "name": "Chhattisgarh",
+  "type": "state",
+  "count": 523,
+  "fetched": "2026-12-06T08:51:30.722Z",
+  "source": "https://indiacode.gov.in"
+ },
+ {
+  "slug": "delhi",
+  "name": "Delhi",
+  "type": "ut",
+  "count": 142,
+  "fetched": "2026-12-06T09:10:32.433Z",
+  "source": "https://indiacode.gov.in"
+ },
+ {
+  "slug": "dnh-dd",
+  "name": "Dadra and Nagar Haveli and Daman and Diu",
+  "type": "ut",
+  "count": 228,
+  "fetched": "2026-12-06T09:10:16.201Z",
+  "source": "https://indiacode.gov.in"
+ },
+ {
+  "slug": "goa",
+  "name": "Goa",
+  "type": "state",
+  "count": 184,
+  "fetched": "2026-12-06T08:51:51.960Z",
+  "source": "https://indiacode.gov.in"
+ },
+ {
+  "slug": "gujarat",
+  "name": "Gujarat",
+  "type": "state",
+  "count": 246,
+  "fetched": "2026-12-06T08:52:20.226Z",
+  "source": "https://indiacode.gov.in"
+ },
+ {
+  "slug": "haryana",
+  "name": "Haryana",
+  "type": "state",
+  "count": 272,
+  "fetched": "2026-12-06T08:52:51.405Z",
+  "source": "https://indiacode.gov.in"
+ },
+ {
+  "slug": "himachal-pradesh",
+  "name": "Himachal Pradesh",
+  "type": "state",
+  "count": 271,
+  "fetched": "2026-12-06T08:53:23.106Z",
+  "source": "https://indiacode.gov.in"
+ },
+ {
+  "slug": "jammu-kashmir",
+  "name": "Jammu and Kashmir",
+  "type": "ut",
+  "count": 132,
+  "fetched": "2026-12-06T09:10:48.737Z",
+  "source": "https://indiacode.gov.in"
+ },
+ {
+  "slug": "jharkhand",
+  "name": "Jharkhand",
+  "type": "state",
+  "count": 161,
+  "fetched": "2026-12-06T08:53:41.326Z",
+  "source": "https://indiacode.gov.in"
+ },
+ {
+  "slug": "karnataka",
+  "name": "Karnataka",
+  "type": "state",
+  "count": 353,
+  "fetched": "2026-12-06T08:54:23.498Z",
+  "source": "https://indiacode.gov.in"
+ },
+ {
+  "slug": "kerala",
+  "name": "Kerala",
+  "type": "state",
+  "count": 648,
+  "fetched": "2026-12-06T08:55:32.109Z",
+  "source": "https://indiacode.gov.in"
+ },
+ {
+  "slug": "ladakh",
+  "name": "Ladakh",
+  "type": "ut",
+  "count": 64,
+  "fetched": "2026-12-06T09:10:56.109Z",
+  "source": "https://indiacode.gov.in"
+ },
+ {
+  "slug": "lakshadweep",
+  "name": "Lakshadweep",
+  "type": "ut",
+  "count": 3,
+  "fetched": "2026-12-06T09:11:00.967Z",
+  "source": "https://indiacode.gov.in"
+ },
+ {
+  "slug": "madhya-pradesh",
+  "name": "Madhya Pradesh",
+  "type": "state",
+  "count": 269,
+  "fetched": "2026-12-06T08:55:59.719Z",
+  "source": "https://indiacode.gov.in"
+ },
+ {
+  "slug": "maharashtra",
+  "name": "Maharashtra",
+  "type": "state",
+  "count": 470,
+  "fetched": "2026-12-06T08:59:59.635Z",
+  "source": "https://indiacode.gov.in"
+ },
+ {
+  "slug": "manipur",
+  "name": "Manipur",
+  "type": "state",
+  "count": 224,
+  "fetched": "2026-12-06T09:00:31.765Z",
+  "source": "https://indiacode.gov.in"
+ },
+ {
+  "slug": "meghalaya",
+  "name": "Meghalaya",
+  "type": "state",
+  "count": 109,
+  "fetched": "2026-12-06T09:00:49.022Z",
+  "source": "https://indiacode.gov.in"
+ },
+ {
+  "slug": "mizoram",
+  "name": "Mizoram",
+  "type": "state",
+  "count": 114,
+  "fetched": "2026-12-06T09:01:05.822Z",
+  "source": "https://indiacode.gov.in"
+ },
+ {
+  "slug": "nagaland",
+  "name": "Nagaland",
+  "type": "state",
+  "count": 246,
+  "fetched": "2026-12-06T09:01:34.412Z",
+  "source": "https://indiacode.gov.in"
+ },
+ {
+  "slug": "odisha",
+  "name": "Odisha",
+  "type": "state",
+  "count": 343,
+  "fetched": "2026-12-06T09:02:13.472Z",
+  "source": "https://indiacode.gov.in"
+ },
+ {
+  "slug": "puducherry",
+  "name": "Puducherry",
+  "type": "ut",
+  "count": 104,
+  "fetched": "2026-12-06T09:11:16.229Z",
+  "source": "https://indiacode.gov.in"
+ },
+ {
+  "slug": "punjab",
+  "name": "Punjab",
+  "type": "state",
+  "count": 354,
+  "fetched": "2026-12-06T09:02:54.482Z",
+  "source": "https://indiacode.gov.in"
+ },
+ {
+  "slug": "rajasthan",
+  "name": "Rajasthan",
+  "type": "state",
+  "count": 477,
+  "fetched": "2026-12-06T09:03:43.941Z",
+  "source": "https://indiacode.gov.in"
+ },
+ {
+  "slug": "sikkim",
+  "name": "Sikkim",
+  "type": "state",
+  "count": 126,
+  "fetched": "2026-12-06T09:04:00.187Z",
+  "source": "https://indiacode.gov.in"
+ },
+ {
+  "slug": "tamil-nadu",
+  "name": "Tamil Nadu",
+  "type": "state",
+  "count": 404,
+  "fetched": "2026-12-06T09:04:50.144Z",
+  "source": "https://indiacode.gov.in"
+ },
+ {
+  "slug": "telangana",
+  "name": "Telangana",
+  "type": "state",
+  "count": 293,
+  "fetched": "2026-12-06T09:05:23.856Z",
+  "source": "https://indiacode.gov.in"
+ },
+ {
+  "slug": "tripura",
+  "name": "Tripura",
+  "type": "state",
+  "count": 131,
+  "fetched": "2026-12-06T09:05:40.094Z",
+  "source": "https://indiacode.gov.in"
+ },
+ {
+  "slug": "uttar-pradesh",
+  "name": "Uttar Pradesh",
+  "type": "state",
+  "count": 424,
+  "fetched": "2026-12-06T09:06:29.549Z",
+  "source": "https://indiacode.gov.in"
+ },
+ {
+  "slug": "uttarakhand",
+  "name": "Uttarakhand",
+  "type": "state",
+  "count": 279,
+  "fetched": "2026-12-06T09:07:00.214Z",
+  "source": "https://indiacode.gov.in"
+ },
+ {
+  "slug": "west-bengal",
+  "name": "West Bengal",
+  "type": "state",
+  "count": 802,
+  "fetched": "2026-12-06T09:08:31.376Z",
+  "source": "https://indiacode.gov.in"
+ }
+]
